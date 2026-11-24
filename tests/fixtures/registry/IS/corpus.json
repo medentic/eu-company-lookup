@@ -6793,6 +6793,1330 @@
       "expectedValidation": "unresolved",
       "reviewer": "Codex source review",
       "rationale": "Official company page was captured, but the collector recorded a connection failure fetching the registration overview. Replay of the partial capture has no status evidence. This is a collection access failure, not an unresolved native lifecycle; previous full source and active review remain in history."
+    },
+    "a277165dfe4ebda37d9baaa3557fb3ab0deec645c1c5a11ba39f83deed365900": {
+      "observation": {
+        "id": "5701770369",
+        "checkedAt": "2026-11-24T09:37:15.384905055Z",
+        "capture": {
+          "httpStatus": 200,
+          "contentType": "text/html;charset=UTF-8",
+          "retryAfter": null,
+          "body": "<div class=\"company\"><h1>Björgunarsveitin Brák (5701770369)</h1><h2 class=\"subtitle\">Stofnað/Skráð: 17.01.1977</h2><table class=\"nozebra\">\n            <thead>\n            <tr>\n                <th>Póstfang</th>\n                <th>Lögheimili</th>\n                <th>Sveitarfélag</th>\n                <th>Rekstrarform</th>\n            </tr>\n            </thead>\n            <tbody>\n            <tr>\n                <td>Fitjum 2 <br> 310 Borgarnes</td>\n                <td>Fitjum 2 <br> 310 Borgarnes</td>\n                <td>3609 <br> Borgarbyggð</td>\n                <td>N1 <br>Félagasamtök</td>\n            </tr>\n            </tbody>\n        </table><button class=\"tocart\" data-itemid=\"5701770369\" data-typeid=\"9\" type=\"button\">\n            Gjaldfrjálst yfirlit <br>(Registration overview - free of charge)\n        </button></div>",
+          "overviewResponses": [
+            {
+              "httpStatus": 200,
+              "contentType": "text/html;charset=UTF-8",
+              "encoding": "utf8",
+              "body": "{\"addCartItemResult\":true,\"cartItemCount\":1,\"shoppingCartUrl\":\"http://vefur.rsk.is/Vefverslun/Default.aspx?kid=FixtureCart\"}"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Eyða</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>5701770369</td><td class=\"text-left\">5701770369 Björgunarsveitin Brák - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"delete-button hide-text  border-0\" id=\"MainContent_ucVoruGrid_GridView1_Btn_Delete_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Delete\" type=\"submit\" value=\"Eyða\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_btnKaupa\" name=\"ctl00$MainContent$btnKaupa\" type=\"submit\" value=\"\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<form action=\"https://vefur.rsk.is/Vefverslun/ReturnPage.aspx?kid=FixtureCart\" id=\"PostForm\" name=\"PostForm\"><input name=\"ReferenceNumber\" type=\"hidden\" value=\"FixtureCart\"><input name=\"amount\" type=\"hidden\" value=\"0\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Sækja</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>5701770369</td><td class=\"text-left\">5701770369 Björgunarsveitin Brák - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "encoding": "base64",
+              "body": "JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0NvbnRlbnRzIDcgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgNiAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNCAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDYgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BdXRob3IgKGFub255bW91cykgL0NyZWF0aW9uRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9DcmVhdG9yIChhbm9ueW1vdXMpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0ICh1bnNwZWNpZmllZCkgL1RpdGxlICh1bnRpdGxlZCkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgMyAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0xlbmd0aCAzNDgKPj4Kc3RyZWFtCjEgMCAwIDEgMCAwIGNtICBCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAxIDAgMCAxIDQwIDc4MCBUbSAoUHJlcGFyZWQgc291cmNlIGV4Y2VycHQgLSBub3QgYW4gb2ZmaWNpYWwgZG9jdW1lbnQpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzUwIFRtIChZZmlybGl0IGxcMzY2Z2FcMzYwaWxhIDI0LjExLjIwMjYpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzI1IFRtIChLdDogNTcwMTc3LTAzNjkpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzAwIFRtIChTdGFcMzYwYTogVmlyayBza3JcMzQxbmluZyAtIFN0b2ZuYVwzNjAvc2tyXDM0MVwzNjA6KSBUaiBUKiBFVAogCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDgKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAwOTIgMDAwMDAgbiAKMDAwMDAwMDE5OSAwMDAwMCBuIAowMDAwMDAwNDAyIDAwMDAwIG4gCjAwMDAwMDA0NzAgMDAwMDAgbiAKMDAwMDAwMDczMSAwMDAwMCBuIAowMDAwMDAwNzkwIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDFjMTc4MTk4ZmJkZmE1MWIyNTk5NWQ4OWQ0MTAyMDQzPjwxYzE3ODE5OGZiZGZhNTFiMjU5OTVkODlkNDEwMjA0Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNSAwIFIKL1Jvb3QgNCAwIFIKL1NpemUgOAo+PgpzdGFydHhyZWYKMTE4OAolJUVPRgo="
+            }
+          ]
+        },
+        "bodySha256": "201b1d5f5f12602810f800b91257835e1a81c380631050d0b6487063a7bdc54c",
+        "captureSha256": "6698a408fa6c4e9acb9e0a56ef36a71142b082d3ed01425d3eaa86129a0bd26e"
+      },
+      "review": {
+        "fields": {
+          "/country": "IS",
+          "/taxId": "5701770369",
+          "/companyName": "Björgunarsveitin Brák",
+          "/status": "active",
+          "/registryDetails/data/registrationOverview/kennitala": "5701770369",
+          "/registryDetails/data/registrationOverview/issuedOn": "2026-11-24"
+        },
+        "bodySha256": "201b1d5f5f12602810f800b91257835e1a81c380631050d0b6487063a7bdc54c",
+        "captureSha256": "6698a408fa6c4e9acb9e0a56ef36a71142b082d3ed01425d3eaa86129a0bd26e"
+      },
+      "provenance": {
+        "originalObservationSha256": "683f799d171f5a7e5fd6f9057f87d535381ccd7a0e79e2c45167b369ab4d3101",
+        "originalBodyHashes": {
+          "body": "25e7efdcf144134acc6b9135dd8d496d1e67a8b9477f91724258a3c2f690c175",
+          "overview0": "93a57d995959dc80e215ecc735f6b86b1d80d202cc6e6cee94d8f9b64274ee80",
+          "overview1": "ecdbecde0e2ffee98499d997df4f198c7b882230ad34957f1b87fc1a728b11a0",
+          "overview2": "60db3858266575ade4f79877272aebf119dfa0bf85bddf8c6c3273da4941fb19",
+          "overview3": "c2c7918ac4985a11764fa23bc9b1a8d4a82dc0478389a3b591b0a7f17ce3bd79",
+          "overview4": "b8442638467e3d901bfbe781508a531f177cb4e9dea677e1324aa4acd46a6bbd"
+        },
+        "source": "https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala",
+        "preparation": "is-excerpt-v1: selected company HTML; session/cart tokens consistently redacted; PDF recreated from independently extracted identifier/date/status only; original hashes retained"
+      },
+      "category": "resolved",
+      "expectedValidation": "verifiedPositive",
+      "reviewer": "Codex source review",
+      "rationale": "Independent Poppler comparison confirms matching company identifier and unchanged active registration text in the source overview. Only its issue date and workflow validity date changed; all other prepared source facts match prior reviewed evidence. Expected issuedOn is read directly from the refreshed PDF. Earlier observation and review preserved."
+    },
+    "160c2d10e2247bebc3567da5fc48426b3d6879eb8338c3e1ebc07f0382ac8073": {
+      "observation": {
+        "id": "7101861389",
+        "checkedAt": "2026-11-24T09:37:42.285351386Z",
+        "capture": {
+          "httpStatus": 200,
+          "contentType": "text/html;charset=UTF-8",
+          "retryAfter": null,
+          "body": "<div class=\"company\"><h1>Björgunarsveitin Brimrún (7101861389)</h1><h2 class=\"subtitle\">Stofnað/Skráð: 31.01.1986</h2><table class=\"nozebra\">\n            <thead>\n            <tr>\n                <th>Póstfang</th>\n                <th>Lögheimili</th>\n                <th>Sveitarfélag</th>\n                <th>Rekstrarform</th>\n            </tr>\n            </thead>\n            <tbody>\n            <tr>\n                <td>Strandgötu 11 <br> 735 Eskifjörður</td>\n                <td>Strandgötu 11 <br> 735 Eskifjörður</td>\n                <td>7300 <br> Fjarðabyggð</td>\n                <td>N1 <br>Félagasamtök</td>\n            </tr>\n            </tbody>\n        </table><button class=\"tocart\" data-itemid=\"7101861389\" data-typeid=\"9\" type=\"button\">\n            Gjaldfrjálst yfirlit <br>(Registration overview - free of charge)\n        </button></div>",
+          "overviewResponses": [
+            {
+              "httpStatus": 200,
+              "contentType": "text/html;charset=UTF-8",
+              "encoding": "utf8",
+              "body": "{\"addCartItemResult\":true,\"cartItemCount\":1,\"shoppingCartUrl\":\"http://vefur.rsk.is/Vefverslun/Default.aspx?kid=FixtureCart\"}"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Eyða</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>7101861389</td><td class=\"text-left\">7101861389 Björgunarsveitin Brimrún - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"delete-button hide-text  border-0\" id=\"MainContent_ucVoruGrid_GridView1_Btn_Delete_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Delete\" type=\"submit\" value=\"Eyða\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_btnKaupa\" name=\"ctl00$MainContent$btnKaupa\" type=\"submit\" value=\"\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<form action=\"https://vefur.rsk.is/Vefverslun/ReturnPage.aspx?kid=FixtureCart\" id=\"PostForm\" name=\"PostForm\"><input name=\"ReferenceNumber\" type=\"hidden\" value=\"FixtureCart\"><input name=\"amount\" type=\"hidden\" value=\"0\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Sækja</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>7101861389</td><td class=\"text-left\">7101861389 Björgunarsveitin Brimrún - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "encoding": "base64",
+              "body": "JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0NvbnRlbnRzIDcgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgNiAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNCAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDYgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BdXRob3IgKGFub255bW91cykgL0NyZWF0aW9uRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9DcmVhdG9yIChhbm9ueW1vdXMpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0ICh1bnNwZWNpZmllZCkgL1RpdGxlICh1bnRpdGxlZCkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgMyAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0xlbmd0aCAzNDgKPj4Kc3RyZWFtCjEgMCAwIDEgMCAwIGNtICBCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAxIDAgMCAxIDQwIDc4MCBUbSAoUHJlcGFyZWQgc291cmNlIGV4Y2VycHQgLSBub3QgYW4gb2ZmaWNpYWwgZG9jdW1lbnQpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzUwIFRtIChZZmlybGl0IGxcMzY2Z2FcMzYwaWxhIDI0LjExLjIwMjYpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzI1IFRtIChLdDogNzEwMTg2LTEzODkpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzAwIFRtIChTdGFcMzYwYTogVmlyayBza3JcMzQxbmluZyAtIFN0b2ZuYVwzNjAvc2tyXDM0MVwzNjA6KSBUaiBUKiBFVAogCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDgKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAwOTIgMDAwMDAgbiAKMDAwMDAwMDE5OSAwMDAwMCBuIAowMDAwMDAwNDAyIDAwMDAwIG4gCjAwMDAwMDA0NzAgMDAwMDAgbiAKMDAwMDAwMDczMSAwMDAwMCBuIAowMDAwMDAwNzkwIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDFjMTc4MTk4ZmJkZmE1MWIyNTk5NWQ4OWQ0MTAyMDQzPjwxYzE3ODE5OGZiZGZhNTFiMjU5OTVkODlkNDEwMjA0Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNSAwIFIKL1Jvb3QgNCAwIFIKL1NpemUgOAo+PgpzdGFydHhyZWYKMTE4OAolJUVPRgo="
+            }
+          ]
+        },
+        "bodySha256": "833dd7f5522a597df5b3c5bf961c62a369ea34cf98e4e100e50737d75d6f9045",
+        "captureSha256": "24f661446c23e91e2da06e5956686fe374c73b3eb4153576cbae9a5f7a0bacd6"
+      },
+      "review": {
+        "fields": {
+          "/country": "IS",
+          "/taxId": "7101861389",
+          "/companyName": "Björgunarsveitin Brimrún",
+          "/status": "active",
+          "/registryDetails/data/registrationOverview/kennitala": "7101861389",
+          "/registryDetails/data/registrationOverview/issuedOn": "2026-11-24"
+        },
+        "bodySha256": "833dd7f5522a597df5b3c5bf961c62a369ea34cf98e4e100e50737d75d6f9045",
+        "captureSha256": "24f661446c23e91e2da06e5956686fe374c73b3eb4153576cbae9a5f7a0bacd6"
+      },
+      "provenance": {
+        "originalObservationSha256": "cad001b0b9583438941935b0fabb62ffdd36fe15e873c9e195d7f338c7a20a47",
+        "originalBodyHashes": {
+          "body": "971f905eb74a0d8b30e23a861a6ec38ff1c194cbdfa3c229c03a5323a2da7590",
+          "overview0": "1bbdb2d044e04c3f6c1ffd8fcf66689b4aa8ce2e0305bcb9d39fa86e4b0c00ae",
+          "overview1": "f5ce24d9aab9a0113e1f1a0bfaa36c55e42c0879c12228b3e5f8c6ec0d7a95a3",
+          "overview2": "3b3fb2f262af7ed49f555f1331081f5ebccb066a7e036b9b070fdb9da069a629",
+          "overview3": "e0a35920cf0d9edc7e7c7c60f950157aa0a6575050aee1349eb5958536b96655",
+          "overview4": "3e3f38fe97894a7e4d1df79ccc4243eeeef8a22184feb46d615ee4ef26f33ce1"
+        },
+        "source": "https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala",
+        "preparation": "is-excerpt-v1: selected company HTML; session/cart tokens consistently redacted; PDF recreated from independently extracted identifier/date/status only; original hashes retained"
+      },
+      "category": "resolved",
+      "expectedValidation": "verifiedPositive",
+      "reviewer": "Codex source review",
+      "rationale": "Independent Poppler comparison confirms matching company identifier and unchanged active registration text in the source overview. Only its issue date and workflow validity date changed; all other prepared source facts match prior reviewed evidence. Expected issuedOn is read directly from the refreshed PDF. Earlier observation and review preserved."
+    },
+    "33f4723bd8a74b4c5c626ec67857e233d8d01af0c7b4eaa8d150ff924d6b563b": {
+      "observation": {
+        "id": "5503820249",
+        "checkedAt": "2026-11-24T09:38:09.614623677Z",
+        "capture": {
+          "httpStatus": 200,
+          "contentType": "text/html;charset=UTF-8",
+          "retryAfter": null,
+          "body": "<div class=\"company\"><h1>Björgunarsveitin Dagrenning (5503820249)</h1><h2 class=\"subtitle\">Stofnað/Skráð: 15.03.1982</h2><table class=\"nozebra\">\n            <thead>\n            <tr>\n                <th>Póstfang</th>\n                <th>Lögheimili</th>\n                <th>Sveitarfélag</th>\n                <th>Rekstrarform</th>\n            </tr>\n            </thead>\n            <tbody>\n            <tr>\n                <td>Skeiði 6 <br> 510 Hólmavík</td>\n                <td>Skeiði 6 <br> 510 Hólmavík</td>\n                <td>4911 <br> Strandabyggð</td>\n                <td>N1 <br>Félagasamtök</td>\n            </tr>\n            </tbody>\n        </table><button class=\"tocart\" data-itemid=\"5503820249\" data-typeid=\"9\" type=\"button\">\n            Gjaldfrjálst yfirlit <br>(Registration overview - free of charge)\n        </button></div>",
+          "overviewResponses": [
+            {
+              "httpStatus": 200,
+              "contentType": "text/html;charset=UTF-8",
+              "encoding": "utf8",
+              "body": "{\"addCartItemResult\":true,\"cartItemCount\":1,\"shoppingCartUrl\":\"http://vefur.rsk.is/Vefverslun/Default.aspx?kid=FixtureCart\"}"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Eyða</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>5503820249</td><td class=\"text-left\">5503820249 Björgunarsveitin Dagrenning - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"delete-button hide-text  border-0\" id=\"MainContent_ucVoruGrid_GridView1_Btn_Delete_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Delete\" type=\"submit\" value=\"Eyða\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_btnKaupa\" name=\"ctl00$MainContent$btnKaupa\" type=\"submit\" value=\"\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<form action=\"https://vefur.rsk.is/Vefverslun/ReturnPage.aspx?kid=FixtureCart\" id=\"PostForm\" name=\"PostForm\"><input name=\"ReferenceNumber\" type=\"hidden\" value=\"FixtureCart\"><input name=\"amount\" type=\"hidden\" value=\"0\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Sækja</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>5503820249</td><td class=\"text-left\">5503820249 Björgunarsveitin Dagrenning - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "encoding": "base64",
+              "body": "JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0NvbnRlbnRzIDcgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgNiAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNCAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDYgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BdXRob3IgKGFub255bW91cykgL0NyZWF0aW9uRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9DcmVhdG9yIChhbm9ueW1vdXMpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0ICh1bnNwZWNpZmllZCkgL1RpdGxlICh1bnRpdGxlZCkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgMyAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0xlbmd0aCAzNDgKPj4Kc3RyZWFtCjEgMCAwIDEgMCAwIGNtICBCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAxIDAgMCAxIDQwIDc4MCBUbSAoUHJlcGFyZWQgc291cmNlIGV4Y2VycHQgLSBub3QgYW4gb2ZmaWNpYWwgZG9jdW1lbnQpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzUwIFRtIChZZmlybGl0IGxcMzY2Z2FcMzYwaWxhIDI0LjExLjIwMjYpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzI1IFRtIChLdDogNTUwMzgyLTAyNDkpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzAwIFRtIChTdGFcMzYwYTogVmlyayBza3JcMzQxbmluZyAtIFN0b2ZuYVwzNjAvc2tyXDM0MVwzNjA6KSBUaiBUKiBFVAogCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDgKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAwOTIgMDAwMDAgbiAKMDAwMDAwMDE5OSAwMDAwMCBuIAowMDAwMDAwNDAyIDAwMDAwIG4gCjAwMDAwMDA0NzAgMDAwMDAgbiAKMDAwMDAwMDczMSAwMDAwMCBuIAowMDAwMDAwNzkwIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDFjMTc4MTk4ZmJkZmE1MWIyNTk5NWQ4OWQ0MTAyMDQzPjwxYzE3ODE5OGZiZGZhNTFiMjU5OTVkODlkNDEwMjA0Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNSAwIFIKL1Jvb3QgNCAwIFIKL1NpemUgOAo+PgpzdGFydHhyZWYKMTE4OAolJUVPRgo="
+            }
+          ]
+        },
+        "bodySha256": "141d9e63bdc5136bd09e6a9b5a7c760e7da4f860704659f033abdf049a1e0e0c",
+        "captureSha256": "a805730699af0a4caafce24b73f07900066b0b387a8964cfa1a30433ae998e65"
+      },
+      "review": {
+        "fields": {
+          "/country": "IS",
+          "/taxId": "5503820249",
+          "/companyName": "Björgunarsveitin Dagrenning",
+          "/status": "active",
+          "/registryDetails/data/registrationOverview/kennitala": "5503820249",
+          "/registryDetails/data/registrationOverview/issuedOn": "2026-11-24"
+        },
+        "bodySha256": "141d9e63bdc5136bd09e6a9b5a7c760e7da4f860704659f033abdf049a1e0e0c",
+        "captureSha256": "a805730699af0a4caafce24b73f07900066b0b387a8964cfa1a30433ae998e65"
+      },
+      "provenance": {
+        "originalObservationSha256": "d0586e03c96501f85e148b122c6fc178b9f239b8541efc4a6ede1a8ab609b486",
+        "originalBodyHashes": {
+          "body": "58224ccf8eb0e29e3f50717b558c47aed44b9b66d078addd468a9fb1e8021ca4",
+          "overview0": "753aaeb21234dcc4296db1176a4e86986a3f4b958bbf0da3c7b250b733c1a03f",
+          "overview1": "dfee5d0467fbddabce61a2c64b17034e4a2d168ae262bb55a82a6061066f8c9a",
+          "overview2": "081ee9a5a0c896c0b15830917795fe53d6cc88f1ba445fae3fe4376e40fe6920",
+          "overview3": "d1a969e449c5889fa0c03b6e738a00cbb1a21a056e281821c8189d8c237d1cee",
+          "overview4": "66fc162391dbeb5b0932428c09310c623027efc65339acfe7c8566028782ef67"
+        },
+        "source": "https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala",
+        "preparation": "is-excerpt-v1: selected company HTML; session/cart tokens consistently redacted; PDF recreated from independently extracted identifier/date/status only; original hashes retained"
+      },
+      "category": "resolved",
+      "expectedValidation": "verifiedPositive",
+      "reviewer": "Codex source review",
+      "rationale": "Independent Poppler comparison confirms matching company identifier and unchanged active registration text in the source overview. Only its issue date and workflow validity date changed; all other prepared source facts match prior reviewed evidence. Expected issuedOn is read directly from the refreshed PDF. Earlier observation and review preserved."
+    },
+    "064283d80884fc2bf419a9b0cde82d125652720e233e70cba8969cd8ad6796cc": {
+      "observation": {
+        "id": "5905820269",
+        "checkedAt": "2026-11-24T09:38:35.955305258Z",
+        "capture": {
+          "httpStatus": 200,
+          "contentType": "text/html;charset=UTF-8",
+          "retryAfter": null,
+          "body": "<div class=\"company\"><h1>Björgunarsveitin Dalvík (5905820269)</h1><h2 class=\"subtitle\">Stofnað/Skráð: 19.05.1982</h2><table class=\"nozebra\">\n            <thead>\n            <tr>\n                <th>Póstfang</th>\n                <th>Lögheimili</th>\n                <th>Sveitarfélag</th>\n                <th>Rekstrarform</th>\n            </tr>\n            </thead>\n            <tbody>\n            <tr>\n                <td>Gunnarsbraut 4 <br> 620 Dalvík</td>\n                <td>Gunnarsbraut 4 <br> 620 Dalvík</td>\n                <td>6400 <br> Dalvíkurbyggð</td>\n                <td>N1 <br>Félagasamtök</td>\n            </tr>\n            </tbody>\n        </table><button class=\"tocart\" data-itemid=\"5905820269\" data-typeid=\"9\" type=\"button\">\n            Gjaldfrjálst yfirlit <br>(Registration overview - free of charge)\n        </button></div>",
+          "overviewResponses": [
+            {
+              "httpStatus": 200,
+              "contentType": "text/html;charset=UTF-8",
+              "encoding": "utf8",
+              "body": "{\"addCartItemResult\":true,\"cartItemCount\":1,\"shoppingCartUrl\":\"http://vefur.rsk.is/Vefverslun/Default.aspx?kid=FixtureCart\"}"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Eyða</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>5905820269</td><td class=\"text-left\">5905820269 Björgunarsveitin Dalvík - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"delete-button hide-text  border-0\" id=\"MainContent_ucVoruGrid_GridView1_Btn_Delete_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Delete\" type=\"submit\" value=\"Eyða\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_btnKaupa\" name=\"ctl00$MainContent$btnKaupa\" type=\"submit\" value=\"\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<form action=\"https://vefur.rsk.is/Vefverslun/ReturnPage.aspx?kid=FixtureCart\" id=\"PostForm\" name=\"PostForm\"><input name=\"ReferenceNumber\" type=\"hidden\" value=\"FixtureCart\"><input name=\"amount\" type=\"hidden\" value=\"0\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Sækja</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>5905820269</td><td class=\"text-left\">5905820269 Björgunarsveitin Dalvík - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "encoding": "base64",
+              "body": "JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0NvbnRlbnRzIDcgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgNiAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNCAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDYgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BdXRob3IgKGFub255bW91cykgL0NyZWF0aW9uRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9DcmVhdG9yIChhbm9ueW1vdXMpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0ICh1bnNwZWNpZmllZCkgL1RpdGxlICh1bnRpdGxlZCkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgMyAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0xlbmd0aCAzNDgKPj4Kc3RyZWFtCjEgMCAwIDEgMCAwIGNtICBCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAxIDAgMCAxIDQwIDc4MCBUbSAoUHJlcGFyZWQgc291cmNlIGV4Y2VycHQgLSBub3QgYW4gb2ZmaWNpYWwgZG9jdW1lbnQpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzUwIFRtIChZZmlybGl0IGxcMzY2Z2FcMzYwaWxhIDI0LjExLjIwMjYpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzI1IFRtIChLdDogNTkwNTgyLTAyNjkpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzAwIFRtIChTdGFcMzYwYTogVmlyayBza3JcMzQxbmluZyAtIFN0b2ZuYVwzNjAvc2tyXDM0MVwzNjA6KSBUaiBUKiBFVAogCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDgKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAwOTIgMDAwMDAgbiAKMDAwMDAwMDE5OSAwMDAwMCBuIAowMDAwMDAwNDAyIDAwMDAwIG4gCjAwMDAwMDA0NzAgMDAwMDAgbiAKMDAwMDAwMDczMSAwMDAwMCBuIAowMDAwMDAwNzkwIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDFjMTc4MTk4ZmJkZmE1MWIyNTk5NWQ4OWQ0MTAyMDQzPjwxYzE3ODE5OGZiZGZhNTFiMjU5OTVkODlkNDEwMjA0Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNSAwIFIKL1Jvb3QgNCAwIFIKL1NpemUgOAo+PgpzdGFydHhyZWYKMTE4OAolJUVPRgo="
+            }
+          ]
+        },
+        "bodySha256": "6b83426d34db325ce970f6245575c737b92052594480bbe251d8f77199b55b24",
+        "captureSha256": "45a3af6f72b6884cecbe71ed562b7d33d537cdcee0a037d9bade9fd993749fd5"
+      },
+      "review": {
+        "fields": {
+          "/country": "IS",
+          "/taxId": "5905820269",
+          "/companyName": "Björgunarsveitin Dalvík",
+          "/status": "active",
+          "/registryDetails/data/registrationOverview/kennitala": "5905820269",
+          "/registryDetails/data/registrationOverview/issuedOn": "2026-11-24"
+        },
+        "bodySha256": "6b83426d34db325ce970f6245575c737b92052594480bbe251d8f77199b55b24",
+        "captureSha256": "45a3af6f72b6884cecbe71ed562b7d33d537cdcee0a037d9bade9fd993749fd5"
+      },
+      "provenance": {
+        "originalObservationSha256": "b2a21491ef23a6ed81a3cd33de3138c6f327a8a86746544ae52637521ea2f6e1",
+        "originalBodyHashes": {
+          "body": "df14ba5b2522ee7aa4c0eb706159ad835c64a3e99b545d01792ffec000036f10",
+          "overview0": "8ab2a7b93e77a1e885751b4b661a47f574fca55f037bb9352336a495a9fc33d2",
+          "overview1": "b4a1776a3786ab0dd2f017ec2718bed34f8d1e3cc0afe2ebf7a03deb13058878",
+          "overview2": "17a9b2d6de4053ea8dba842e2454bd508958dab44709b812789b0f3be97ca8c7",
+          "overview3": "cb576c25495971ef14aa92ec19bf52284078dcc9b9830ed259c9c7b479a88501",
+          "overview4": "393d5cbd1410d5ff5d8329c29abb9251a7873691c048ab4832cd85d1f74c6d7f"
+        },
+        "source": "https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala",
+        "preparation": "is-excerpt-v1: selected company HTML; session/cart tokens consistently redacted; PDF recreated from independently extracted identifier/date/status only; original hashes retained"
+      },
+      "category": "resolved",
+      "expectedValidation": "verifiedPositive",
+      "reviewer": "Codex source review",
+      "rationale": "Independent Poppler comparison confirms matching company identifier and unchanged active registration text in the source overview. Only its issue date and workflow validity date changed; all other prepared source facts match prior reviewed evidence. Expected issuedOn is read directly from the refreshed PDF. Earlier observation and review preserved."
+    },
+    "61436bd6027e12226bc371acef92c0b370b98a2e602925c6707f2f6e0d266d33": {
+      "observation": {
+        "id": "6007830929",
+        "checkedAt": "2026-11-24T09:39:03.982857924Z",
+        "capture": {
+          "httpStatus": 200,
+          "contentType": "text/html;charset=UTF-8",
+          "retryAfter": null,
+          "body": "<div class=\"company\"><h1>Björgunarsveitin Dýri (6007830929)</h1><h2 class=\"subtitle\">Stofnað/Skráð: 20.07.1983</h2><table class=\"nozebra\">\n            <thead>\n            <tr>\n                <th>Póstfang</th>\n                <th>Lögheimili</th>\n                <th>Sveitarfélag</th>\n                <th>Rekstrarform</th>\n            </tr>\n            </thead>\n            <tbody>\n            <tr>\n                <td>Stefánsbúð <br> 470 Þingeyri</td>\n                <td>Stefánsbúð <br> 470 Þingeyri</td>\n                <td>4200 <br> Ísafjarðarbær</td>\n                <td>N1 <br>Félagasamtök</td>\n            </tr>\n            </tbody>\n        </table><button class=\"tocart\" data-itemid=\"6007830929\" data-typeid=\"9\" type=\"button\">\n            Gjaldfrjálst yfirlit <br>(Registration overview - free of charge)\n        </button></div>",
+          "overviewResponses": [
+            {
+              "httpStatus": 200,
+              "contentType": "text/html;charset=UTF-8",
+              "encoding": "utf8",
+              "body": "{\"addCartItemResult\":true,\"cartItemCount\":1,\"shoppingCartUrl\":\"http://vefur.rsk.is/Vefverslun/Default.aspx?kid=FixtureCart\"}"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Eyða</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>6007830929</td><td class=\"text-left\">6007830929 Björgunarsveitin Dýri - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"delete-button hide-text  border-0\" id=\"MainContent_ucVoruGrid_GridView1_Btn_Delete_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Delete\" type=\"submit\" value=\"Eyða\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_btnKaupa\" name=\"ctl00$MainContent$btnKaupa\" type=\"submit\" value=\"\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<form action=\"https://vefur.rsk.is/Vefverslun/ReturnPage.aspx?kid=FixtureCart\" id=\"PostForm\" name=\"PostForm\"><input name=\"ReferenceNumber\" type=\"hidden\" value=\"FixtureCart\"><input name=\"amount\" type=\"hidden\" value=\"0\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Sækja</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>6007830929</td><td class=\"text-left\">6007830929 Björgunarsveitin Dýri - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "encoding": "base64",
+              "body": "JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0NvbnRlbnRzIDcgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgNiAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNCAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDYgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BdXRob3IgKGFub255bW91cykgL0NyZWF0aW9uRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9DcmVhdG9yIChhbm9ueW1vdXMpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0ICh1bnNwZWNpZmllZCkgL1RpdGxlICh1bnRpdGxlZCkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgMyAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0xlbmd0aCAzNDgKPj4Kc3RyZWFtCjEgMCAwIDEgMCAwIGNtICBCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAxIDAgMCAxIDQwIDc4MCBUbSAoUHJlcGFyZWQgc291cmNlIGV4Y2VycHQgLSBub3QgYW4gb2ZmaWNpYWwgZG9jdW1lbnQpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzUwIFRtIChZZmlybGl0IGxcMzY2Z2FcMzYwaWxhIDI0LjExLjIwMjYpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzI1IFRtIChLdDogNjAwNzgzLTA5MjkpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzAwIFRtIChTdGFcMzYwYTogVmlyayBza3JcMzQxbmluZyAtIFN0b2ZuYVwzNjAvc2tyXDM0MVwzNjA6KSBUaiBUKiBFVAogCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDgKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAwOTIgMDAwMDAgbiAKMDAwMDAwMDE5OSAwMDAwMCBuIAowMDAwMDAwNDAyIDAwMDAwIG4gCjAwMDAwMDA0NzAgMDAwMDAgbiAKMDAwMDAwMDczMSAwMDAwMCBuIAowMDAwMDAwNzkwIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDFjMTc4MTk4ZmJkZmE1MWIyNTk5NWQ4OWQ0MTAyMDQzPjwxYzE3ODE5OGZiZGZhNTFiMjU5OTVkODlkNDEwMjA0Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNSAwIFIKL1Jvb3QgNCAwIFIKL1NpemUgOAo+PgpzdGFydHhyZWYKMTE4OAolJUVPRgo="
+            }
+          ]
+        },
+        "bodySha256": "4d1c951b705511f8ec6006344cddb00ffbafd7f14cb334ad8d8d51e2061d0faa",
+        "captureSha256": "39900ea86d8dae3d9d8c04cac09bebf65517b3fe4b60dc4aa0b4be17e2c9ed44"
+      },
+      "review": {
+        "fields": {
+          "/country": "IS",
+          "/taxId": "6007830929",
+          "/companyName": "Björgunarsveitin Dýri",
+          "/status": "active",
+          "/registryDetails/data/registrationOverview/kennitala": "6007830929",
+          "/registryDetails/data/registrationOverview/issuedOn": "2026-11-24"
+        },
+        "bodySha256": "4d1c951b705511f8ec6006344cddb00ffbafd7f14cb334ad8d8d51e2061d0faa",
+        "captureSha256": "39900ea86d8dae3d9d8c04cac09bebf65517b3fe4b60dc4aa0b4be17e2c9ed44"
+      },
+      "provenance": {
+        "originalObservationSha256": "063e31a413ae42535218aae3aa59faf85431edfcc7abf78a47dfa8d96d2de421",
+        "originalBodyHashes": {
+          "body": "a1cce47def80324861b1bf9d1d7241cc844650acdb45316a77f0648f6cf1e3d2",
+          "overview0": "d693d80a5543086b1a19d32cf7e5c8aadfb90827109606f9d509d817c5934acc",
+          "overview1": "ee7370ad2031fd737898dfae7ce642052634d7c70bd19c40f6128bf801bc1722",
+          "overview2": "0581f99533df3e3dc679232a3ad4f824762c3607a7cc8206af588ca4e64429e5",
+          "overview3": "beba0aa575b5d7998a58745e59a55f6626ec17682c6a5f92dd9f16cf21412cb1",
+          "overview4": "5d4afc3bf1dab3d9ac8d6fe7f381e298470d1297653c00e9cf10e919a4816c6f"
+        },
+        "source": "https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala",
+        "preparation": "is-excerpt-v1: selected company HTML; session/cart tokens consistently redacted; PDF recreated from independently extracted identifier/date/status only; original hashes retained"
+      },
+      "category": "resolved",
+      "expectedValidation": "verifiedPositive",
+      "reviewer": "Codex source review",
+      "rationale": "Independent Poppler comparison confirms matching company identifier and unchanged active registration text in the source overview. Only its issue date and workflow validity date changed; all other prepared source facts match prior reviewed evidence. Expected issuedOn is read directly from the refreshed PDF. Earlier observation and review preserved."
+    },
+    "40e7a5c46d03ebabd68f528ddc43aec14d2e2d066916a5c492a3a3ff6e020954": {
+      "observation": {
+        "id": "6706830289",
+        "checkedAt": "2026-11-24T09:39:30.380530589Z",
+        "capture": {
+          "httpStatus": 200,
+          "contentType": "text/html;charset=UTF-8",
+          "retryAfter": null,
+          "body": "<div class=\"company\"><h1>Björgunarsveitin Ernir (6706830289)</h1><h2 class=\"subtitle\">Stofnað/Skráð: 27.06.1983</h2><table class=\"nozebra\">\n            <thead>\n            <tr>\n                <th>Póstfang</th>\n                <th>Lögheimili</th>\n                <th>Sveitarfélag</th>\n                <th>Rekstrarform</th>\n            </tr>\n            </thead>\n            <tbody>\n            <tr>\n                <td>Hafnargötu 60 <br> 415 Bolungarvík</td>\n                <td>Hafnargötu 60 <br> 415 Bolungarvík</td>\n                <td>4100 <br> Bolungarvík</td>\n                <td>N1 <br>Félagasamtök</td>\n            </tr>\n            </tbody>\n        </table><button class=\"tocart\" data-itemid=\"6706830289\" data-typeid=\"9\" type=\"button\">\n            Gjaldfrjálst yfirlit <br>(Registration overview - free of charge)\n        </button></div>",
+          "overviewResponses": [
+            {
+              "httpStatus": 200,
+              "contentType": "text/html;charset=UTF-8",
+              "encoding": "utf8",
+              "body": "{\"addCartItemResult\":true,\"cartItemCount\":1,\"shoppingCartUrl\":\"http://vefur.rsk.is/Vefverslun/Default.aspx?kid=FixtureCart\"}"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Eyða</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>6706830289</td><td class=\"text-left\">6706830289 Björgunarsveitin Ernir - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"delete-button hide-text  border-0\" id=\"MainContent_ucVoruGrid_GridView1_Btn_Delete_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Delete\" type=\"submit\" value=\"Eyða\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_btnKaupa\" name=\"ctl00$MainContent$btnKaupa\" type=\"submit\" value=\"\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<form action=\"https://vefur.rsk.is/Vefverslun/ReturnPage.aspx?kid=FixtureCart\" id=\"PostForm\" name=\"PostForm\"><input name=\"ReferenceNumber\" type=\"hidden\" value=\"FixtureCart\"><input name=\"amount\" type=\"hidden\" value=\"0\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Sækja</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>6706830289</td><td class=\"text-left\">6706830289 Björgunarsveitin Ernir - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "encoding": "base64",
+              "body": "JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0NvbnRlbnRzIDcgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgNiAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNCAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDYgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BdXRob3IgKGFub255bW91cykgL0NyZWF0aW9uRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9DcmVhdG9yIChhbm9ueW1vdXMpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0ICh1bnNwZWNpZmllZCkgL1RpdGxlICh1bnRpdGxlZCkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgMyAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0xlbmd0aCAzNDgKPj4Kc3RyZWFtCjEgMCAwIDEgMCAwIGNtICBCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAxIDAgMCAxIDQwIDc4MCBUbSAoUHJlcGFyZWQgc291cmNlIGV4Y2VycHQgLSBub3QgYW4gb2ZmaWNpYWwgZG9jdW1lbnQpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzUwIFRtIChZZmlybGl0IGxcMzY2Z2FcMzYwaWxhIDI0LjExLjIwMjYpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzI1IFRtIChLdDogNjcwNjgzLTAyODkpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzAwIFRtIChTdGFcMzYwYTogVmlyayBza3JcMzQxbmluZyAtIFN0b2ZuYVwzNjAvc2tyXDM0MVwzNjA6KSBUaiBUKiBFVAogCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDgKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAwOTIgMDAwMDAgbiAKMDAwMDAwMDE5OSAwMDAwMCBuIAowMDAwMDAwNDAyIDAwMDAwIG4gCjAwMDAwMDA0NzAgMDAwMDAgbiAKMDAwMDAwMDczMSAwMDAwMCBuIAowMDAwMDAwNzkwIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDFjMTc4MTk4ZmJkZmE1MWIyNTk5NWQ4OWQ0MTAyMDQzPjwxYzE3ODE5OGZiZGZhNTFiMjU5OTVkODlkNDEwMjA0Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNSAwIFIKL1Jvb3QgNCAwIFIKL1NpemUgOAo+PgpzdGFydHhyZWYKMTE4OAolJUVPRgo="
+            }
+          ]
+        },
+        "bodySha256": "ad292b82b546adac88e16c11e962b0a9897f9441fdac512f2ad0627d9626df01",
+        "captureSha256": "f6b7b90e1a416ca0fc3df6c0032447aa4e3bf1545604b15f9bc9ecb1c3531f17"
+      },
+      "review": {
+        "fields": {
+          "/country": "IS",
+          "/taxId": "6706830289",
+          "/companyName": "Björgunarsveitin Ernir",
+          "/status": "active",
+          "/registryDetails/data/registrationOverview/kennitala": "6706830289",
+          "/registryDetails/data/registrationOverview/issuedOn": "2026-11-24"
+        },
+        "bodySha256": "ad292b82b546adac88e16c11e962b0a9897f9441fdac512f2ad0627d9626df01",
+        "captureSha256": "f6b7b90e1a416ca0fc3df6c0032447aa4e3bf1545604b15f9bc9ecb1c3531f17"
+      },
+      "provenance": {
+        "originalObservationSha256": "a66ed1250413996287c030653c7a307db23483d93ffd0027012cac2ea0dc5c05",
+        "originalBodyHashes": {
+          "body": "4eba5ad6f83b0e01577be96205f469668324d520f74e89176d3bdb3659f95508",
+          "overview0": "13bb828a221fcb31041393d66654e37ced9c2d7134ccb1a51acaddc59d425277",
+          "overview1": "20140244eb047abd916b737171a38ea94fa64b7fa805f55f7fb325251c70a994",
+          "overview2": "10e8ec07fc19e5575c9e5bf52c4722d4091eb9240e2f66c19298dbd560cbacaa",
+          "overview3": "e7553f5b997a545330b8d1d7f0536eee5226ad39a6676a7a0a4e32f10e64d8ed",
+          "overview4": "73f5f76f0a5bfd4e8f45560136a738973e2faa5f2fc381b84c7ce15f624f4c1e"
+        },
+        "source": "https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala",
+        "preparation": "is-excerpt-v1: selected company HTML; session/cart tokens consistently redacted; PDF recreated from independently extracted identifier/date/status only; original hashes retained"
+      },
+      "category": "resolved",
+      "expectedValidation": "verifiedPositive",
+      "reviewer": "Codex source review",
+      "rationale": "Independent Poppler comparison confirms matching company identifier and unchanged active registration text in the source overview. Only its issue date and workflow validity date changed; all other prepared source facts match prior reviewed evidence. Expected issuedOn is read directly from the refreshed PDF. Earlier observation and review preserved."
+    },
+    "c417a512c0e13a1d807bdc136360b773394b765e50b5305d10510e7e5b1a5ed5": {
+      "observation": {
+        "id": "6002810469",
+        "checkedAt": "2026-11-24T09:39:57.88813438Z",
+        "capture": {
+          "httpStatus": 200,
+          "contentType": "text/html;charset=UTF-8",
+          "retryAfter": null,
+          "body": "<div class=\"company\"><h1>Björgunarsveitin Garðar (6002810469)</h1><h2 class=\"subtitle\">Stofnað/Skráð: 20.02.1981</h2><table class=\"nozebra\">\n            <thead>\n            <tr>\n                <th>Póstfang</th>\n                <th>Lögheimili</th>\n                <th>Sveitarfélag</th>\n                <th>Rekstrarform</th>\n            </tr>\n            </thead>\n            <tbody>\n            <tr>\n                <td>Hafnarsvæði <br> 640 Húsavík</td>\n                <td>Hafnarsvæði <br> 640 Húsavík</td>\n                <td>6100 <br> Norðurþing</td>\n                <td>N1 <br>Félagasamtök</td>\n            </tr>\n            </tbody>\n        </table><button class=\"tocart\" data-itemid=\"6002810469\" data-typeid=\"9\" type=\"button\">\n            Gjaldfrjálst yfirlit <br>(Registration overview - free of charge)\n        </button></div>",
+          "overviewResponses": [
+            {
+              "httpStatus": 200,
+              "contentType": "text/html;charset=UTF-8",
+              "encoding": "utf8",
+              "body": "{\"addCartItemResult\":true,\"cartItemCount\":1,\"shoppingCartUrl\":\"http://vefur.rsk.is/Vefverslun/Default.aspx?kid=FixtureCart\"}"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Eyða</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>6002810469</td><td class=\"text-left\">6002810469 Björgunarsveitin Garðar - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"delete-button hide-text  border-0\" id=\"MainContent_ucVoruGrid_GridView1_Btn_Delete_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Delete\" type=\"submit\" value=\"Eyða\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_btnKaupa\" name=\"ctl00$MainContent$btnKaupa\" type=\"submit\" value=\"\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<form action=\"https://vefur.rsk.is/Vefverslun/ReturnPage.aspx?kid=FixtureCart\" id=\"PostForm\" name=\"PostForm\"><input name=\"ReferenceNumber\" type=\"hidden\" value=\"FixtureCart\"><input name=\"amount\" type=\"hidden\" value=\"0\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Sækja</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>6002810469</td><td class=\"text-left\">6002810469 Björgunarsveitin Garðar - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "encoding": "base64",
+              "body": "JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0NvbnRlbnRzIDcgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgNiAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNCAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDYgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BdXRob3IgKGFub255bW91cykgL0NyZWF0aW9uRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9DcmVhdG9yIChhbm9ueW1vdXMpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0ICh1bnNwZWNpZmllZCkgL1RpdGxlICh1bnRpdGxlZCkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgMyAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0xlbmd0aCAzNDgKPj4Kc3RyZWFtCjEgMCAwIDEgMCAwIGNtICBCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAxIDAgMCAxIDQwIDc4MCBUbSAoUHJlcGFyZWQgc291cmNlIGV4Y2VycHQgLSBub3QgYW4gb2ZmaWNpYWwgZG9jdW1lbnQpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzUwIFRtIChZZmlybGl0IGxcMzY2Z2FcMzYwaWxhIDI0LjExLjIwMjYpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzI1IFRtIChLdDogNjAwMjgxLTA0NjkpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzAwIFRtIChTdGFcMzYwYTogVmlyayBza3JcMzQxbmluZyAtIFN0b2ZuYVwzNjAvc2tyXDM0MVwzNjA6KSBUaiBUKiBFVAogCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDgKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAwOTIgMDAwMDAgbiAKMDAwMDAwMDE5OSAwMDAwMCBuIAowMDAwMDAwNDAyIDAwMDAwIG4gCjAwMDAwMDA0NzAgMDAwMDAgbiAKMDAwMDAwMDczMSAwMDAwMCBuIAowMDAwMDAwNzkwIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDFjMTc4MTk4ZmJkZmE1MWIyNTk5NWQ4OWQ0MTAyMDQzPjwxYzE3ODE5OGZiZGZhNTFiMjU5OTVkODlkNDEwMjA0Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNSAwIFIKL1Jvb3QgNCAwIFIKL1NpemUgOAo+PgpzdGFydHhyZWYKMTE4OAolJUVPRgo="
+            }
+          ]
+        },
+        "bodySha256": "67792e52159995ff5f3bd0a8a0a6a1f978c088658d2bba4ca2be884ad8f1bb87",
+        "captureSha256": "092819b016d9e2887d0ddc3ff1f8447a1ceb41c0d637f565228625c2a09e4da2"
+      },
+      "review": {
+        "fields": {
+          "/country": "IS",
+          "/taxId": "6002810469",
+          "/companyName": "Björgunarsveitin Garðar",
+          "/status": "active",
+          "/registryDetails/data/registrationOverview/kennitala": "6002810469",
+          "/registryDetails/data/registrationOverview/issuedOn": "2026-11-24"
+        },
+        "bodySha256": "67792e52159995ff5f3bd0a8a0a6a1f978c088658d2bba4ca2be884ad8f1bb87",
+        "captureSha256": "092819b016d9e2887d0ddc3ff1f8447a1ceb41c0d637f565228625c2a09e4da2"
+      },
+      "provenance": {
+        "originalObservationSha256": "cc3897b5be4bb443bf75a7791051160f716070b03109abfb4e9b77fce3853ee9",
+        "originalBodyHashes": {
+          "body": "a04c9ddfef85abad01b289e71ec8551d7d421d6d9b30f827c722c3a09d15f1b6",
+          "overview0": "d908c799e0ad692c532ef92498105028829a13c9f519b096e6bd36a007663dd9",
+          "overview1": "6b0b2495a934ff22618cad67d16084d0154cacd54b0d9050dc25be3ab01d7281",
+          "overview2": "d0ebbbcae13483803a81c789140637a328680a7f7464a0f8364cd8a90dcb557a",
+          "overview3": "17ca617c9d8eae731b21368638ea8ca8931b126d95d0f65ac390bdf60e6ca733",
+          "overview4": "122b5870013bcd91b5876abafd05d801cceb15a667252b0e39a5fd3978c09568"
+        },
+        "source": "https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala",
+        "preparation": "is-excerpt-v1: selected company HTML; session/cart tokens consistently redacted; PDF recreated from independently extracted identifier/date/status only; original hashes retained"
+      },
+      "category": "resolved",
+      "expectedValidation": "verifiedPositive",
+      "reviewer": "Codex source review",
+      "rationale": "Independent Poppler comparison confirms matching company identifier and unchanged active registration text in the source overview. Only its issue date and workflow validity date changed; all other prepared source facts match prior reviewed evidence. Expected issuedOn is read directly from the refreshed PDF. Earlier observation and review preserved."
+    },
+    "fd462efb09aa07b861d7ae65cbed8c2509304e18c7a3c27e0bb388510e0d5501": {
+      "observation": {
+        "id": "5505790499",
+        "checkedAt": "2026-11-24T09:40:24.187266711Z",
+        "capture": {
+          "httpStatus": 200,
+          "contentType": "text/html;charset=UTF-8",
+          "retryAfter": null,
+          "body": "<div class=\"company\"><h1>Björgunarsveitin Gerpir (5505790499)</h1><h2 class=\"subtitle\">Stofnað/Skráð: 15.05.1979</h2><table class=\"nozebra\">\n            <thead>\n            <tr>\n                <th>Póstfang</th>\n                <th>Lögheimili</th>\n                <th>Sveitarfélag</th>\n                <th>Rekstrarform</th>\n            </tr>\n            </thead>\n            <tbody>\n            <tr>\n                <td>Nesgötu 4 <br> 740 Neskaupstaður</td>\n                <td>Nesgötu 4 <br> 740 Neskaupstaður</td>\n                <td>7300 <br> Fjarðabyggð</td>\n                <td>N1 <br>Félagasamtök</td>\n            </tr>\n            </tbody>\n        </table><button class=\"tocart\" data-itemid=\"5505790499\" data-typeid=\"9\" type=\"button\">\n            Gjaldfrjálst yfirlit <br>(Registration overview - free of charge)\n        </button></div>",
+          "overviewResponses": [
+            {
+              "httpStatus": 200,
+              "contentType": "text/html;charset=UTF-8",
+              "encoding": "utf8",
+              "body": "{\"addCartItemResult\":true,\"cartItemCount\":1,\"shoppingCartUrl\":\"http://vefur.rsk.is/Vefverslun/Default.aspx?kid=FixtureCart\"}"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Eyða</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>5505790499</td><td class=\"text-left\">5505790499 Björgunarsveitin Gerpir - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"delete-button hide-text  border-0\" id=\"MainContent_ucVoruGrid_GridView1_Btn_Delete_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Delete\" type=\"submit\" value=\"Eyða\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_btnKaupa\" name=\"ctl00$MainContent$btnKaupa\" type=\"submit\" value=\"\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<form action=\"https://vefur.rsk.is/Vefverslun/ReturnPage.aspx?kid=FixtureCart\" id=\"PostForm\" name=\"PostForm\"><input name=\"ReferenceNumber\" type=\"hidden\" value=\"FixtureCart\"><input name=\"amount\" type=\"hidden\" value=\"0\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Sækja</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>5505790499</td><td class=\"text-left\">5505790499 Björgunarsveitin Gerpir - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "encoding": "base64",
+              "body": "JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0NvbnRlbnRzIDcgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgNiAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNCAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDYgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BdXRob3IgKGFub255bW91cykgL0NyZWF0aW9uRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9DcmVhdG9yIChhbm9ueW1vdXMpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0ICh1bnNwZWNpZmllZCkgL1RpdGxlICh1bnRpdGxlZCkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgMyAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0xlbmd0aCAzNDgKPj4Kc3RyZWFtCjEgMCAwIDEgMCAwIGNtICBCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAxIDAgMCAxIDQwIDc4MCBUbSAoUHJlcGFyZWQgc291cmNlIGV4Y2VycHQgLSBub3QgYW4gb2ZmaWNpYWwgZG9jdW1lbnQpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzUwIFRtIChZZmlybGl0IGxcMzY2Z2FcMzYwaWxhIDI0LjExLjIwMjYpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzI1IFRtIChLdDogNTUwNTc5LTA0OTkpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzAwIFRtIChTdGFcMzYwYTogVmlyayBza3JcMzQxbmluZyAtIFN0b2ZuYVwzNjAvc2tyXDM0MVwzNjA6KSBUaiBUKiBFVAogCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDgKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAwOTIgMDAwMDAgbiAKMDAwMDAwMDE5OSAwMDAwMCBuIAowMDAwMDAwNDAyIDAwMDAwIG4gCjAwMDAwMDA0NzAgMDAwMDAgbiAKMDAwMDAwMDczMSAwMDAwMCBuIAowMDAwMDAwNzkwIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDFjMTc4MTk4ZmJkZmE1MWIyNTk5NWQ4OWQ0MTAyMDQzPjwxYzE3ODE5OGZiZGZhNTFiMjU5OTVkODlkNDEwMjA0Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNSAwIFIKL1Jvb3QgNCAwIFIKL1NpemUgOAo+PgpzdGFydHhyZWYKMTE4OAolJUVPRgo="
+            }
+          ]
+        },
+        "bodySha256": "9c1223ab01c50bd64621db6a93b3234fdb1ab05558b26a40d791e6520ea05394",
+        "captureSha256": "9cb9545dd536aa8f17c92c36a8b1e211b8ec5b813a53b8e2cf5f93e9f019a27d"
+      },
+      "review": {
+        "fields": {
+          "/country": "IS",
+          "/taxId": "5505790499",
+          "/companyName": "Björgunarsveitin Gerpir",
+          "/status": "active",
+          "/registryDetails/data/registrationOverview/kennitala": "5505790499",
+          "/registryDetails/data/registrationOverview/issuedOn": "2026-11-24"
+        },
+        "bodySha256": "9c1223ab01c50bd64621db6a93b3234fdb1ab05558b26a40d791e6520ea05394",
+        "captureSha256": "9cb9545dd536aa8f17c92c36a8b1e211b8ec5b813a53b8e2cf5f93e9f019a27d"
+      },
+      "provenance": {
+        "originalObservationSha256": "77a4637171eb5f15fae862a6da67be1fd7019bbe31f71b749037cc82504e2df8",
+        "originalBodyHashes": {
+          "body": "d6796b059aa1f10d886889a952abe448e5cb70f644d3c282652eb15fa6d5ff47",
+          "overview0": "3c022ea082c3b9f64e534ed1b49079aa65017e7af3c2f37b3e121ac172e38082",
+          "overview1": "b1fb808137e6b227677cd87f9ba9dd730c7f5b4897de70955650a1acdd696797",
+          "overview2": "d2d67efdb781a637bb764319b5f141f19308be2c74e9292c1f5b70368251b199",
+          "overview3": "69dcf1cbae5a6c9b46eabea33cd7e4927588b1ecd633e271473ee94394860ea3",
+          "overview4": "ccfb0a69632dfd03ddda9de87e51e2ae8208e92c002395ef394ea81606a082ec"
+        },
+        "source": "https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala",
+        "preparation": "is-excerpt-v1: selected company HTML; session/cart tokens consistently redacted; PDF recreated from independently extracted identifier/date/status only; original hashes retained"
+      },
+      "category": "resolved",
+      "expectedValidation": "verifiedPositive",
+      "reviewer": "Codex source review",
+      "rationale": "Independent Poppler comparison confirms matching company identifier and unchanged active registration text in the source overview. Only its issue date and workflow validity date changed; all other prepared source facts match prior reviewed evidence. Expected issuedOn is read directly from the refreshed PDF. Earlier observation and review preserved."
+    },
+    "b78b7cceecde8097ebdec133ebde05d4e9f2f69af5e2f4a6c72d521bbb389fe9": {
+      "observation": {
+        "id": "6004881399",
+        "checkedAt": "2026-11-24T09:40:50.619372418Z",
+        "capture": {
+          "httpStatus": 200,
+          "contentType": "text/html;charset=UTF-8",
+          "retryAfter": null,
+          "body": "<div class=\"company\"><h1>Björgunarsveitin Grettir (6004881399)</h1><h2 class=\"subtitle\">Stofnað/Skráð: 20.04.1988</h2><table class=\"nozebra\">\n            <thead>\n            <tr>\n                <th>Póstfang</th>\n                <th>Lögheimili</th>\n                <th>Sveitarfélag</th>\n                <th>Rekstrarform</th>\n            </tr>\n            </thead>\n            <tbody>\n            <tr>\n                <td>Skólagötu <br> 565 Hofsós</td>\n                <td>Skólagötu <br> 565 Hofsós</td>\n                <td>5716 <br> Skagafjörður</td>\n                <td>N1 <br>Félagasamtök</td>\n            </tr>\n            </tbody>\n        </table><button class=\"tocart\" data-itemid=\"6004881399\" data-typeid=\"9\" type=\"button\">\n            Gjaldfrjálst yfirlit <br>(Registration overview - free of charge)\n        </button></div>",
+          "overviewResponses": [
+            {
+              "httpStatus": 200,
+              "contentType": "text/html;charset=UTF-8",
+              "encoding": "utf8",
+              "body": "{\"addCartItemResult\":true,\"cartItemCount\":1,\"shoppingCartUrl\":\"http://vefur.rsk.is/Vefverslun/Default.aspx?kid=FixtureCart\"}"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Eyða</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>6004881399</td><td class=\"text-left\">6004881399 Björgunarsveitin Grettir - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"delete-button hide-text  border-0\" id=\"MainContent_ucVoruGrid_GridView1_Btn_Delete_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Delete\" type=\"submit\" value=\"Eyða\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_btnKaupa\" name=\"ctl00$MainContent$btnKaupa\" type=\"submit\" value=\"\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<form action=\"https://vefur.rsk.is/Vefverslun/ReturnPage.aspx?kid=FixtureCart\" id=\"PostForm\" name=\"PostForm\"><input name=\"ReferenceNumber\" type=\"hidden\" value=\"FixtureCart\"><input name=\"amount\" type=\"hidden\" value=\"0\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Sækja</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>6004881399</td><td class=\"text-left\">6004881399 Björgunarsveitin Grettir - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "encoding": "base64",
+              "body": "JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0NvbnRlbnRzIDcgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgNiAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNCAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDYgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BdXRob3IgKGFub255bW91cykgL0NyZWF0aW9uRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9DcmVhdG9yIChhbm9ueW1vdXMpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0ICh1bnNwZWNpZmllZCkgL1RpdGxlICh1bnRpdGxlZCkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgMyAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0xlbmd0aCAzNDgKPj4Kc3RyZWFtCjEgMCAwIDEgMCAwIGNtICBCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAxIDAgMCAxIDQwIDc4MCBUbSAoUHJlcGFyZWQgc291cmNlIGV4Y2VycHQgLSBub3QgYW4gb2ZmaWNpYWwgZG9jdW1lbnQpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzUwIFRtIChZZmlybGl0IGxcMzY2Z2FcMzYwaWxhIDI0LjExLjIwMjYpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzI1IFRtIChLdDogNjAwNDg4LTEzOTkpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzAwIFRtIChTdGFcMzYwYTogVmlyayBza3JcMzQxbmluZyAtIFN0b2ZuYVwzNjAvc2tyXDM0MVwzNjA6KSBUaiBUKiBFVAogCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDgKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAwOTIgMDAwMDAgbiAKMDAwMDAwMDE5OSAwMDAwMCBuIAowMDAwMDAwNDAyIDAwMDAwIG4gCjAwMDAwMDA0NzAgMDAwMDAgbiAKMDAwMDAwMDczMSAwMDAwMCBuIAowMDAwMDAwNzkwIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDFjMTc4MTk4ZmJkZmE1MWIyNTk5NWQ4OWQ0MTAyMDQzPjwxYzE3ODE5OGZiZGZhNTFiMjU5OTVkODlkNDEwMjA0Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNSAwIFIKL1Jvb3QgNCAwIFIKL1NpemUgOAo+PgpzdGFydHhyZWYKMTE4OAolJUVPRgo="
+            }
+          ]
+        },
+        "bodySha256": "d21fd6e7acc5fca0cb76d3d31d9b2f133ec5ec7d7eb8c3f333e563868f7e4114",
+        "captureSha256": "7136d8d152c611bc34e56edf59b0e1a5b94852a3a5dfead4939280bb44681686"
+      },
+      "review": {
+        "fields": {
+          "/country": "IS",
+          "/taxId": "6004881399",
+          "/companyName": "Björgunarsveitin Grettir",
+          "/status": "active",
+          "/registryDetails/data/registrationOverview/kennitala": "6004881399",
+          "/registryDetails/data/registrationOverview/issuedOn": "2026-11-24"
+        },
+        "bodySha256": "d21fd6e7acc5fca0cb76d3d31d9b2f133ec5ec7d7eb8c3f333e563868f7e4114",
+        "captureSha256": "7136d8d152c611bc34e56edf59b0e1a5b94852a3a5dfead4939280bb44681686"
+      },
+      "provenance": {
+        "originalObservationSha256": "73f6eafe25c920c749273a2a98a7fa124bd48b101625e2a4f9f63798dc1ee25f",
+        "originalBodyHashes": {
+          "body": "5402ba46cee0ce75e62fdfa173c5e6808fc6f0d5b2174a5b69ae060623783e6d",
+          "overview0": "519182181eff9913033707359d4fa2b90d9eb79c79709aead7a8277b7a13ed34",
+          "overview1": "081d94b0441a000f51dba85a862977972b0097468717b352693df3e2d2827725",
+          "overview2": "d4703d12f2754ff4b23c6506223a7af36341f9a7f69f096d43e5f3ddbd081dc7",
+          "overview3": "a1ff5d0d32b6852363f4e859cb971a2b4d4b65b9f7e37710cfc5846d9826e9d2",
+          "overview4": "817403a06a112c31d0c0caa489ca706dde38b50ffcb7db406ae38d7c894c9a06"
+        },
+        "source": "https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala",
+        "preparation": "is-excerpt-v1: selected company HTML; session/cart tokens consistently redacted; PDF recreated from independently extracted identifier/date/status only; original hashes retained"
+      },
+      "category": "resolved",
+      "expectedValidation": "verifiedPositive",
+      "reviewer": "Codex source review",
+      "rationale": "Independent Poppler comparison confirms matching company identifier and unchanged active registration text in the source overview. Only its issue date and workflow validity date changed; all other prepared source facts match prior reviewed evidence. Expected issuedOn is read directly from the refreshed PDF. Earlier observation and review preserved."
+    },
+    "72781236ea5cc5614f039f2d792464b27346cd37c0582afea45314b1431279f0": {
+      "observation": {
+        "id": "4112810359",
+        "checkedAt": "2026-11-24T09:41:17.207078805Z",
+        "capture": {
+          "httpStatus": 200,
+          "contentType": "text/html;charset=UTF-8",
+          "retryAfter": null,
+          "body": "<div class=\"company\"><h1>Björgunarsveitin Hafliði (4112810359)</h1><h2 class=\"subtitle\">Stofnað/Skráð: 01.12.1981</h2><table class=\"nozebra\">\n            <thead>\n            <tr>\n                <th>Póstfang</th>\n                <th>Lögheimili</th>\n                <th>Sveitarfélag</th>\n                <th>Rekstrarform</th>\n            </tr>\n            </thead>\n            <tbody>\n            <tr>\n                <td>Fjarðarvegi 6 <br> 680 Þórshöfn</td>\n                <td>Fjarðarvegi 6 <br> 680 Þórshöfn</td>\n                <td>6710 <br> Langanesbyggð og Svalbarðshreppur</td>\n                <td>N1 <br>Félagasamtök</td>\n            </tr>\n            </tbody>\n        </table><button class=\"tocart\" data-itemid=\"4112810359\" data-typeid=\"9\" type=\"button\">\n            Gjaldfrjálst yfirlit <br>(Registration overview - free of charge)\n        </button></div>",
+          "overviewResponses": [
+            {
+              "httpStatus": 200,
+              "contentType": "text/html;charset=UTF-8",
+              "encoding": "utf8",
+              "body": "{\"addCartItemResult\":true,\"cartItemCount\":1,\"shoppingCartUrl\":\"http://vefur.rsk.is/Vefverslun/Default.aspx?kid=FixtureCart\"}"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Eyða</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>4112810359</td><td class=\"text-left\">4112810359 Björgunarsveitin Hafliði - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"delete-button hide-text  border-0\" id=\"MainContent_ucVoruGrid_GridView1_Btn_Delete_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Delete\" type=\"submit\" value=\"Eyða\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_btnKaupa\" name=\"ctl00$MainContent$btnKaupa\" type=\"submit\" value=\"\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<form action=\"https://vefur.rsk.is/Vefverslun/ReturnPage.aspx?kid=FixtureCart\" id=\"PostForm\" name=\"PostForm\"><input name=\"ReferenceNumber\" type=\"hidden\" value=\"FixtureCart\"><input name=\"amount\" type=\"hidden\" value=\"0\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Sækja</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>4112810359</td><td class=\"text-left\">4112810359 Björgunarsveitin Hafliði - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "encoding": "base64",
+              "body": "JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0NvbnRlbnRzIDcgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgNiAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNCAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDYgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BdXRob3IgKGFub255bW91cykgL0NyZWF0aW9uRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9DcmVhdG9yIChhbm9ueW1vdXMpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0ICh1bnNwZWNpZmllZCkgL1RpdGxlICh1bnRpdGxlZCkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgMyAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0xlbmd0aCAzNDgKPj4Kc3RyZWFtCjEgMCAwIDEgMCAwIGNtICBCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAxIDAgMCAxIDQwIDc4MCBUbSAoUHJlcGFyZWQgc291cmNlIGV4Y2VycHQgLSBub3QgYW4gb2ZmaWNpYWwgZG9jdW1lbnQpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzUwIFRtIChZZmlybGl0IGxcMzY2Z2FcMzYwaWxhIDI0LjExLjIwMjYpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzI1IFRtIChLdDogNDExMjgxLTAzNTkpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzAwIFRtIChTdGFcMzYwYTogVmlyayBza3JcMzQxbmluZyAtIFN0b2ZuYVwzNjAvc2tyXDM0MVwzNjA6KSBUaiBUKiBFVAogCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDgKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAwOTIgMDAwMDAgbiAKMDAwMDAwMDE5OSAwMDAwMCBuIAowMDAwMDAwNDAyIDAwMDAwIG4gCjAwMDAwMDA0NzAgMDAwMDAgbiAKMDAwMDAwMDczMSAwMDAwMCBuIAowMDAwMDAwNzkwIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDFjMTc4MTk4ZmJkZmE1MWIyNTk5NWQ4OWQ0MTAyMDQzPjwxYzE3ODE5OGZiZGZhNTFiMjU5OTVkODlkNDEwMjA0Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNSAwIFIKL1Jvb3QgNCAwIFIKL1NpemUgOAo+PgpzdGFydHhyZWYKMTE4OAolJUVPRgo="
+            }
+          ]
+        },
+        "bodySha256": "b71c1d2a01f12c05caf97695863d74140747ecb73acad647f3a8c8398aa97d80",
+        "captureSha256": "34fa51a8bc271e49ee2ad80d0bcdf01d7027679296c896e0f58570384cd71a34"
+      },
+      "review": {
+        "fields": {
+          "/country": "IS",
+          "/taxId": "4112810359",
+          "/companyName": "Björgunarsveitin Hafliði",
+          "/status": "active",
+          "/registryDetails/data/registrationOverview/kennitala": "4112810359",
+          "/registryDetails/data/registrationOverview/issuedOn": "2026-11-24"
+        },
+        "bodySha256": "b71c1d2a01f12c05caf97695863d74140747ecb73acad647f3a8c8398aa97d80",
+        "captureSha256": "34fa51a8bc271e49ee2ad80d0bcdf01d7027679296c896e0f58570384cd71a34"
+      },
+      "provenance": {
+        "originalObservationSha256": "938c1622de0b4832422958b355e576c23c422d0681d6b39ce32aab148f3d0e5e",
+        "originalBodyHashes": {
+          "body": "c83ea267f138fc814b2e273fef65ca98f5f01d5459ef3c9a3608a91052bf5837",
+          "overview0": "c54b484ede3d3454aa4048be77d11a52ad97a6d7b0f94cc9f77863714236fe9a",
+          "overview1": "ff459f1e5493a5b9c8004b0514b8ae4bdff577ce887c6f9d81f1e733a7a46fa5",
+          "overview2": "1af88bc3df69f9772ce465a6b4b6b08462dd924920e8c1fc891fd476b5d36316",
+          "overview3": "44413adcbea17736d355692ed54a9ff06e8857e0986d9890f28168e6da03c871",
+          "overview4": "af07984ef0489280d7da5ddaf401bb5cb3c7b79c7c6490f3569fd736a0680796"
+        },
+        "source": "https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala",
+        "preparation": "is-excerpt-v1: selected company HTML; session/cart tokens consistently redacted; PDF recreated from independently extracted identifier/date/status only; original hashes retained"
+      },
+      "category": "resolved",
+      "expectedValidation": "verifiedPositive",
+      "reviewer": "Codex source review",
+      "rationale": "Independent Poppler comparison confirms matching company identifier and unchanged active registration text in the source overview. Only its issue date and workflow validity date changed; all other prepared source facts match prior reviewed evidence. Expected issuedOn is read directly from the refreshed PDF. Earlier observation and review preserved."
+    },
+    "6a7c0966d8a0dc5783d9313a71c5237f2f951655e0cfba625a9f0a59d5155a34": {
+      "observation": {
+        "id": "4304790249",
+        "checkedAt": "2026-11-24T09:41:43.542805262Z",
+        "capture": {
+          "httpStatus": 200,
+          "contentType": "text/html;charset=UTF-8",
+          "retryAfter": null,
+          "body": "<div class=\"company\"><h1>Björgunarsveitin Heiðar (4304790249)</h1><h2 class=\"subtitle\">Stofnað/Skráð: 03.04.1979</h2><table class=\"nozebra\">\n            <thead>\n            <tr>\n                <th>Póstfang</th>\n                <th>Lögheimili</th>\n                <th>Sveitarfélag</th>\n                <th>Rekstrarform</th>\n            </tr>\n            </thead>\n            <tbody>\n            <tr>\n                <td>Varmalandi <br> 311 Borgarnes</td>\n                <td>Varmalandi <br> 311 Borgarnes</td>\n                <td>3609 <br> Borgarbyggð</td>\n                <td>N1 <br>Félagasamtök</td>\n            </tr>\n            </tbody>\n        </table><button class=\"tocart\" data-itemid=\"4304790249\" data-typeid=\"9\" type=\"button\">\n            Gjaldfrjálst yfirlit <br>(Registration overview - free of charge)\n        </button></div>",
+          "overviewResponses": [
+            {
+              "httpStatus": 200,
+              "contentType": "text/html;charset=UTF-8",
+              "encoding": "utf8",
+              "body": "{\"addCartItemResult\":true,\"cartItemCount\":1,\"shoppingCartUrl\":\"http://vefur.rsk.is/Vefverslun/Default.aspx?kid=FixtureCart\"}"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Eyða</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>4304790249</td><td class=\"text-left\">4304790249 Björgunarsveitin Heiðar - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"delete-button hide-text  border-0\" id=\"MainContent_ucVoruGrid_GridView1_Btn_Delete_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Delete\" type=\"submit\" value=\"Eyða\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_btnKaupa\" name=\"ctl00$MainContent$btnKaupa\" type=\"submit\" value=\"\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<form action=\"https://vefur.rsk.is/Vefverslun/ReturnPage.aspx?kid=FixtureCart\" id=\"PostForm\" name=\"PostForm\"><input name=\"ReferenceNumber\" type=\"hidden\" value=\"FixtureCart\"><input name=\"amount\" type=\"hidden\" value=\"0\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Sækja</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>4304790249</td><td class=\"text-left\">4304790249 Björgunarsveitin Heiðar - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "encoding": "base64",
+              "body": "JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0NvbnRlbnRzIDcgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgNiAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNCAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDYgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BdXRob3IgKGFub255bW91cykgL0NyZWF0aW9uRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9DcmVhdG9yIChhbm9ueW1vdXMpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0ICh1bnNwZWNpZmllZCkgL1RpdGxlICh1bnRpdGxlZCkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgMyAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0xlbmd0aCAzNDgKPj4Kc3RyZWFtCjEgMCAwIDEgMCAwIGNtICBCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAxIDAgMCAxIDQwIDc4MCBUbSAoUHJlcGFyZWQgc291cmNlIGV4Y2VycHQgLSBub3QgYW4gb2ZmaWNpYWwgZG9jdW1lbnQpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzUwIFRtIChZZmlybGl0IGxcMzY2Z2FcMzYwaWxhIDI0LjExLjIwMjYpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzI1IFRtIChLdDogNDMwNDc5LTAyNDkpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzAwIFRtIChTdGFcMzYwYTogVmlyayBza3JcMzQxbmluZyAtIFN0b2ZuYVwzNjAvc2tyXDM0MVwzNjA6KSBUaiBUKiBFVAogCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDgKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAwOTIgMDAwMDAgbiAKMDAwMDAwMDE5OSAwMDAwMCBuIAowMDAwMDAwNDAyIDAwMDAwIG4gCjAwMDAwMDA0NzAgMDAwMDAgbiAKMDAwMDAwMDczMSAwMDAwMCBuIAowMDAwMDAwNzkwIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDFjMTc4MTk4ZmJkZmE1MWIyNTk5NWQ4OWQ0MTAyMDQzPjwxYzE3ODE5OGZiZGZhNTFiMjU5OTVkODlkNDEwMjA0Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNSAwIFIKL1Jvb3QgNCAwIFIKL1NpemUgOAo+PgpzdGFydHhyZWYKMTE4OAolJUVPRgo="
+            }
+          ]
+        },
+        "bodySha256": "61fd56ef850cdbb8a1b406e47fd7703bdbfb2b68381119937327db8cbcd30a78",
+        "captureSha256": "88a7363fd738a5e13789ee3ade3bd341181b2fb51f269d3c43a34a3e87df3da0"
+      },
+      "review": {
+        "fields": {
+          "/country": "IS",
+          "/taxId": "4304790249",
+          "/companyName": "Björgunarsveitin Heiðar",
+          "/status": "active",
+          "/registryDetails/data/registrationOverview/kennitala": "4304790249",
+          "/registryDetails/data/registrationOverview/issuedOn": "2026-11-24"
+        },
+        "bodySha256": "61fd56ef850cdbb8a1b406e47fd7703bdbfb2b68381119937327db8cbcd30a78",
+        "captureSha256": "88a7363fd738a5e13789ee3ade3bd341181b2fb51f269d3c43a34a3e87df3da0"
+      },
+      "provenance": {
+        "originalObservationSha256": "c9a6ea6d3ecdc449d4622324467dafc2505c93ede773302cf34ece5f335904c6",
+        "originalBodyHashes": {
+          "body": "df9b090d40988997bf0f4e088c5be87f00abc5f42fa519c20fdb5977be0bbf00",
+          "overview0": "d6ecc6967508010d7427ed0c2e1db4763b01e9e784ec83eab5401369cbdc2c4d",
+          "overview1": "c33dd2d4ec8e024e0f5fbd52d3e985d3cff550041e3c454ba901c7e9cf95dac3",
+          "overview2": "13305004000ee0c44af81469d30122b8e5e3759142df31c0d37fad4e93984fcf",
+          "overview3": "3c6d7aa11f942adb11ffae123c9c6900698f396dddbbb3bcf0a41575579f08da",
+          "overview4": "5ffe7dbbd76cd7d29b59830bba0406c6f8dd993a74fcbf3de96253412f23704e"
+        },
+        "source": "https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala",
+        "preparation": "is-excerpt-v1: selected company HTML; session/cart tokens consistently redacted; PDF recreated from independently extracted identifier/date/status only; original hashes retained"
+      },
+      "category": "resolved",
+      "expectedValidation": "verifiedPositive",
+      "reviewer": "Codex source review",
+      "rationale": "Independent Poppler comparison confirms matching company identifier and unchanged active registration text in the source overview. Only its issue date and workflow validity date changed; all other prepared source facts match prior reviewed evidence. Expected issuedOn is read directly from the refreshed PDF. Earlier observation and review preserved."
+    },
+    "784f26e42c9065c4c66a60d93888fbd993ffc159ad95b8180c61b5a735568558": {
+      "observation": {
+        "id": "4811992989",
+        "checkedAt": "2026-11-24T09:42:09.779759219Z",
+        "capture": {
+          "httpStatus": 200,
+          "contentType": "text/html;charset=UTF-8",
+          "retryAfter": null,
+          "body": "<div class=\"company\"><h1>Björgunarsveitin Hérað (4811992989)</h1><h2 class=\"subtitle\">Stofnað/Skráð: 08.11.1999</h2><table class=\"nozebra\">\n            <thead>\n            <tr>\n                <th>Póstfang</th>\n                <th>Lögheimili</th>\n                <th>Sveitarfélag</th>\n                <th>Rekstrarform</th>\n            </tr>\n            </thead>\n            <tbody>\n            <tr>\n                <td>Pósthólf 90 <br> 700 Egilsstaðir</td>\n                <td>Miðási 1-5 <br> 700 Egilsstaðir</td>\n                <td>7400 <br> Múlaþing</td>\n                <td>N1 <br>Félagasamtök</td>\n            </tr>\n            </tbody>\n        </table><button class=\"tocart\" data-itemid=\"4811992989\" data-typeid=\"9\" type=\"button\">\n            Gjaldfrjálst yfirlit <br>(Registration overview - free of charge)\n        </button></div>",
+          "overviewResponses": [
+            {
+              "httpStatus": 200,
+              "contentType": "text/html;charset=UTF-8",
+              "encoding": "utf8",
+              "body": "{\"addCartItemResult\":true,\"cartItemCount\":1,\"shoppingCartUrl\":\"http://vefur.rsk.is/Vefverslun/Default.aspx?kid=FixtureCart\"}"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Eyða</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>4811992989</td><td class=\"text-left\">4811992989 Björgunarsveitin Hérað - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"delete-button hide-text  border-0\" id=\"MainContent_ucVoruGrid_GridView1_Btn_Delete_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Delete\" type=\"submit\" value=\"Eyða\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_btnKaupa\" name=\"ctl00$MainContent$btnKaupa\" type=\"submit\" value=\"\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<form action=\"https://vefur.rsk.is/Vefverslun/ReturnPage.aspx?kid=FixtureCart\" id=\"PostForm\" name=\"PostForm\"><input name=\"ReferenceNumber\" type=\"hidden\" value=\"FixtureCart\"><input name=\"amount\" type=\"hidden\" value=\"0\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Sækja</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>4811992989</td><td class=\"text-left\">4811992989 Björgunarsveitin Hérað - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "encoding": "base64",
+              "body": "JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0NvbnRlbnRzIDcgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgNiAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNCAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDYgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BdXRob3IgKGFub255bW91cykgL0NyZWF0aW9uRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9DcmVhdG9yIChhbm9ueW1vdXMpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0ICh1bnNwZWNpZmllZCkgL1RpdGxlICh1bnRpdGxlZCkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgMyAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0xlbmd0aCAzNDgKPj4Kc3RyZWFtCjEgMCAwIDEgMCAwIGNtICBCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAxIDAgMCAxIDQwIDc4MCBUbSAoUHJlcGFyZWQgc291cmNlIGV4Y2VycHQgLSBub3QgYW4gb2ZmaWNpYWwgZG9jdW1lbnQpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzUwIFRtIChZZmlybGl0IGxcMzY2Z2FcMzYwaWxhIDI0LjExLjIwMjYpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzI1IFRtIChLdDogNDgxMTk5LTI5ODkpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzAwIFRtIChTdGFcMzYwYTogVmlyayBza3JcMzQxbmluZyAtIFN0b2ZuYVwzNjAvc2tyXDM0MVwzNjA6KSBUaiBUKiBFVAogCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDgKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAwOTIgMDAwMDAgbiAKMDAwMDAwMDE5OSAwMDAwMCBuIAowMDAwMDAwNDAyIDAwMDAwIG4gCjAwMDAwMDA0NzAgMDAwMDAgbiAKMDAwMDAwMDczMSAwMDAwMCBuIAowMDAwMDAwNzkwIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDFjMTc4MTk4ZmJkZmE1MWIyNTk5NWQ4OWQ0MTAyMDQzPjwxYzE3ODE5OGZiZGZhNTFiMjU5OTVkODlkNDEwMjA0Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNSAwIFIKL1Jvb3QgNCAwIFIKL1NpemUgOAo+PgpzdGFydHhyZWYKMTE4OAolJUVPRgo="
+            }
+          ]
+        },
+        "bodySha256": "dcb9fb9b75ea987ca2476e43243d66f6b05e63afe8d507791c3e056d152cc569",
+        "captureSha256": "6b8804eac87dc0d1f7a2bcbad6ef562f35d761140c77396d790d00dbbc630aec"
+      },
+      "review": {
+        "fields": {
+          "/country": "IS",
+          "/taxId": "4811992989",
+          "/companyName": "Björgunarsveitin Hérað",
+          "/status": "active",
+          "/registryDetails/data/registrationOverview/kennitala": "4811992989",
+          "/registryDetails/data/registrationOverview/issuedOn": "2026-11-24"
+        },
+        "bodySha256": "dcb9fb9b75ea987ca2476e43243d66f6b05e63afe8d507791c3e056d152cc569",
+        "captureSha256": "6b8804eac87dc0d1f7a2bcbad6ef562f35d761140c77396d790d00dbbc630aec"
+      },
+      "provenance": {
+        "originalObservationSha256": "c863fc8fdc3aee415b2d031fe3a23b8ccf9178c9f0ade44c2735652a7bc30098",
+        "originalBodyHashes": {
+          "body": "748eaa098826a495ce464580648f8178c124fd8aade224bca66ae503d3fc9c9a",
+          "overview0": "e414a581490202d2f985cc7b6cf2f509f459ae5d222a60f69724b209c12b631e",
+          "overview1": "8339b6de74a4f2030b89a2bcf4e9ed38b460918a720930c1852ff4b7579d36ca",
+          "overview2": "ee0fe9c0bf67cc77676359c7c92de0fd488ae95c5b50e46f0f80c67f754058be",
+          "overview3": "c0733c220f748e92ab5d49897ac8f13b728f2dc247d3ce5e0e30c3b8989b24b3",
+          "overview4": "b9f725d8126f8b4e08fec60e62bc2a1597619b6074047a045f7ff55a70a57c2f"
+        },
+        "source": "https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala",
+        "preparation": "is-excerpt-v1: selected company HTML; session/cart tokens consistently redacted; PDF recreated from independently extracted identifier/date/status only; original hashes retained"
+      },
+      "category": "resolved",
+      "expectedValidation": "verifiedPositive",
+      "reviewer": "Codex source review",
+      "rationale": "Independent Poppler comparison confirms matching company identifier and unchanged active registration text in the source overview. Only its issue date and workflow validity date changed; all other prepared source facts match prior reviewed evidence. Expected issuedOn is read directly from the refreshed PDF. Earlier observation and review preserved."
+    },
+    "ff0d8f8f78cc7655dbb478f6b23d343528416bb229d3d325b57d8a0c776face6": {
+      "observation": {
+        "id": "7003070930",
+        "checkedAt": "2026-11-24T09:42:36.475538842Z",
+        "capture": {
+          "httpStatus": 200,
+          "contentType": "text/html;charset=UTF-8",
+          "retryAfter": null,
+          "body": "<div class=\"company\"><h1>Björgunarsveitin Húnar (7003070930)</h1><h2 class=\"subtitle\">Stofnað/Skráð: 24.02.2007</h2><table class=\"nozebra\">\n            <thead>\n            <tr>\n                <th>Póstfang</th>\n                <th>Lögheimili</th>\n                <th>Sveitarfélag</th>\n                <th>Rekstrarform</th>\n            </tr>\n            </thead>\n            <tbody>\n            <tr>\n                <td>Höfðabraut 30 <br> 530 Hvammstangi</td>\n                <td>Höfðabraut 30 <br> 530 Hvammstangi</td>\n                <td>5508 <br> Húnaþing vestra</td>\n                <td>N1 <br>Félagasamtök</td>\n            </tr>\n            </tbody>\n        </table><button class=\"tocart\" data-itemid=\"7003070930\" data-typeid=\"9\" type=\"button\">\n            Gjaldfrjálst yfirlit <br>(Registration overview - free of charge)\n        </button></div>",
+          "overviewResponses": [
+            {
+              "httpStatus": 200,
+              "contentType": "text/html;charset=UTF-8",
+              "encoding": "utf8",
+              "body": "{\"addCartItemResult\":true,\"cartItemCount\":1,\"shoppingCartUrl\":\"http://vefur.rsk.is/Vefverslun/Default.aspx?kid=FixtureCart\"}"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Eyða</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>7003070930</td><td class=\"text-left\">7003070930 Björgunarsveitin Húnar - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"delete-button hide-text  border-0\" id=\"MainContent_ucVoruGrid_GridView1_Btn_Delete_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Delete\" type=\"submit\" value=\"Eyða\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_btnKaupa\" name=\"ctl00$MainContent$btnKaupa\" type=\"submit\" value=\"\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<form action=\"https://vefur.rsk.is/Vefverslun/ReturnPage.aspx?kid=FixtureCart\" id=\"PostForm\" name=\"PostForm\"><input name=\"ReferenceNumber\" type=\"hidden\" value=\"FixtureCart\"><input name=\"amount\" type=\"hidden\" value=\"0\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Sækja</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>7003070930</td><td class=\"text-left\">7003070930 Björgunarsveitin Húnar - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "encoding": "base64",
+              "body": "JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0NvbnRlbnRzIDcgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgNiAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNCAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDYgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BdXRob3IgKGFub255bW91cykgL0NyZWF0aW9uRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9DcmVhdG9yIChhbm9ueW1vdXMpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0ICh1bnNwZWNpZmllZCkgL1RpdGxlICh1bnRpdGxlZCkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgMyAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0xlbmd0aCAzNDgKPj4Kc3RyZWFtCjEgMCAwIDEgMCAwIGNtICBCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAxIDAgMCAxIDQwIDc4MCBUbSAoUHJlcGFyZWQgc291cmNlIGV4Y2VycHQgLSBub3QgYW4gb2ZmaWNpYWwgZG9jdW1lbnQpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzUwIFRtIChZZmlybGl0IGxcMzY2Z2FcMzYwaWxhIDI0LjExLjIwMjYpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzI1IFRtIChLdDogNzAwMzA3LTA5MzApIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzAwIFRtIChTdGFcMzYwYTogVmlyayBza3JcMzQxbmluZyAtIFN0b2ZuYVwzNjAvc2tyXDM0MVwzNjA6KSBUaiBUKiBFVAogCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDgKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAwOTIgMDAwMDAgbiAKMDAwMDAwMDE5OSAwMDAwMCBuIAowMDAwMDAwNDAyIDAwMDAwIG4gCjAwMDAwMDA0NzAgMDAwMDAgbiAKMDAwMDAwMDczMSAwMDAwMCBuIAowMDAwMDAwNzkwIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDFjMTc4MTk4ZmJkZmE1MWIyNTk5NWQ4OWQ0MTAyMDQzPjwxYzE3ODE5OGZiZGZhNTFiMjU5OTVkODlkNDEwMjA0Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNSAwIFIKL1Jvb3QgNCAwIFIKL1NpemUgOAo+PgpzdGFydHhyZWYKMTE4OAolJUVPRgo="
+            }
+          ]
+        },
+        "bodySha256": "01c261f7aebeaab6832802e788927d6c6d29b11c37f9f81acbd0a01301e219e1",
+        "captureSha256": "a7f8024535339f85cadefb137342779038cfb7e64cb416dbabbd13c778487faa"
+      },
+      "review": {
+        "fields": {
+          "/country": "IS",
+          "/taxId": "7003070930",
+          "/companyName": "Björgunarsveitin Húnar",
+          "/status": "active",
+          "/registryDetails/data/registrationOverview/kennitala": "7003070930",
+          "/registryDetails/data/registrationOverview/issuedOn": "2026-11-24"
+        },
+        "bodySha256": "01c261f7aebeaab6832802e788927d6c6d29b11c37f9f81acbd0a01301e219e1",
+        "captureSha256": "a7f8024535339f85cadefb137342779038cfb7e64cb416dbabbd13c778487faa"
+      },
+      "provenance": {
+        "originalObservationSha256": "0a65bfab1a206504550981bcef79a6a3864a5dea32dc75c72f211f3fc381555f",
+        "originalBodyHashes": {
+          "body": "4ec7f7c1a9d223aecb57970f53dadd7ffc29b13985aa3d1f51da531edd99a48a",
+          "overview0": "83bed96b1dde642a87e04e575e685a190547da143bbfe966ffdbf8c4ad3f0433",
+          "overview1": "2ee044884d8f01b4f593d55738293a31b52798968d16771cee9c816b34cad03c",
+          "overview2": "452f6cd7788198f6d066e042b486daaf7edbaaa6fe60d2ee1278805d3a4a39ef",
+          "overview3": "227e602699e2f6f3e02c730d43d8330f31006bdebc1181dc2a5f24fea2c0580e",
+          "overview4": "19b0b2d4fed5e6d79c5ff9356013c2ce5ffbc9bb11a749d00f2bcde86947cdf4"
+        },
+        "source": "https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala",
+        "preparation": "is-excerpt-v1: selected company HTML; session/cart tokens consistently redacted; PDF recreated from independently extracted identifier/date/status only; original hashes retained"
+      },
+      "category": "resolved",
+      "expectedValidation": "verifiedPositive",
+      "reviewer": "Codex source review",
+      "rationale": "Independent Poppler comparison confirms matching company identifier and unchanged active registration text in the source overview. Only its issue date and workflow validity date changed; all other prepared source facts match prior reviewed evidence. Expected issuedOn is read directly from the refreshed PDF. Earlier observation and review preserved."
+    },
+    "b2ddb850a65fd492d3f672d6dbe252d6abb5409849b5f0fb88aad18e6cb1ab1b": {
+      "observation": {
+        "id": "5006922199",
+        "checkedAt": "2026-11-24T09:43:03.564331632Z",
+        "capture": {
+          "httpStatus": 200,
+          "contentType": "text/html;charset=UTF-8",
+          "retryAfter": null,
+          "body": "<div class=\"company\"><h1>Björgunarsveitin Ingunn (5006922199)</h1><h2 class=\"subtitle\">Stofnað/Skráð: 10.06.1992</h2><table class=\"nozebra\">\n            <thead>\n            <tr>\n                <th>Póstfang</th>\n                <th>Lögheimili</th>\n                <th>Sveitarfélag</th>\n                <th>Rekstrarform</th>\n            </tr>\n            </thead>\n            <tbody>\n            <tr>\n                <td>Lindarskógur 7 <br> 840 Laugarvatn</td>\n                <td>Lindarskógur 7 <br> 840 Laugarvatn</td>\n                <td>8721 <br> Bláskógabyggð</td>\n                <td>N1 <br>Félagasamtök</td>\n            </tr>\n            </tbody>\n        </table><button class=\"tocart\" data-itemid=\"5006922199\" data-typeid=\"9\" type=\"button\">\n            Gjaldfrjálst yfirlit <br>(Registration overview - free of charge)\n        </button></div>",
+          "overviewResponses": [
+            {
+              "httpStatus": 200,
+              "contentType": "text/html;charset=UTF-8",
+              "encoding": "utf8",
+              "body": "{\"addCartItemResult\":true,\"cartItemCount\":1,\"shoppingCartUrl\":\"http://vefur.rsk.is/Vefverslun/Default.aspx?kid=FixtureCart\"}"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Eyða</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>5006922199</td><td class=\"text-left\">5006922199 Björgunarsveitin Ingunn - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"delete-button hide-text  border-0\" id=\"MainContent_ucVoruGrid_GridView1_Btn_Delete_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Delete\" type=\"submit\" value=\"Eyða\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_btnKaupa\" name=\"ctl00$MainContent$btnKaupa\" type=\"submit\" value=\"\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<form action=\"https://vefur.rsk.is/Vefverslun/ReturnPage.aspx?kid=FixtureCart\" id=\"PostForm\" name=\"PostForm\"><input name=\"ReferenceNumber\" type=\"hidden\" value=\"FixtureCart\"><input name=\"amount\" type=\"hidden\" value=\"0\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Sækja</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>5006922199</td><td class=\"text-left\">5006922199 Björgunarsveitin Ingunn - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "encoding": "base64",
+              "body": "JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0NvbnRlbnRzIDcgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgNiAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNCAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDYgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BdXRob3IgKGFub255bW91cykgL0NyZWF0aW9uRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9DcmVhdG9yIChhbm9ueW1vdXMpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0ICh1bnNwZWNpZmllZCkgL1RpdGxlICh1bnRpdGxlZCkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgMyAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0xlbmd0aCAzNDgKPj4Kc3RyZWFtCjEgMCAwIDEgMCAwIGNtICBCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAxIDAgMCAxIDQwIDc4MCBUbSAoUHJlcGFyZWQgc291cmNlIGV4Y2VycHQgLSBub3QgYW4gb2ZmaWNpYWwgZG9jdW1lbnQpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzUwIFRtIChZZmlybGl0IGxcMzY2Z2FcMzYwaWxhIDI0LjExLjIwMjYpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzI1IFRtIChLdDogNTAwNjkyLTIxOTkpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzAwIFRtIChTdGFcMzYwYTogVmlyayBza3JcMzQxbmluZyAtIFN0b2ZuYVwzNjAvc2tyXDM0MVwzNjA6KSBUaiBUKiBFVAogCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDgKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAwOTIgMDAwMDAgbiAKMDAwMDAwMDE5OSAwMDAwMCBuIAowMDAwMDAwNDAyIDAwMDAwIG4gCjAwMDAwMDA0NzAgMDAwMDAgbiAKMDAwMDAwMDczMSAwMDAwMCBuIAowMDAwMDAwNzkwIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDFjMTc4MTk4ZmJkZmE1MWIyNTk5NWQ4OWQ0MTAyMDQzPjwxYzE3ODE5OGZiZGZhNTFiMjU5OTVkODlkNDEwMjA0Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNSAwIFIKL1Jvb3QgNCAwIFIKL1NpemUgOAo+PgpzdGFydHhyZWYKMTE4OAolJUVPRgo="
+            }
+          ]
+        },
+        "bodySha256": "ec986899a866bf553641cfa9111f0306ac763d4a9f55ca14e12f2d3a1e90fa6e",
+        "captureSha256": "57d744b77cef5799c7067048a56c9605e4727f6f804071d6740fd8e996d92567"
+      },
+      "review": {
+        "fields": {
+          "/country": "IS",
+          "/taxId": "5006922199",
+          "/companyName": "Björgunarsveitin Ingunn",
+          "/status": "active",
+          "/registryDetails/data/registrationOverview/kennitala": "5006922199",
+          "/registryDetails/data/registrationOverview/issuedOn": "2026-11-24"
+        },
+        "bodySha256": "ec986899a866bf553641cfa9111f0306ac763d4a9f55ca14e12f2d3a1e90fa6e",
+        "captureSha256": "57d744b77cef5799c7067048a56c9605e4727f6f804071d6740fd8e996d92567"
+      },
+      "provenance": {
+        "originalObservationSha256": "823c268840fc4e7d7f8bea64f893f2cc79fc2aaa57e09d808607a0a9523ab022",
+        "originalBodyHashes": {
+          "body": "459a3d423d36a7e349f53a22973f2074256c15a3958769bf0e20034640274aa9",
+          "overview0": "ae0d3b440f6493fee4237fe69d8cdc17e56a2c821b7075dfbe0f76c4e3438682",
+          "overview1": "93cba83bde046a1688aba31671ff99d86ff2eeccce2c6566e656a00ad8ec09a5",
+          "overview2": "f5df0906b8d9447e8da9535d0a4ae26a41371335d0309695127d2c156f1cfd4c",
+          "overview3": "46d7e8d42f963f62e291f79606514cd6f2606bda55843b610311386c895beb55",
+          "overview4": "17e6c3d949af2ab8287f97fd71ff8b9a7d2d269e51bd9c62f649dd7e5fbf622b"
+        },
+        "source": "https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala",
+        "preparation": "is-excerpt-v1: selected company HTML; session/cart tokens consistently redacted; PDF recreated from independently extracted identifier/date/status only; original hashes retained"
+      },
+      "category": "resolved",
+      "expectedValidation": "verifiedPositive",
+      "reviewer": "Codex source review",
+      "rationale": "Independent Poppler comparison confirms matching company identifier and unchanged active registration text in the source overview. Only its issue date and workflow validity date changed; all other prepared source facts match prior reviewed evidence. Expected issuedOn is read directly from the refreshed PDF. Earlier observation and review preserved."
+    },
+    "cf652a875f1455d3c00684960e4d4979fbeee5f7fd3ac3eb41d8c4e6b2628ec9": {
+      "observation": {
+        "id": "5804840349",
+        "checkedAt": "2026-11-24T09:43:30.697373172Z",
+        "capture": {
+          "httpStatus": 200,
+          "contentType": "text/html;charset=UTF-8",
+          "retryAfter": null,
+          "body": "<div class=\"company\"><h1>Björgunarsveitin Ísólfur (5804840349)</h1><h2 class=\"subtitle\">Stofnað/Skráð: 18.04.1984</h2><table class=\"nozebra\">\n            <thead>\n            <tr>\n                <th>Póstfang</th>\n                <th>Lögheimili</th>\n                <th>Sveitarfélag</th>\n                <th>Rekstrarform</th>\n            </tr>\n            </thead>\n            <tbody>\n            <tr>\n                <td>Hafnargötu 15 <br> 710 Seyðisfjörður</td>\n                <td>Hafnargötu 15 <br> 710 Seyðisfjörður</td>\n                <td>7400 <br> Múlaþing</td>\n                <td>N1 <br>Félagasamtök</td>\n            </tr>\n            </tbody>\n        </table><button class=\"tocart\" data-itemid=\"5804840349\" data-typeid=\"9\" type=\"button\">\n            Gjaldfrjálst yfirlit <br>(Registration overview - free of charge)\n        </button></div>",
+          "overviewResponses": [
+            {
+              "httpStatus": 200,
+              "contentType": "text/html;charset=UTF-8",
+              "encoding": "utf8",
+              "body": "{\"addCartItemResult\":true,\"cartItemCount\":1,\"shoppingCartUrl\":\"http://vefur.rsk.is/Vefverslun/Default.aspx?kid=FixtureCart\"}"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Eyða</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>5804840349</td><td class=\"text-left\">5804840349 Björgunarsveitin Ísólfur - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"delete-button hide-text  border-0\" id=\"MainContent_ucVoruGrid_GridView1_Btn_Delete_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Delete\" type=\"submit\" value=\"Eyða\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_btnKaupa\" name=\"ctl00$MainContent$btnKaupa\" type=\"submit\" value=\"\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<form action=\"https://vefur.rsk.is/Vefverslun/ReturnPage.aspx?kid=FixtureCart\" id=\"PostForm\" name=\"PostForm\"><input name=\"ReferenceNumber\" type=\"hidden\" value=\"FixtureCart\"><input name=\"amount\" type=\"hidden\" value=\"0\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Sækja</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>5804840349</td><td class=\"text-left\">5804840349 Björgunarsveitin Ísólfur - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "encoding": "base64",
+              "body": "JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0NvbnRlbnRzIDcgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgNiAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNCAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDYgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BdXRob3IgKGFub255bW91cykgL0NyZWF0aW9uRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9DcmVhdG9yIChhbm9ueW1vdXMpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0ICh1bnNwZWNpZmllZCkgL1RpdGxlICh1bnRpdGxlZCkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgMyAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0xlbmd0aCAzNDgKPj4Kc3RyZWFtCjEgMCAwIDEgMCAwIGNtICBCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAxIDAgMCAxIDQwIDc4MCBUbSAoUHJlcGFyZWQgc291cmNlIGV4Y2VycHQgLSBub3QgYW4gb2ZmaWNpYWwgZG9jdW1lbnQpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzUwIFRtIChZZmlybGl0IGxcMzY2Z2FcMzYwaWxhIDI0LjExLjIwMjYpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzI1IFRtIChLdDogNTgwNDg0LTAzNDkpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzAwIFRtIChTdGFcMzYwYTogVmlyayBza3JcMzQxbmluZyAtIFN0b2ZuYVwzNjAvc2tyXDM0MVwzNjA6KSBUaiBUKiBFVAogCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDgKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAwOTIgMDAwMDAgbiAKMDAwMDAwMDE5OSAwMDAwMCBuIAowMDAwMDAwNDAyIDAwMDAwIG4gCjAwMDAwMDA0NzAgMDAwMDAgbiAKMDAwMDAwMDczMSAwMDAwMCBuIAowMDAwMDAwNzkwIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDFjMTc4MTk4ZmJkZmE1MWIyNTk5NWQ4OWQ0MTAyMDQzPjwxYzE3ODE5OGZiZGZhNTFiMjU5OTVkODlkNDEwMjA0Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNSAwIFIKL1Jvb3QgNCAwIFIKL1NpemUgOAo+PgpzdGFydHhyZWYKMTE4OAolJUVPRgo="
+            }
+          ]
+        },
+        "bodySha256": "ab90222bc3e9f955740fa541c20fbeb49d514716b6314adb2069a110a413fffb",
+        "captureSha256": "3b3164e9f05a54a98cee091f025980a3e87ea2ebef296495e54c68574fd17cef"
+      },
+      "review": {
+        "fields": {
+          "/country": "IS",
+          "/taxId": "5804840349",
+          "/companyName": "Björgunarsveitin Ísólfur",
+          "/status": "active",
+          "/registryDetails/data/registrationOverview/kennitala": "5804840349",
+          "/registryDetails/data/registrationOverview/issuedOn": "2026-11-24"
+        },
+        "bodySha256": "ab90222bc3e9f955740fa541c20fbeb49d514716b6314adb2069a110a413fffb",
+        "captureSha256": "3b3164e9f05a54a98cee091f025980a3e87ea2ebef296495e54c68574fd17cef"
+      },
+      "provenance": {
+        "originalObservationSha256": "6aaed3222853cecafe8060222551a82cd567695b2d3833a5b184a21e5e42e0d6",
+        "originalBodyHashes": {
+          "body": "3f218f027c8b6c996cf4e1b26e0a0039b83a71c03f80fe7106c68a83ea2e93db",
+          "overview0": "6dc120f657a14be7ee314777a7cefbced21a7f9c5233ea3bb3d5251b84a4bff3",
+          "overview1": "72b6e51d62aee66d3e9df64a8cc4d92af5926906990cb1d3fbb771a414feabab",
+          "overview2": "326c133283017d95c150c30ffbaa01a4ea94eb8e6eeb30d564ddbba27f587109",
+          "overview3": "466a7e6753b93089c7b391d14e29f5122697ca95263e3858f3456e7f72a52e64",
+          "overview4": "3f4fb09dde5e6aee023d02e1d04306f0d78ed684f25015978b66a31d6a02c952"
+        },
+        "source": "https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala",
+        "preparation": "is-excerpt-v1: selected company HTML; session/cart tokens consistently redacted; PDF recreated from independently extracted identifier/date/status only; original hashes retained"
+      },
+      "category": "resolved",
+      "expectedValidation": "verifiedPositive",
+      "reviewer": "Codex source review",
+      "rationale": "Independent Poppler comparison confirms matching company identifier and unchanged active registration text in the source overview. Only its issue date and workflow validity date changed; all other prepared source facts match prior reviewed evidence. Expected issuedOn is read directly from the refreshed PDF. Earlier observation and review preserved."
+    },
+    "2dad320068576b1c2f0091f13a9e1e040007f211e98d2d91c976ccfb3218566b": {
+      "observation": {
+        "id": "4410881089",
+        "checkedAt": "2026-11-24T09:43:57.144176754Z",
+        "capture": {
+          "httpStatus": 200,
+          "contentType": "text/html;charset=UTF-8",
+          "retryAfter": null,
+          "body": "<div class=\"company\"><h1>Björgunarsveitin Jökull (4410881089)</h1><h2 class=\"subtitle\">Stofnað/Skráð: 04.10.1988</h2><table class=\"nozebra\">\n            <thead>\n            <tr>\n                <th>Póstfang</th>\n                <th>Lögheimili</th>\n                <th>Sveitarfélag</th>\n                <th>Rekstrarform</th>\n            </tr>\n            </thead>\n            <tbody>\n            <tr>\n                <td>Hrólfsstöðum <br> 701 Egilsstaðir</td>\n                <td>Hrólfsstöðum <br> 701 Egilsstaðir</td>\n                <td>7400 <br> Múlaþing</td>\n                <td>N1 <br>Félagasamtök</td>\n            </tr>\n            </tbody>\n        </table><button class=\"tocart\" data-itemid=\"4410881089\" data-typeid=\"9\" type=\"button\">\n            Gjaldfrjálst yfirlit <br>(Registration overview - free of charge)\n        </button></div>",
+          "overviewResponses": [
+            {
+              "httpStatus": 200,
+              "contentType": "text/html;charset=UTF-8",
+              "encoding": "utf8",
+              "body": "{\"addCartItemResult\":true,\"cartItemCount\":1,\"shoppingCartUrl\":\"http://vefur.rsk.is/Vefverslun/Default.aspx?kid=FixtureCart\"}"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Eyða</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>4410881089</td><td class=\"text-left\">4410881089 Björgunarsveitin Jökull - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"delete-button hide-text  border-0\" id=\"MainContent_ucVoruGrid_GridView1_Btn_Delete_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Delete\" type=\"submit\" value=\"Eyða\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_btnKaupa\" name=\"ctl00$MainContent$btnKaupa\" type=\"submit\" value=\"\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<form action=\"https://vefur.rsk.is/Vefverslun/ReturnPage.aspx?kid=FixtureCart\" id=\"PostForm\" name=\"PostForm\"><input name=\"ReferenceNumber\" type=\"hidden\" value=\"FixtureCart\"><input name=\"amount\" type=\"hidden\" value=\"0\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Sækja</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>4410881089</td><td class=\"text-left\">4410881089 Björgunarsveitin Jökull - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "encoding": "base64",
+              "body": "JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0NvbnRlbnRzIDcgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgNiAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNCAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDYgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BdXRob3IgKGFub255bW91cykgL0NyZWF0aW9uRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9DcmVhdG9yIChhbm9ueW1vdXMpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0ICh1bnNwZWNpZmllZCkgL1RpdGxlICh1bnRpdGxlZCkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgMyAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0xlbmd0aCAzNDgKPj4Kc3RyZWFtCjEgMCAwIDEgMCAwIGNtICBCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAxIDAgMCAxIDQwIDc4MCBUbSAoUHJlcGFyZWQgc291cmNlIGV4Y2VycHQgLSBub3QgYW4gb2ZmaWNpYWwgZG9jdW1lbnQpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzUwIFRtIChZZmlybGl0IGxcMzY2Z2FcMzYwaWxhIDI0LjExLjIwMjYpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzI1IFRtIChLdDogNDQxMDg4LTEwODkpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzAwIFRtIChTdGFcMzYwYTogVmlyayBza3JcMzQxbmluZyAtIFN0b2ZuYVwzNjAvc2tyXDM0MVwzNjA6KSBUaiBUKiBFVAogCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDgKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAwOTIgMDAwMDAgbiAKMDAwMDAwMDE5OSAwMDAwMCBuIAowMDAwMDAwNDAyIDAwMDAwIG4gCjAwMDAwMDA0NzAgMDAwMDAgbiAKMDAwMDAwMDczMSAwMDAwMCBuIAowMDAwMDAwNzkwIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDFjMTc4MTk4ZmJkZmE1MWIyNTk5NWQ4OWQ0MTAyMDQzPjwxYzE3ODE5OGZiZGZhNTFiMjU5OTVkODlkNDEwMjA0Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNSAwIFIKL1Jvb3QgNCAwIFIKL1NpemUgOAo+PgpzdGFydHhyZWYKMTE4OAolJUVPRgo="
+            }
+          ]
+        },
+        "bodySha256": "01a33aec5b20de586be3502b161a3fcc82e755b70402471d2a2cf2b4b59ecd9c",
+        "captureSha256": "0edf663fa3ae18113f3947984edb5c7e3cb198ddf36a3316c0919d90f6b6b7d7"
+      },
+      "review": {
+        "fields": {
+          "/country": "IS",
+          "/taxId": "4410881089",
+          "/companyName": "Björgunarsveitin Jökull",
+          "/status": "active",
+          "/registryDetails/data/registrationOverview/kennitala": "4410881089",
+          "/registryDetails/data/registrationOverview/issuedOn": "2026-11-24"
+        },
+        "bodySha256": "01a33aec5b20de586be3502b161a3fcc82e755b70402471d2a2cf2b4b59ecd9c",
+        "captureSha256": "0edf663fa3ae18113f3947984edb5c7e3cb198ddf36a3316c0919d90f6b6b7d7"
+      },
+      "provenance": {
+        "originalObservationSha256": "a94088d096ef9e49f682954e9756284f2ee2014a93da6e77bae9952bc1b93ff5",
+        "originalBodyHashes": {
+          "body": "62a899825d8fa3ddfab0b7331c3430bfec936024db5481fcd92b708ef8440907",
+          "overview0": "8c2a12980e80a92ab07360a6919d1e923a139bd4ed804a6f80589e5e1bbdead8",
+          "overview1": "16d6cff76972733e66f12a346b8dbf78868b7a0da9b9dec7f741dab4f2b76474",
+          "overview2": "395ad988fb55fdcc37d630f066332dfa475f0f63e7df65ca93188a6c9c01f8ae",
+          "overview3": "2572558f70ffef06cf5f9f15a8334b1ec7b9fe26cb3ba58cdf70e539b5083c6f",
+          "overview4": "8d89050a4cb6082a774cae2817398b9bbb5b665f54ad54e7c3647ebcad14cc92"
+        },
+        "source": "https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala",
+        "preparation": "is-excerpt-v1: selected company HTML; session/cart tokens consistently redacted; PDF recreated from independently extracted identifier/date/status only; original hashes retained"
+      },
+      "category": "resolved",
+      "expectedValidation": "verifiedPositive",
+      "reviewer": "Codex source review",
+      "rationale": "Independent Poppler comparison confirms matching company identifier and unchanged active registration text in the source overview. Only its issue date and workflow validity date changed; all other prepared source facts match prior reviewed evidence. Expected issuedOn is read directly from the refreshed PDF. Earlier observation and review preserved."
+    },
+    "e9d2186953745522323df7d988c6a5553ba69a890b7200fb0caaefcb3ebde6be": {
+      "observation": {
+        "id": "6803840109",
+        "checkedAt": "2026-11-24T09:44:24.229641253Z",
+        "capture": {
+          "httpStatus": 200,
+          "contentType": "text/html;charset=UTF-8",
+          "retryAfter": null,
+          "body": "<div class=\"company\"><h1>Björgunarsveitin Kári Öræfum (6803840109)</h1><h2 class=\"subtitle\">Stofnað/Skráð: 28.03.1984</h2><table class=\"nozebra\">\n            <thead>\n            <tr>\n                <th>Póstfang</th>\n                <th>Lögheimili</th>\n                <th>Sveitarfélag</th>\n                <th>Rekstrarform</th>\n            </tr>\n            </thead>\n            <tbody>\n            <tr>\n                <td>Fagurhólsmýri <br> 785 Öræfi</td>\n                <td>Fagurhólsmýri <br> 785 Öræfi</td>\n                <td>8401 <br> Svfél. Hornafjörður</td>\n                <td>N1 <br>Félagasamtök</td>\n            </tr>\n            </tbody>\n        </table><button class=\"tocart\" data-itemid=\"6803840109\" data-typeid=\"9\" type=\"button\">\n            Gjaldfrjálst yfirlit <br>(Registration overview - free of charge)\n        </button></div>",
+          "overviewResponses": [
+            {
+              "httpStatus": 200,
+              "contentType": "text/html;charset=UTF-8",
+              "encoding": "utf8",
+              "body": "{\"addCartItemResult\":true,\"cartItemCount\":1,\"shoppingCartUrl\":\"http://vefur.rsk.is/Vefverslun/Default.aspx?kid=FixtureCart\"}"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Eyða</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>6803840109</td><td class=\"text-left\">6803840109 Björgunarsveitin Kári Öræfum - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"delete-button hide-text  border-0\" id=\"MainContent_ucVoruGrid_GridView1_Btn_Delete_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Delete\" type=\"submit\" value=\"Eyða\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"><input id=\"MainContent_btnKaupa\" name=\"ctl00$MainContent$btnKaupa\" type=\"submit\" value=\"\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<form action=\"https://vefur.rsk.is/Vefverslun/ReturnPage.aspx?kid=FixtureCart\" id=\"PostForm\" name=\"PostForm\"><input name=\"ReferenceNumber\" type=\"hidden\" value=\"FixtureCart\"><input name=\"amount\" type=\"hidden\" value=\"0\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "text/html; charset=utf-8",
+              "encoding": "utf8",
+              "body": "<table id=\"MainContent_ucVoruGrid_GridView1\">\r\n\t\t<tr>\r\n\t\t\t<th>Vörunúmer</th><th>Lýsing</th><th>Verð</th><th>Sækja</th>\r\n\t\t</tr><tr>\r\n\t\t\t<td>6803840109</td><td class=\"text-left\">6803840109 Björgunarsveitin Kári Öræfum - Yfirlit gildir: 24.11.2026</td><td>0</td><td>\r\n                    <input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\">\r\n                </td>\r\n\t\t</tr><tr>\r\n\t\t\t<td><b></b></td><td><b></b></td><td><b> </b></td><td><b> </b></td>\r\n\t\t</tr>\r\n\t</table><form id=\"ctl01\"><input id=\"__VIEWSTATE\" name=\"__VIEWSTATE\" type=\"hidden\" value=\"FixtureToken\"><input id=\"__EVENTVALIDATION\" name=\"__EVENTVALIDATION\" type=\"hidden\" value=\"FixtureToken\"><input class=\"btn download-button border-0 \" id=\"MainContent_ucVoruGrid_GridView1_Btn_Saekja_0\" name=\"ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja\" type=\"submit\" value=\"\"><input id=\"MainContent_ucVoruGrid_hfDownloadToken\" name=\"ctl00$MainContent$ucVoruGrid$hfDownloadToken\" type=\"hidden\" value=\"FixtureToken\"></form>"
+            },
+            {
+              "httpStatus": 200,
+              "contentType": "application/pdf",
+              "encoding": "base64",
+              "body": "JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSCj4+CmVuZG9iagoyIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMSAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL0NvbnRlbnRzIDcgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgNiAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNCAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDYgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9BdXRob3IgKGFub255bW91cykgL0NyZWF0aW9uRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9DcmVhdG9yIChhbm9ueW1vdXMpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDAwMDEwMTAwMDAwMCswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0ICh1bnNwZWNpZmllZCkgL1RpdGxlICh1bnRpdGxlZCkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgMyAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0xlbmd0aCAzNDgKPj4Kc3RyZWFtCjEgMCAwIDEgMCAwIGNtICBCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAvRjEgMTIgVGYgMTQuNCBUTCBFVApCVCAxIDAgMCAxIDQwIDc4MCBUbSAoUHJlcGFyZWQgc291cmNlIGV4Y2VycHQgLSBub3QgYW4gb2ZmaWNpYWwgZG9jdW1lbnQpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzUwIFRtIChZZmlybGl0IGxcMzY2Z2FcMzYwaWxhIDI0LjExLjIwMjYpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzI1IFRtIChLdDogNjgwMzg0LTAxMDkpIFRqIFQqIEVUCkJUIDEgMCAwIDEgNDAgNzAwIFRtIChTdGFcMzYwYTogVmlyayBza3JcMzQxbmluZyAtIFN0b2ZuYVwzNjAvc2tyXDM0MVwzNjA6KSBUaiBUKiBFVAogCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDgKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAwOTIgMDAwMDAgbiAKMDAwMDAwMDE5OSAwMDAwMCBuIAowMDAwMDAwNDAyIDAwMDAwIG4gCjAwMDAwMDA0NzAgMDAwMDAgbiAKMDAwMDAwMDczMSAwMDAwMCBuIAowMDAwMDAwNzkwIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDFjMTc4MTk4ZmJkZmE1MWIyNTk5NWQ4OWQ0MTAyMDQzPjwxYzE3ODE5OGZiZGZhNTFiMjU5OTVkODlkNDEwMjA0Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNSAwIFIKL1Jvb3QgNCAwIFIKL1NpemUgOAo+PgpzdGFydHhyZWYKMTE4OAolJUVPRgo="
+            }
+          ]
+        },
+        "bodySha256": "d108bcc4304a42ff625f3dec06e7c17361dfce7949b39b8b4fc7300a27702e9c",
+        "captureSha256": "dc52959956432b95fb635a6e2962c3b6def3f393892f8f254db07574571acbc4"
+      },
+      "review": {
+        "fields": {
+          "/country": "IS",
+          "/taxId": "6803840109",
+          "/companyName": "Björgunarsveitin Kári Öræfum",
+          "/status": "active",
+          "/registryDetails/data/registrationOverview/kennitala": "6803840109",
+          "/registryDetails/data/registrationOverview/issuedOn": "2026-11-24"
+        },
+        "bodySha256": "d108bcc4304a42ff625f3dec06e7c17361dfce7949b39b8b4fc7300a27702e9c",
+        "captureSha256": "dc52959956432b95fb635a6e2962c3b6def3f393892f8f254db07574571acbc4"
+      },
+      "provenance": {
+        "originalObservationSha256": "e484853468f9ffc681f9c3ce50a23bc86fd98837c7d78e89aadc1436df8a94cc",
+        "originalBodyHashes": {
+          "body": "7117d8d8a201566084258043d4362eadd1e4b16cbc3967a17e7210a68f8420f7",
+          "overview0": "90a75a250c7bfc23a8144696fd9095d44edca2023c9e36a1fd741907c18697cc",
+          "overview1": "f4ce866473b4228d076397c664e288813a9f9cc0692f297699008a2f08bac0e0",
+          "overview2": "958ee7a71ce26611334d797dcacaf91d96c8ce3b5b637c7385148f6f0c8826a4",
+          "overview3": "e8c6752a3e96d26b850df90a8585d8ff4d74002b5f85e0ec4ff39815b25a31fb",
+          "overview4": "970a5221306ecdb879a90849d6c9a68e72bb7ff09f6ae58405ae76e52ade9b56"
+        },
+        "source": "https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala",
+        "preparation": "is-excerpt-v1: selected company HTML; session/cart tokens consistently redacted; PDF recreated from independently extracted identifier/date/status only; original hashes retained"
+      },
+      "category": "resolved",
+      "expectedValidation": "verifiedPositive",
+      "reviewer": "Codex source review",
+      "rationale": "Independent Poppler comparison confirms matching company identifier and unchanged active registration text in the source overview. Only its issue date and workflow validity date changed; all other prepared source facts match prior reviewed evidence. Expected issuedOn is read directly from the refreshed PDF. Earlier observation and review preserved."
+    },
+    "8cc3b1717cfa46dc0a637359ccb60e58266443d3c3a4774d42bf43a569d03191": {
+      "observation": {
+        "id": "6201740259",
+        "checkedAt": "2026-11-24T09:44:47.853841416Z",
+        "collectionFailure": {
+          "provider": "IcelandicSkatturinn",
+          "reason": "timeout",
+          "upstreamHttpStatus": null,
+          "retryAfterSeconds": null
+        },
+        "capture": {
+          "httpStatus": 200,
+          "contentType": "text/html;charset=UTF-8",
+          "retryAfter": null,
+          "body": "<div class=\"company\"><h1>Andl þjóðarráð baháía á Íslandi (6201740259)</h1><h2 class=\"subtitle\">Stofnað/Skráð: 22.01.1974</h2><table class=\"nozebra\">\n            <thead>\n            <tr>\n                <th>Póstfang</th>\n                <th>Lögheimili</th>\n                <th>Sveitarfélag</th>\n                <th>Rekstrarform</th>\n            </tr>\n            </thead>\n            <tbody>\n            <tr>\n                <td>Kletthálsi 1 <br> 110 Reykjavík</td>\n                <td>Kletthálsi 1 <br> 110 Reykjavík</td>\n                <td>0000 <br> Reykjavík</td>\n                <td>P5 <br>Skráð trúfélag / lífsskoðunarfélag</td>\n            </tr>\n            </tbody>\n        </table><button class=\"tocart\" data-itemid=\"6201740259\" data-typeid=\"9\" type=\"button\">\n            Gjaldfrjálst yfirlit <br>(Registration overview - free of charge)\n        </button></div>",
+          "overviewResponses": [
+            {
+              "httpStatus": 200,
+              "contentType": "text/html;charset=UTF-8",
+              "encoding": "utf8",
+              "body": "{\"addCartItemResult\":true,\"cartItemCount\":1,\"shoppingCartUrl\":\"http://vefur.rsk.is/Vefverslun/Default.aspx?kid=FixtureCart\"}"
+            }
+          ]
+        },
+        "bodySha256": "c4dfdcb95035317fa2b43d24e6c884f3a0a58ef871a903ce2f54089a34fe2323",
+        "captureSha256": "655054b2483d86f0f174235480bc81e146a1ec7f2b7abfa8e6afc6fcf75df5e8"
+      },
+      "review": {
+        "fields": {
+          "/taxId": "6201740259"
+        },
+        "bodySha256": "c4dfdcb95035317fa2b43d24e6c884f3a0a58ef871a903ce2f54089a34fe2323",
+        "captureSha256": "655054b2483d86f0f174235480bc81e146a1ec7f2b7abfa8e6afc6fcf75df5e8"
+      },
+      "provenance": {
+        "originalObservationSha256": "40d9e4a74e8f44035322984b2d03de51e8f312ac71891bd2c11e982018ffd165",
+        "originalBodyHashes": {
+          "body": "79e572cb80d6c315e7b696190b8a44b778935a3c39ff1d1f47ac7565e11a5171",
+          "overview0": "61e58794d570eab3522aa4b47eca3659bb30e2d553da43ebdc42404d3a54cf42"
+        },
+        "source": "https://www.skatturinn.is/fyrirtaekjaskra/leit/kennitala",
+        "preparation": "is-excerpt-v1: selected company HTML; session/cart tokens consistently redacted; PDF recreated from independently extracted identifier/date/status only; original hashes retained"
+      },
+      "category": "accessFailure",
+      "expectedValidation": "failed",
+      "reviewer": "Codex source review",
+      "rationale": "The original collector records service_unavailable with reason timeout. The primary Icelandic page was captured but registration-overview retrieval did not complete. Offline replay confirms incomplete evidence. This proves neither company absence nor lifecycle; preserve prior source and review history.",
+      "expectedError": "incompleteOrFailedOverview"
     }
   },
   "history": {
@@ -6905,55 +8229,72 @@
       "f5a2525f3ca4b656be2b1be373f6457149d2faf2807dbf9654eabb7ce82fad61"
     ],
     "5701770369": [
-      "c85794b88b3f93189949097de165178ce0b2569627274af39530a17ae04b8946"
+      "c85794b88b3f93189949097de165178ce0b2569627274af39530a17ae04b8946",
+      "a277165dfe4ebda37d9baaa3557fb3ab0deec645c1c5a11ba39f83deed365900"
     ],
     "7101861389": [
-      "84b23149d8721d9d0043b990ed187ca0ed5108c332fc7e91934d687997b1e4c2"
+      "84b23149d8721d9d0043b990ed187ca0ed5108c332fc7e91934d687997b1e4c2",
+      "160c2d10e2247bebc3567da5fc48426b3d6879eb8338c3e1ebc07f0382ac8073"
     ],
     "5503820249": [
-      "dbd58f60e69341f1b9d349b9ce296afca4f9ad1e88e8320d4b124afa74377330"
+      "dbd58f60e69341f1b9d349b9ce296afca4f9ad1e88e8320d4b124afa74377330",
+      "33f4723bd8a74b4c5c626ec67857e233d8d01af0c7b4eaa8d150ff924d6b563b"
     ],
     "5905820269": [
-      "cd00779c78d23275274265c2b52f6d738dbe176ce4cae77c90708f1a49b10974"
+      "cd00779c78d23275274265c2b52f6d738dbe176ce4cae77c90708f1a49b10974",
+      "064283d80884fc2bf419a9b0cde82d125652720e233e70cba8969cd8ad6796cc"
     ],
     "6007830929": [
-      "32a0193de32a1aa64d203d29c04c1b1a6a5daa54e5e32051006c905dfa994c71"
+      "32a0193de32a1aa64d203d29c04c1b1a6a5daa54e5e32051006c905dfa994c71",
+      "61436bd6027e12226bc371acef92c0b370b98a2e602925c6707f2f6e0d266d33"
     ],
     "6706830289": [
-      "4cd0ca67df3bbd56ea7c420d3de3a3ac2e386036748ff90e3241df3580b2250b"
+      "4cd0ca67df3bbd56ea7c420d3de3a3ac2e386036748ff90e3241df3580b2250b",
+      "40e7a5c46d03ebabd68f528ddc43aec14d2e2d066916a5c492a3a3ff6e020954"
     ],
     "6002810469": [
-      "2e8833f7a1f92a98a6759d531cdd20433d9d18f72a5484bd865c979ca53f5047"
+      "2e8833f7a1f92a98a6759d531cdd20433d9d18f72a5484bd865c979ca53f5047",
+      "c417a512c0e13a1d807bdc136360b773394b765e50b5305d10510e7e5b1a5ed5"
     ],
     "5505790499": [
-      "7c38bb9be244ac36baf12fd107d33674b1561de0c1e536449c6479de5aeefe34"
+      "7c38bb9be244ac36baf12fd107d33674b1561de0c1e536449c6479de5aeefe34",
+      "fd462efb09aa07b861d7ae65cbed8c2509304e18c7a3c27e0bb388510e0d5501"
     ],
     "6004881399": [
-      "1a8115e4a528aadb1d880a93ff32a0d1563e16597079e92a4901497b64ec7abb"
+      "1a8115e4a528aadb1d880a93ff32a0d1563e16597079e92a4901497b64ec7abb",
+      "b78b7cceecde8097ebdec133ebde05d4e9f2f69af5e2f4a6c72d521bbb389fe9"
     ],
     "4112810359": [
-      "c5883edb10bb0a65ea861fca7165573dc65d4e4b3fc99492a044dcaef27ad5e0"
+      "c5883edb10bb0a65ea861fca7165573dc65d4e4b3fc99492a044dcaef27ad5e0",
+      "72781236ea5cc5614f039f2d792464b27346cd37c0582afea45314b1431279f0"
     ],
     "4304790249": [
-      "4d4caf80ef819882bfafa9718cde5f7622a044ce9982d7c2f33b53ef73653253"
+      "4d4caf80ef819882bfafa9718cde5f7622a044ce9982d7c2f33b53ef73653253",
+      "6a7c0966d8a0dc5783d9313a71c5237f2f951655e0cfba625a9f0a59d5155a34"
     ],
     "4811992989": [
-      "db840a41892ca1ef9dc235cffd3fed1a2524fcca8c2fe390ff49af1db32c9d7c"
+      "db840a41892ca1ef9dc235cffd3fed1a2524fcca8c2fe390ff49af1db32c9d7c",
+      "784f26e42c9065c4c66a60d93888fbd993ffc159ad95b8180c61b5a735568558"
     ],
     "7003070930": [
-      "a4db748b37df3698bdf400ce5a2d622836fddbc39b380fcca20ebb0b182ac621"
+      "a4db748b37df3698bdf400ce5a2d622836fddbc39b380fcca20ebb0b182ac621",
+      "ff0d8f8f78cc7655dbb478f6b23d343528416bb229d3d325b57d8a0c776face6"
     ],
     "5006922199": [
-      "f3fd3e98d38c89ed136964047d2000fdd3a6cacc9e16aaca2e16387dcc7d3d79"
+      "f3fd3e98d38c89ed136964047d2000fdd3a6cacc9e16aaca2e16387dcc7d3d79",
+      "b2ddb850a65fd492d3f672d6dbe252d6abb5409849b5f0fb88aad18e6cb1ab1b"
     ],
     "5804840349": [
-      "0b8455fef1546771172c0cb04c8a422ba23bd614ecd5ef34b69946bb892e2015"
+      "0b8455fef1546771172c0cb04c8a422ba23bd614ecd5ef34b69946bb892e2015",
+      "cf652a875f1455d3c00684960e4d4979fbeee5f7fd3ac3eb41d8c4e6b2628ec9"
     ],
     "4410881089": [
-      "272798e44bb58ae693a6bdb94fc2cb464acab7c2da4ddda966f0b9a9ac517b9f"
+      "272798e44bb58ae693a6bdb94fc2cb464acab7c2da4ddda966f0b9a9ac517b9f",
+      "2dad320068576b1c2f0091f13a9e1e040007f211e98d2d91c976ccfb3218566b"
     ],
     "6201740259": [
-      "24f72cf200677de6c000d2afd1d8f95f7eaa34f17843ddb40471f80ea227a23f"
+      "24f72cf200677de6c000d2afd1d8f95f7eaa34f17843ddb40471f80ea227a23f",
+      "8cc3b1717cfa46dc0a637359ccb60e58266443d3c3a4774d42bf43a569d03191"
     ],
     "6810201600": [
       "9360e64da3b1df641effa663bf5d26e8c1c8e5c52aa8080b8fb6a861bbd9d7a1"
@@ -7013,7 +8354,8 @@
       "f9bb7628b71f218ffbf45fad13cd7c0ed4d22b8e4c748434a6cbfe46866bc845"
     ],
     "6803840109": [
-      "59456b9d1df93f0d25ad92eaff05e1e451aec5389db502f17a04848257a36261"
+      "59456b9d1df93f0d25ad92eaff05e1e451aec5389db502f17a04848257a36261",
+      "e9d2186953745522323df7d988c6a5553ba69a890b7200fb0caaefcb3ebde6be"
     ]
   },
   "current": {
@@ -7044,23 +8386,23 @@
     "4809820379": "f65aabc6cd5edc017216ff4ff6370b1c67c3a937aeb06198ca80dc1f55dd0459",
     "6101800789": "e6d55fc429c92e1fd227a218c46a42064cb4e0ef25d592ba3085c603e8aa0ce9",
     "6101800519": "f5a2525f3ca4b656be2b1be373f6457149d2faf2807dbf9654eabb7ce82fad61",
-    "5701770369": "c85794b88b3f93189949097de165178ce0b2569627274af39530a17ae04b8946",
-    "7101861389": "84b23149d8721d9d0043b990ed187ca0ed5108c332fc7e91934d687997b1e4c2",
-    "5503820249": "dbd58f60e69341f1b9d349b9ce296afca4f9ad1e88e8320d4b124afa74377330",
-    "5905820269": "cd00779c78d23275274265c2b52f6d738dbe176ce4cae77c90708f1a49b10974",
-    "6007830929": "32a0193de32a1aa64d203d29c04c1b1a6a5daa54e5e32051006c905dfa994c71",
-    "6706830289": "4cd0ca67df3bbd56ea7c420d3de3a3ac2e386036748ff90e3241df3580b2250b",
-    "6002810469": "2e8833f7a1f92a98a6759d531cdd20433d9d18f72a5484bd865c979ca53f5047",
-    "5505790499": "7c38bb9be244ac36baf12fd107d33674b1561de0c1e536449c6479de5aeefe34",
-    "6004881399": "1a8115e4a528aadb1d880a93ff32a0d1563e16597079e92a4901497b64ec7abb",
-    "4112810359": "c5883edb10bb0a65ea861fca7165573dc65d4e4b3fc99492a044dcaef27ad5e0",
-    "4304790249": "4d4caf80ef819882bfafa9718cde5f7622a044ce9982d7c2f33b53ef73653253",
-    "4811992989": "db840a41892ca1ef9dc235cffd3fed1a2524fcca8c2fe390ff49af1db32c9d7c",
-    "7003070930": "a4db748b37df3698bdf400ce5a2d622836fddbc39b380fcca20ebb0b182ac621",
-    "5006922199": "f3fd3e98d38c89ed136964047d2000fdd3a6cacc9e16aaca2e16387dcc7d3d79",
-    "5804840349": "0b8455fef1546771172c0cb04c8a422ba23bd614ecd5ef34b69946bb892e2015",
-    "4410881089": "272798e44bb58ae693a6bdb94fc2cb464acab7c2da4ddda966f0b9a9ac517b9f",
-    "6201740259": "24f72cf200677de6c000d2afd1d8f95f7eaa34f17843ddb40471f80ea227a23f",
+    "5701770369": "a277165dfe4ebda37d9baaa3557fb3ab0deec645c1c5a11ba39f83deed365900",
+    "7101861389": "160c2d10e2247bebc3567da5fc48426b3d6879eb8338c3e1ebc07f0382ac8073",
+    "5503820249": "33f4723bd8a74b4c5c626ec67857e233d8d01af0c7b4eaa8d150ff924d6b563b",
+    "5905820269": "064283d80884fc2bf419a9b0cde82d125652720e233e70cba8969cd8ad6796cc",
+    "6007830929": "61436bd6027e12226bc371acef92c0b370b98a2e602925c6707f2f6e0d266d33",
+    "6706830289": "40e7a5c46d03ebabd68f528ddc43aec14d2e2d066916a5c492a3a3ff6e020954",
+    "6002810469": "c417a512c0e13a1d807bdc136360b773394b765e50b5305d10510e7e5b1a5ed5",
+    "5505790499": "fd462efb09aa07b861d7ae65cbed8c2509304e18c7a3c27e0bb388510e0d5501",
+    "6004881399": "b78b7cceecde8097ebdec133ebde05d4e9f2f69af5e2f4a6c72d521bbb389fe9",
+    "4112810359": "72781236ea5cc5614f039f2d792464b27346cd37c0582afea45314b1431279f0",
+    "4304790249": "6a7c0966d8a0dc5783d9313a71c5237f2f951655e0cfba625a9f0a59d5155a34",
+    "4811992989": "784f26e42c9065c4c66a60d93888fbd993ffc159ad95b8180c61b5a735568558",
+    "7003070930": "ff0d8f8f78cc7655dbb478f6b23d343528416bb229d3d325b57d8a0c776face6",
+    "5006922199": "b2ddb850a65fd492d3f672d6dbe252d6abb5409849b5f0fb88aad18e6cb1ab1b",
+    "5804840349": "cf652a875f1455d3c00684960e4d4979fbeee5f7fd3ac3eb41d8c4e6b2628ec9",
+    "4410881089": "2dad320068576b1c2f0091f13a9e1e040007f211e98d2d91c976ccfb3218566b",
+    "6201740259": "8cc3b1717cfa46dc0a637359ccb60e58266443d3c3a4774d42bf43a569d03191",
     "6810201600": "9360e64da3b1df641effa663bf5d26e8c1c8e5c52aa8080b8fb6a861bbd9d7a1",
     "4101697899": "4122e4de264cdc6acceeb358f70e168212ac2a7017b42b9cc4bbed8af31eab11",
     "4201694429": "623bf9e6d800e7afb295c8e7cf3f0697c8d7d8c0e89d49786c5f3aaf4c13d88e",
@@ -7080,7 +8422,7 @@
     "6401694949": "f029d09f8d0157eaabe852942a074d1e1b07a04b8523ba452aa99af0c9d3696f",
     "4310180200": "e9ddcd6c09d0f96031290d0f90a78908bb6f692ff42720496f3d085edc2357b6",
     "6110871529": "f9bb7628b71f218ffbf45fad13cd7c0ed4d22b8e4c748434a6cbfe46866bc845",
-    "6803840109": "59456b9d1df93f0d25ad92eaff05e1e451aec5389db502f17a04848257a36261"
+    "6803840109": "e9d2186953745522323df7d988c6a5553ba69a890b7200fb0caaefcb3ebde6be"
   },
   "replay": [
     "eadbcb333bcc5800cd6f55475af981df658a542f0d0f5975396d2266d01ba757",
@@ -7173,6 +8515,24 @@
     "2d6e47e28788d56df2159000b41eb0d3e6293dae05c2843ba7fefea31888ceff",
     "f65aabc6cd5edc017216ff4ff6370b1c67c3a937aeb06198ca80dc1f55dd0459",
     "e6d55fc429c92e1fd227a218c46a42064cb4e0ef25d592ba3085c603e8aa0ce9",
-    "f5a2525f3ca4b656be2b1be373f6457149d2faf2807dbf9654eabb7ce82fad61"
+    "f5a2525f3ca4b656be2b1be373f6457149d2faf2807dbf9654eabb7ce82fad61",
+    "a277165dfe4ebda37d9baaa3557fb3ab0deec645c1c5a11ba39f83deed365900",
+    "160c2d10e2247bebc3567da5fc48426b3d6879eb8338c3e1ebc07f0382ac8073",
+    "33f4723bd8a74b4c5c626ec67857e233d8d01af0c7b4eaa8d150ff924d6b563b",
+    "064283d80884fc2bf419a9b0cde82d125652720e233e70cba8969cd8ad6796cc",
+    "61436bd6027e12226bc371acef92c0b370b98a2e602925c6707f2f6e0d266d33",
+    "40e7a5c46d03ebabd68f528ddc43aec14d2e2d066916a5c492a3a3ff6e020954",
+    "c417a512c0e13a1d807bdc136360b773394b765e50b5305d10510e7e5b1a5ed5",
+    "fd462efb09aa07b861d7ae65cbed8c2509304e18c7a3c27e0bb388510e0d5501",
+    "b78b7cceecde8097ebdec133ebde05d4e9f2f69af5e2f4a6c72d521bbb389fe9",
+    "72781236ea5cc5614f039f2d792464b27346cd37c0582afea45314b1431279f0",
+    "6a7c0966d8a0dc5783d9313a71c5237f2f951655e0cfba625a9f0a59d5155a34",
+    "784f26e42c9065c4c66a60d93888fbd993ffc159ad95b8180c61b5a735568558",
+    "ff0d8f8f78cc7655dbb478f6b23d343528416bb229d3d325b57d8a0c776face6",
+    "b2ddb850a65fd492d3f672d6dbe252d6abb5409849b5f0fb88aad18e6cb1ab1b",
+    "cf652a875f1455d3c00684960e4d4979fbeee5f7fd3ac3eb41d8c4e6b2628ec9",
+    "2dad320068576b1c2f0091f13a9e1e040007f211e98d2d91c976ccfb3218566b",
+    "e9d2186953745522323df7d988c6a5553ba69a890b7200fb0caaefcb3ebde6be",
+    "8cc3b1717cfa46dc0a637359ccb60e58266443d3c3a4774d42bf43a569d03191"
   ]
 }

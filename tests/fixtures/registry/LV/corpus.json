@@ -10366,6 +10366,39 @@
       "reviewer": "Codex source review",
       "rationale": "Collector recorded a transport failure without a captured response. Offline replay verifies missingCapturedBody only; this observation does not establish company lifecycle or absence. Prior successful source and expectations remain in history.",
       "expectedError": "missingCapturedBody"
+    },
+    "bd8c8156aa5de7948c6a2350c48ee22b701b42b2d05ec73fe153a939a4e8e665": {
+      "observation": {
+        "id": "40103550818",
+        "checkedAt": "2026-11-24T09:44:51.099563751Z",
+        "collectionFailure": {
+          "provider": "LatvianOpenData",
+          "reason": "timeout",
+          "upstreamHttpStatus": null,
+          "retryAfterSeconds": null
+        },
+        "capture": null,
+        "bodySha256": null,
+        "captureSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "review": {
+        "fields": {
+          "/taxId": "40103550818"
+        },
+        "bodySha256": null,
+        "captureSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      "provenance": {
+        "originalObservationSha256": "61bf4f5033447090678be8f61b574c755d6e06b6bdc6d162f46bfa0162c681c8",
+        "originalBodyHashes": {},
+        "source": "https://data.gov.lv/dati/api/3/action/datastore_search",
+        "preparation": "adapter-fields-v1: unused fields removed; retained values unchanged; fixture hashes recomputed"
+      },
+      "category": "accessFailure",
+      "expectedValidation": "failed",
+      "reviewer": "Codex source review",
+      "rationale": "The original collector records service_unavailable with reason timeout. No Latvian response body was captured. Offline replay confirms incomplete evidence. This proves neither company absence nor lifecycle; preserve prior source and review history.",
+      "expectedError": "missingCapturedBody"
     }
   },
   "history": {
@@ -10375,7 +10408,8 @@
       "bc22f74b20b97a67a8ded1376498e093e5a790df5a848f1246aa37de84b986be"
     ],
     "40103550818": [
-      "37e1773baf7ebc48554c7aac21e9f77229357029b48ed92e28ca19b67999d711"
+      "37e1773baf7ebc48554c7aac21e9f77229357029b48ed92e28ca19b67999d711",
+      "bd8c8156aa5de7948c6a2350c48ee22b701b42b2d05ec73fe153a939a4e8e665"
     ],
     "40203329855": [
       "6de7fd49437fbe4a606769f130d59f362b7f13441627d6ad1c2716ec14a60315"
@@ -10674,7 +10708,7 @@
   },
   "current": {
     "40103455674": "bc22f74b20b97a67a8ded1376498e093e5a790df5a848f1246aa37de84b986be",
-    "40103550818": "37e1773baf7ebc48554c7aac21e9f77229357029b48ed92e28ca19b67999d711",
+    "40103550818": "bd8c8156aa5de7948c6a2350c48ee22b701b42b2d05ec73fe153a939a4e8e665",
     "40203329855": "6de7fd49437fbe4a606769f130d59f362b7f13441627d6ad1c2716ec14a60315",
     "40103701621": "76f2026b295712fd6e103f73d9a360c1ee61fd7a66c3a2503954fa290eb44a69",
     "40103297661": "c23ad48c081e5099b4c76d76756d07661b40986d2b9566d65481fa4d8acbd228",
@@ -10876,6 +10910,7 @@
     "8e17141a21822db7c5647519cd06d3e8622b1c1468c68541c785d6a848991f44",
     "a242d803a7f18889c363fb0859cbb960ea5956a73ecec5c7bf1108563096763e",
     "10da10a435a2c6305d6b1cc650a15c1677b70b9e030e9c0f4312f438d0c4e139",
-    "bc22f74b20b97a67a8ded1376498e093e5a790df5a848f1246aa37de84b986be"
+    "bc22f74b20b97a67a8ded1376498e093e5a790df5a848f1246aa37de84b986be",
+    "bd8c8156aa5de7948c6a2350c48ee22b701b42b2d05ec73fe153a939a4e8e665"
   ]
 }
