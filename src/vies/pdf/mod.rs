@@ -1,7 +1,13 @@
 //! Browser-printed evidence. A single form submission owns every print attempt.
 use super::{VatId, failure::Failure};
 use crate::model::LookupFailure;
-use chromiumoxide::{Browser, BrowserConfig, Page, cdp::browser_protocol::page::PrintToPdfParams};
+use chromiumoxide::{
+    Browser, BrowserConfig, Page,
+    cdp::{
+        browser_protocol::{page::PrintToPdfParams, target::CreateTargetParams},
+        js_protocol::runtime::EvaluateParams,
+    },
+};
 use futures_util::StreamExt;
 use serde::Deserialize;
 use std::time::Duration;
@@ -34,10 +40,23 @@ pub(super) async fn capture(
         .map_err(|_| LookupFailure::ViesPdf("browser_launch_failed"))?;
     let events = tokio::spawn(async move { while handler.next().await.is_some() {} });
     let result = async {
-        let page = browser
-            .new_page(url)
+        // The form has its own readiness check. A browser load event can be
+        // missed during initial navigation, including with arbitrary-precision JSON.
+        let target = browser
+            .execute(CreateTargetParams::from(url))
             .await
-            .map_err(|_| LookupFailure::Transport)?;
+            .map_err(|_| LookupFailure::Transport)?
+            .result
+            .target_id;
+        let page = loop {
+            match browser.get_page(target.clone()).await {
+                Ok(page) => break page,
+                Err(chromiumoxide::error::CdpError::NotFound) => {
+                    tokio::time::sleep(Duration::from_millis(100)).await;
+                }
+                Err(_) => return Err(LookupFailure::Transport),
+            }
+        };
         submit(&page, url, checked, requester).await?;
         let fields = read_result(&page, url, checked).await?;
         print(&page, fields).await
@@ -53,11 +72,26 @@ pub(super) async fn capture(
 }
 
 async fn evaluate<T: serde::de::DeserializeOwned>(page: &Page, script: &str) -> Result<T> {
-    page.evaluate_expression(script)
+    // Let Chromium select the current main world when a redirect replaces the
+    // form's execution context. Replaying the submit script could submit twice.
+    let mut params = EvaluateParams::new(script);
+    params.await_promise = Some(true);
+    params.return_by_value = Some(true);
+    let response = page
+        .execute(params)
         .await
         .map_err(|_| LookupFailure::ViesPdf("browser_page_unavailable"))?
-        .into_value()
-        .map_err(|_| LookupFailure::ViesPdf("browser_page_unavailable"))
+        .result;
+    if response.exception_details.is_some() {
+        return Err(LookupFailure::ViesPdf("browser_page_unavailable"));
+    }
+    serde_json::from_value(
+        response
+            .result
+            .value
+            .ok_or(LookupFailure::ViesPdf("browser_page_unavailable"))?,
+    )
+    .map_err(|_| LookupFailure::ViesPdf("browser_page_unavailable"))
 }
 
 async fn submit(page: &Page, url: &str, checked: &VatId, requester: &VatId) -> Result<()> {
@@ -82,6 +116,8 @@ async fn submit(page: &Page, url: &str, checked: &VatId, requester: &VatId) -> R
 
 const SUBMIT: &str = r#"(url, country, number, requesterCountry, requesterNumber) => {
     const expected = new URL(url);
+    if (location.href === "about:blank" || (location.origin === expected.origin &&
+        location.pathname === expected.pathname && !location.hash)) return 'loading';
     if (location.origin !== expected.origin || location.pathname !== expected.pathname ||
         location.hash !== expected.hash) return 'unexpected';
     const form = document.querySelector('#vat-validation-form');
