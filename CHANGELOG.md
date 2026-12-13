@@ -1,10 +1,33 @@
 # Changelog
 
+## 6.0.0
+
+### Breaking changes
+
+- Gate browser-backed VIES result PDFs (`Client::vies_result_pdf`,
+  `ClientConfig::requester_vat`, `ClientConfig::pdf_timeout`, and
+  `Operation::ViesResultPdf` capability advertisement) behind the optional
+  `vies-pdf` Cargo feature (`default = []`). HTTP-only consumers no longer
+  compile Chromium or PDF automation dependencies. See
+  [migration from 5.x](docs/reference/api-stability.md#migrating-from-5x).
+
+### Fixed
+
+- Wait for the VIES validation form in the current browser execution context
+  during `vies_result_pdf`, abort the background browser event task on timeout
+  or cancellation, and populate `provider` and `country` error details
+  consistently across `vies_result_pdf` failures.
+- Prevent a potential panic on Bulgarian cooldown `Instant` subtraction and
+  classify HTTP `504 Gateway Timeout` consistently as `Timeout` across all
+  national registry adapters.
+- Cache static country address regexes and HTML selectors in `LazyLock` and
+  avoid redundant full-record cloning during Icelandic and Latvian lifecycle
+  checks.
+
 ## 5.1.0
 
-- Add requester-aware VIES result PDFs behind the optional `vies-pdf` Cargo
-  feature, with the consultation number, single-page A4 printing and edit
-  restrictions.
+- Add requester-aware VIES result PDFs with the consultation number, single-page
+  A4 printing and edit restrictions.
 
 ## 5.0.0
 

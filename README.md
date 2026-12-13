@@ -11,7 +11,7 @@ Async Rust lookups for **EU VAT numbers (VIES)** and national company or taxpaye
 information. Returns typed company details, source-preserving addresses and a
 shared error object with stable IDs.
 
-Version **5.1** provides national lookup for **Austria, Belgium, Bulgaria,
+Version **6.0** provides national lookup for **Austria, Belgium, Bulgaria,
 Czechia, Estonia, Finland, France, Greece, Iceland, Ireland, Latvia, Lithuania,
 Norway, Poland, Romania and Slovakia**, plus all 28 supported VIES VAT prefixes.
 Implementation and reviewed live coverage are separate; see the
@@ -39,10 +39,12 @@ company lifecycle and supported VAT checksums; see
 [migration from 4.0](docs/reference/api-stability.md#migrating-from-40).
 Version 5.0 replaces Chrono with Jiff datetime types; see the
 [datetime migration](docs/reference/api-stability.md#datetime-types-in-50).
+Version 6.0 moves browser-backed VIES result PDFs behind the optional `vies-pdf`
+feature; see [migration from 5.x](docs/reference/api-stability.md#migrating-from-5x).
 
 ```toml
 [dependencies]
-eu-company-lookup = "5.1"
+eu-company-lookup = "6.0"
 tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "time"] }
 serde_json = "1" # To print the JSON shown below.
 ```
@@ -104,7 +106,7 @@ already have the full result. [VIES input rules and field meanings](docs/referen
 
 ### Save a VIES result for an accountant
 
-Enable the optional `vies-pdf` Cargo feature (`eu-company-lookup = { version = "5.1", features = ["vies-pdf"] }`).
+Enable the optional `vies-pdf` Cargo feature (`eu-company-lookup = { version = "6.0", features = ["vies-pdf"] }`).
 Pass the checked VAT number first and your requester VAT number second. The method
 prints the official result page and returns a single A4 PDF as bytes. This operation requires Chrome or
 Chromium and Poppler’s `pdftotext` executable.
@@ -199,7 +201,7 @@ for fallback, field preservation and client configuration.
 
 ## Country support
 
-The table describes the 5.0 source distribution. “Implemented” does not claim
+The table describes the 6.0 source distribution. “Implemented” does not claim
 complete live verification. “Pending” means no national lookup is implemented. VIES support
 is separate and does not imply a national registry adapter.
 The table covers all 30 EEA countries, plus Northern Ireland. A dash in the VIES

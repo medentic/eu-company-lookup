@@ -1,6 +1,6 @@
 # Public API compatibility
 
-The 5.x contract covers exported Rust types and methods and documented JSON field
+The 6.x contract covers exported Rust types and methods and documented JSON field
 names, value types and null semantics. Provider data remains an observation that
 can change between requests.
 
@@ -82,6 +82,21 @@ let instant: Timestamp = "2025-02-14T10:00:00Z".parse()?;
 let retry = RetryAfter::Date(instant);
 # Ok::<(), Box<dyn std::error::Error>>(())
 ```
+
+## Migrating from 5.x
+
+Version 6.0 gates browser-backed VIES result PDFs behind the optional `vies-pdf`
+Cargo feature (`default = []`) so HTTP-only consumers do not compile Chromium
+automation dependencies. If your application calls `Client::vies_result_pdf` or
+sets `ClientConfig::requester_vat` / `ClientConfig::pdf_timeout`, enable the
+feature in `Cargo.toml`:
+
+```toml
+eu-company-lookup = { version = "6.0", features = ["vies-pdf"] }
+```
+
+Without `vies-pdf`, `capabilities()` omits `Operation::ViesResultPdf`. All other
+VIES and national company lookup APIs and JSON contracts are unchanged from 5.x.
 
 ## Migrating from 4.0
 
