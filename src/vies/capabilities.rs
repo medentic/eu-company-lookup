@@ -21,6 +21,7 @@ pub(crate) fn catalog() -> Vec<JurisdictionCapabilities> {
                     Operation::ValidateVatSyntax,
                     Operation::LookupVat,
                     Operation::IsVatValid,
+                    #[cfg(feature = "vies-pdf")]
                     Operation::ViesResultPdf,
                 ]
                 .into_iter()

@@ -73,6 +73,25 @@ impl Default for ClientBuilder {
     }
 }
 
+macro_rules! registry_builder_methods {
+    ($(
+        $field:ident : $config:ty => ($enable:ident, $enable_doc:literal, $disable:ident, $disable_doc:literal)
+    ),* $(,)?) => {
+        $(
+            #[doc = $enable_doc]
+            pub fn $enable(mut self, config: $config) -> Self {
+                self.$field = Some(config);
+                self
+            }
+            #[doc = $disable_doc]
+            pub fn $disable(mut self) -> Self {
+                self.$field = None;
+                self
+            }
+        )*
+    };
+}
+
 impl ClientBuilder {
     /// Start with no adapters enabled. Building this configuration creates no HTTP clients.
     pub fn empty() -> Self {
@@ -102,171 +121,77 @@ impl ClientBuilder {
         self.vies = Some(config);
         self
     }
-    /// Enable Bulgarian register lookup, retaining Commercial Register/BULSTAT fallback.
-    pub fn bulgarian_registry(mut self, config: BgRegistryConfig) -> Self {
-        self.bg = Some(config);
-        self
-    }
-    /// Enable Romanian ANAF lookup with independent bounds.
-    pub fn romanian_registry(mut self, config: RoRegistryConfig) -> Self {
-        self.ro = Some(config);
-        self
-    }
-    /// Enable anonymous Greek GEMI company lookup.
-    pub fn greek_registry(mut self, config: crate::GrRegistryConfig) -> Self {
-        self.gr = Some(config);
-        self
-    }
-    /// Disable Greek GEMI company lookup.
-    pub fn without_greek_registry(mut self) -> Self {
-        self.gr = None;
-        self
-    }
-    /// Enable anonymous Belgian NBB Consult lookup.
-    pub fn belgian_registry(mut self, config: crate::BeRegistryConfig) -> Self {
-        self.be = Some(config);
-        self
-    }
-    /// Disable Belgian NBB Consult lookup.
-    pub fn without_belgian_registry(mut self) -> Self {
-        self.be = None;
-        self
-    }
-    /// Enable anonymous Finnish PRH YTJ lookup.
-    pub fn finnish_registry(mut self, config: crate::FiRegistryConfig) -> Self {
-        self.fi = Some(config);
-        self
-    }
-    /// Disable Finnish PRH YTJ lookup.
-    pub fn without_finnish_registry(mut self) -> Self {
-        self.fi = None;
-        self
-    }
-    /// Enable anonymous French API Recherche Entreprises lookup.
-    pub fn french_registry(mut self, config: crate::FrRegistryConfig) -> Self {
-        self.fr = Some(config);
-        self
-    }
-    /// Disable French API Recherche Entreprises lookup.
-    pub fn without_french_registry(mut self) -> Self {
-        self.fr = None;
-        self
-    }
-    /// Enable anonymous Icelandic public company-register lookup.
-    pub fn icelandic_registry(mut self, config: crate::IsRegistryConfig) -> Self {
-        self.is = Some(config);
-        self
-    }
-    /// Disable Icelandic public company-register lookup.
-    pub fn without_icelandic_registry(mut self) -> Self {
-        self.is = None;
-        self
-    }
-    /// Enable anonymous Irish CRO open-data lookup.
-    pub fn irish_registry(mut self, config: crate::IeRegistryConfig) -> Self {
-        self.ie = Some(config);
-        self
-    }
-    /// Disable Irish CRO open-data lookup.
-    pub fn without_irish_registry(mut self) -> Self {
-        self.ie = None;
-        self
-    }
-    /// Enable anonymous Lithuanian legal-entity open-data lookup.
-    pub fn lithuanian_registry(mut self, config: crate::LtRegistryConfig) -> Self {
-        self.lt = Some(config);
-        self
-    }
-    /// Disable Lithuanian legal-entity open-data lookup.
-    pub fn without_lithuanian_registry(mut self) -> Self {
-        self.lt = None;
-        self
-    }
-    /// Enable anonymous Latvian registry open-data lookup.
-    pub fn latvian_registry(mut self, config: crate::LvRegistryConfig) -> Self {
-        self.lv = Some(config);
-        self
-    }
-    /// Disable Latvian registry open-data lookup.
-    pub fn without_latvian_registry(mut self) -> Self {
-        self.lv = None;
-        self
-    }
-    /// Enable anonymous Slovak RÚZ accounting-entity lookup.
-    pub fn slovak_registry(mut self, config: crate::SkRegistryConfig) -> Self {
-        self.sk = Some(config);
-        self
-    }
-    /// Disable Slovak RÚZ accounting-entity lookup.
-    pub fn without_slovak_registry(mut self) -> Self {
-        self.sk = None;
-        self
-    }
-    /// Enable anonymous Polish KRS lookup.
-    pub fn polish_registry(mut self, config: crate::PlRegistryConfig) -> Self {
-        self.pl = Some(config);
-        self
-    }
-    /// Disable Polish KRS lookup.
-    pub fn without_polish_registry(mut self) -> Self {
-        self.pl = None;
-        self
-    }
-    /// Enable anonymous Norwegian Enhetsregisteret lookup.
-    pub fn norwegian_registry(mut self, config: crate::NoRegistryConfig) -> Self {
-        self.no = Some(config);
-        self
-    }
-    /// Disable Norwegian Enhetsregisteret lookup.
-    pub fn without_norwegian_registry(mut self) -> Self {
-        self.no = None;
-        self
-    }
-    /// Enable anonymous Estonian RIK public registry lookup.
-    pub fn estonian_registry(mut self, config: crate::EeRegistryConfig) -> Self {
-        self.ee = Some(config);
-        self
-    }
-    /// Disable Estonian RIK public registry lookup.
-    pub fn without_estonian_registry(mut self) -> Self {
-        self.ee = None;
-        self
-    }
-    /// Enable anonymous Austrian Firmenbuch lookup.
-    pub fn austrian_registry(mut self, config: crate::AtRegistryConfig) -> Self {
-        self.at = Some(config);
-        self
-    }
-    /// Disable Austrian Firmenbuch lookup.
-    pub fn without_austrian_registry(mut self) -> Self {
-        self.at = None;
-        self
-    }
-    /// Enable Czech ARES lookup.
-    pub fn czech_registry(mut self, config: crate::CzRegistryConfig) -> Self {
-        self.cz = Some(config);
-        self
-    }
-    /// Disable Czech ARES lookup.
-    pub fn without_czech_registry(mut self) -> Self {
-        self.cz = None;
-        self
-    }
     /// Disable only standalone VAT lookup operations.
     /// BG company lookup still performs its required internal VIES check, using defaults.
     pub fn without_vies(mut self) -> Self {
         self.vies = None;
         self
     }
-    /// Disable the Bulgarian register lookup, including its BULSTAT fallback.
-    pub fn without_bulgarian_registry(mut self) -> Self {
-        self.bg = None;
-        self
-    }
-    /// Disable Romanian ANAF lookup.
-    pub fn without_romanian_registry(mut self) -> Self {
-        self.ro = None;
-        self
+    registry_builder_methods! {
+        bg: BgRegistryConfig => (
+            bulgarian_registry, "Enable Bulgarian register lookup, retaining Commercial Register/BULSTAT fallback.",
+            without_bulgarian_registry, "Disable the Bulgarian register lookup, including its BULSTAT fallback."
+        ),
+        ro: RoRegistryConfig => (
+            romanian_registry, "Enable Romanian ANAF lookup with independent bounds.",
+            without_romanian_registry, "Disable Romanian ANAF lookup."
+        ),
+        gr: crate::GrRegistryConfig => (
+            greek_registry, "Enable anonymous Greek GEMI company lookup.",
+            without_greek_registry, "Disable Greek GEMI company lookup."
+        ),
+        be: crate::BeRegistryConfig => (
+            belgian_registry, "Enable anonymous Belgian NBB Consult lookup.",
+            without_belgian_registry, "Disable Belgian NBB Consult lookup."
+        ),
+        fi: crate::FiRegistryConfig => (
+            finnish_registry, "Enable anonymous Finnish PRH YTJ lookup.",
+            without_finnish_registry, "Disable Finnish PRH YTJ lookup."
+        ),
+        fr: crate::FrRegistryConfig => (
+            french_registry, "Enable anonymous French API Recherche Entreprises lookup.",
+            without_french_registry, "Disable French API Recherche Entreprises lookup."
+        ),
+        is: crate::IsRegistryConfig => (
+            icelandic_registry, "Enable anonymous Icelandic public company-register lookup.",
+            without_icelandic_registry, "Disable Icelandic public company-register lookup."
+        ),
+        ie: crate::IeRegistryConfig => (
+            irish_registry, "Enable anonymous Irish CRO open-data lookup.",
+            without_irish_registry, "Disable Irish CRO open-data lookup."
+        ),
+        lt: crate::LtRegistryConfig => (
+            lithuanian_registry, "Enable anonymous Lithuanian legal-entity open-data lookup.",
+            without_lithuanian_registry, "Disable Lithuanian legal-entity open-data lookup."
+        ),
+        lv: crate::LvRegistryConfig => (
+            latvian_registry, "Enable anonymous Latvian registry open-data lookup.",
+            without_latvian_registry, "Disable Latvian registry open-data lookup."
+        ),
+        sk: crate::SkRegistryConfig => (
+            slovak_registry, "Enable anonymous Slovak RÚZ accounting-entity lookup.",
+            without_slovak_registry, "Disable Slovak RÚZ accounting-entity lookup."
+        ),
+        pl: crate::PlRegistryConfig => (
+            polish_registry, "Enable anonymous Polish KRS lookup.",
+            without_polish_registry, "Disable Polish KRS lookup."
+        ),
+        no: crate::NoRegistryConfig => (
+            norwegian_registry, "Enable anonymous Norwegian Enhetsregisteret lookup.",
+            without_norwegian_registry, "Disable Norwegian Enhetsregisteret lookup."
+        ),
+        ee: crate::EeRegistryConfig => (
+            estonian_registry, "Enable anonymous Estonian RIK public registry lookup.",
+            without_estonian_registry, "Disable Estonian RIK public registry lookup."
+        ),
+        at: crate::AtRegistryConfig => (
+            austrian_registry, "Enable anonymous Austrian Firmenbuch lookup.",
+            without_austrian_registry, "Disable Austrian Firmenbuch lookup."
+        ),
+        cz: crate::CzRegistryConfig => (
+            czech_registry, "Enable Czech ARES lookup.",
+            without_czech_registry, "Disable Czech ARES lookup."
+        ),
     }
     /// Validate and construct only the enabled adapters. Makes no provider requests.
     pub fn build(self) -> Result<Client, LookupError> {
@@ -436,6 +361,7 @@ impl Client {
     /// Print a matched VIES result with its consultation number as a locked A4 PDF.
     /// Pass a requester VAT ID explicitly, or pass `None` to use
     /// [`ClientConfig::requester_vat`]. The returned bytes open without a password.
+    #[cfg(feature = "vies-pdf")]
     pub async fn vies_result_pdf<'a>(
         &self,
         checked_vat: &str,
@@ -447,7 +373,7 @@ impl Client {
             .result_pdf(checked_vat, requester_vat.into())
             .await
     }
-    #[cfg(test)]
+    #[cfg(all(test, feature = "vies-pdf"))]
     pub(crate) fn set_pdf_test_url(&mut self, url: String) {
         self.vies.as_mut().unwrap().pdf_test_url = Some(url);
     }
@@ -485,75 +411,42 @@ impl Client {
                 crate::model::LookupFailure::UnsupportedIdentifierScheme,
             ));
         }
-        match country.as_str() {
-            "BG" => {
-                company_adapter(&self.bg, IdentifierScheme::BgBusinessId)?
-                    .lookup(value)
-                    .await
-            }
-            "RO" => company_adapter(&self.ro, IdentifierScheme::RoBusinessId)?
-                .lookup(value)
-                .await
-                .map(Into::into),
-            "AT" => company_adapter(&self.at, IdentifierScheme::AtBusinessId)?
-                .lookup(value)
-                .await
-                .map(Into::into),
-            "BE" => company_adapter(&self.be, IdentifierScheme::BeBusinessId)?
-                .lookup(value)
-                .await
-                .map(Into::into),
-            "FI" => company_adapter(&self.fi, IdentifierScheme::FiBusinessId)?
-                .lookup(value)
-                .await
-                .map(Into::into),
-            "FR" => company_adapter(&self.fr, IdentifierScheme::FrBusinessId)?
-                .lookup(value)
-                .await
-                .map(Into::into),
-            "IS" => company_adapter(&self.is, IdentifierScheme::IsBusinessId)?
-                .lookup(value)
-                .await
-                .map(Into::into),
-            "IE" => company_adapter(&self.ie, IdentifierScheme::IeBusinessId)?
-                .lookup(value)
-                .await
-                .map(Into::into),
-            "LT" => company_adapter(&self.lt, IdentifierScheme::LtBusinessId)?
-                .lookup(value)
-                .await
-                .map(Into::into),
-            "LV" => company_adapter(&self.lv, IdentifierScheme::LvBusinessId)?
-                .lookup(value)
-                .await
-                .map(Into::into),
-            "SK" => company_adapter(&self.sk, IdentifierScheme::SkBusinessId)?
-                .lookup(value)
-                .await
-                .map(Into::into),
-            "PL" => company_adapter(&self.pl, IdentifierScheme::PlBusinessId)?
-                .lookup(value)
-                .await
-                .map(Into::into),
-            "NO" => company_adapter(&self.no, IdentifierScheme::NoBusinessId)?
-                .lookup(value)
-                .await
-                .map(Into::into),
-            "EE" => company_adapter(&self.ee, IdentifierScheme::EeBusinessId)?
-                .lookup(value)
-                .await
-                .map(Into::into),
-            "GR" => company_adapter(&self.gr, IdentifierScheme::GrBusinessId)?
-                .lookup(value)
-                .await
-                .map(Into::into),
-            "CZ" => company_adapter(&self.cz, IdentifierScheme::CzBusinessId)?
-                .lookup(value)
-                .await
-                .map(Into::into),
-            _ => Err(LookupError::from(
-                crate::model::LookupFailure::UnsupportedIdentifierScheme,
-            )),
+        macro_rules! dispatch {
+            ($($code:literal => ($field:ident, $scheme:ident)),* $(,)?) => {
+                match country.as_str() {
+                    "BG" => {
+                        company_adapter(&self.bg, IdentifierScheme::BgBusinessId)?
+                            .lookup(value)
+                            .await
+                    }
+                    $(
+                        $code => company_adapter(&self.$field, IdentifierScheme::$scheme)?
+                            .lookup(value)
+                            .await
+                            .map(Into::into),
+                    )*
+                    _ => Err(LookupError::from(
+                        crate::model::LookupFailure::UnsupportedIdentifierScheme,
+                    )),
+                }
+            };
+        }
+        dispatch! {
+            "RO" => (ro, RoBusinessId),
+            "AT" => (at, AtBusinessId),
+            "BE" => (be, BeBusinessId),
+            "FI" => (fi, FiBusinessId),
+            "FR" => (fr, FrBusinessId),
+            "IS" => (is, IsBusinessId),
+            "IE" => (ie, IeBusinessId),
+            "LT" => (lt, LtBusinessId),
+            "LV" => (lv, LvBusinessId),
+            "SK" => (sk, SkBusinessId),
+            "PL" => (pl, PlBusinessId),
+            "NO" => (no, NoBusinessId),
+            "EE" => (ee, EeBusinessId),
+            "GR" => (gr, GrBusinessId),
+            "CZ" => (cz, CzBusinessId),
         }
     }
 }
@@ -597,107 +490,38 @@ impl Client {
 }
 
 #[cfg(test)]
-impl Client {
-    pub(crate) fn with_test_czech(cz: crate::CzRegistryClient) -> Self {
-        Self {
-            cz: Some(cz),
-            ..Self::empty_for_test()
-        }
-    }
+macro_rules! test_registry_constructors {
+    ($($name:ident => ($field:ident : $ty:ty)),* $(,)?) => {
+        $(
+            pub(crate) fn $name($field: $ty) -> Self {
+                Self {
+                    $field: Some($field),
+                    ..Self::empty_for_test()
+                }
+            }
+        )*
+    };
 }
 
 #[cfg(test)]
 impl Client {
-    pub(crate) fn with_test_austrian(at: crate::AtRegistryClient) -> Self {
-        Self {
-            at: Some(at),
-            ..Self::empty_for_test()
-        }
+    test_registry_constructors! {
+        with_test_czech => (cz: crate::CzRegistryClient),
+        with_test_austrian => (at: crate::AtRegistryClient),
+        with_test_belgian => (be: crate::BeRegistryClient),
+        with_test_finnish => (fi: crate::FiRegistryClient),
+        with_test_french => (fr: crate::FrRegistryClient),
+        with_test_icelandic => (is: crate::IsRegistryClient),
+        with_test_irish => (ie: crate::IeRegistryClient),
+        with_test_lithuanian => (lt: crate::LtRegistryClient),
+        with_test_latvian => (lv: crate::LvRegistryClient),
+        with_test_slovak => (sk: crate::SkRegistryClient),
+        with_test_polish => (pl: crate::PlRegistryClient),
+        with_test_norwegian => (no: crate::NoRegistryClient),
+        with_test_estonian => (ee: crate::EeRegistryClient),
+        with_test_greek => (gr: crate::GrRegistryClient),
     }
-}
 
-#[cfg(test)]
-impl Client {
-    pub(crate) fn with_test_belgian(be: crate::BeRegistryClient) -> Self {
-        Self {
-            be: Some(be),
-            ..Self::empty_for_test()
-        }
-    }
-    pub(crate) fn with_test_finnish(fi: crate::FiRegistryClient) -> Self {
-        Self {
-            fi: Some(fi),
-            ..Self::empty_for_test()
-        }
-    }
-    pub(crate) fn with_test_french(fr: crate::FrRegistryClient) -> Self {
-        Self {
-            fr: Some(fr),
-            ..Self::empty_for_test()
-        }
-    }
-    pub(crate) fn with_test_icelandic(is: crate::IsRegistryClient) -> Self {
-        Self {
-            is: Some(is),
-            ..Self::empty_for_test()
-        }
-    }
-    pub(crate) fn with_test_irish(ie: crate::IeRegistryClient) -> Self {
-        Self {
-            ie: Some(ie),
-            ..Self::empty_for_test()
-        }
-    }
-    pub(crate) fn with_test_lithuanian(lt: crate::LtRegistryClient) -> Self {
-        Self {
-            lt: Some(lt),
-            ..Self::empty_for_test()
-        }
-    }
-    pub(crate) fn with_test_latvian(lv: crate::LvRegistryClient) -> Self {
-        Self {
-            lv: Some(lv),
-            ..Self::empty_for_test()
-        }
-    }
-    pub(crate) fn with_test_slovak(sk: crate::SkRegistryClient) -> Self {
-        Self {
-            sk: Some(sk),
-            ..Self::empty_for_test()
-        }
-    }
-    pub(crate) fn with_test_polish(pl: crate::PlRegistryClient) -> Self {
-        Self {
-            pl: Some(pl),
-            ..Self::empty_for_test()
-        }
-    }
-    pub(crate) fn with_test_norwegian(no: crate::NoRegistryClient) -> Self {
-        Self {
-            no: Some(no),
-            ..Self::empty_for_test()
-        }
-    }
-    pub(crate) fn with_test_estonian(ee: crate::EeRegistryClient) -> Self {
-        Self {
-            ee: Some(ee),
-            ..Self::empty_for_test()
-        }
-    }
-}
-
-#[cfg(test)]
-impl Client {
-    pub(crate) fn with_test_greek(gr: crate::GrRegistryClient) -> Self {
-        Self {
-            gr: Some(gr),
-            ..Self::empty_for_test()
-        }
-    }
-}
-
-#[cfg(test)]
-impl Client {
     fn empty_for_test() -> Self {
         // The empty builder constructs no transports, including the BG VIES dependency.
         ClientBuilder::empty().build().unwrap()

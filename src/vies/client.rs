@@ -41,8 +41,10 @@ pub struct ClientConfig {
     /// Capture raw HTTP requests/responses in errors. Default: false; may expose sensitive data.
     pub raw_debug: bool,
     /// Default requester for VIES PDF checks. A per-call requester takes precedence.
+    #[cfg(feature = "vies-pdf")]
     pub requester_vat: Option<VatId>,
     /// Total deadline for the browser PDF operation, including admission. Default: 60 seconds.
+    #[cfg(feature = "vies-pdf")]
     pub pdf_timeout: Duration,
 }
 
@@ -57,7 +59,9 @@ impl Default for ClientConfig {
             failure_cooldown: Duration::from_secs(60),
             max_response_bytes: 65_536,
             raw_debug: false,
+            #[cfg(feature = "vies-pdf")]
             requester_vat: None,
+            #[cfg(feature = "vies-pdf")]
             pdf_timeout: Duration::from_secs(60),
         }
     }
@@ -106,7 +110,7 @@ pub(crate) struct ViesClient {
     config: ClientConfig,
     state: Arc<State>,
     endpoint: String,
-    #[cfg(test)]
+    #[cfg(all(test, feature = "vies-pdf"))]
     pub(crate) pdf_test_url: Option<String>,
 }
 
@@ -120,14 +124,17 @@ impl std::fmt::Debug for ViesClient {
 
 impl ViesClient {
     pub(crate) fn with_config(config: ClientConfig) -> Result<Self, LookupError> {
-        if let Some(requester) = &config.requester_vat {
-            super::checksum::validate(requester)?;
-        }
-        if config.pdf_timeout.is_zero() || config.pdf_timeout > Duration::from_secs(300) {
-            return Err(crate::model::LookupFailure::InvalidConfiguration(
-                "PDF timeout must be positive and <= 300 seconds",
-            )
-            .into());
+        #[cfg(feature = "vies-pdf")]
+        {
+            if let Some(requester) = &config.requester_vat {
+                super::checksum::validate(requester)?;
+            }
+            if config.pdf_timeout.is_zero() || config.pdf_timeout > Duration::from_secs(300) {
+                return Err(crate::model::LookupFailure::InvalidConfiguration(
+                    "PDF timeout must be positive and <= 300 seconds",
+                )
+                .into());
+            }
         }
         if config.timeout.is_zero()
             || config.timeout > Duration::from_secs(300)
@@ -179,7 +186,7 @@ impl ViesClient {
             config,
             state,
             endpoint: ENDPOINT.into(),
-            #[cfg(test)]
+            #[cfg(all(test, feature = "vies-pdf"))]
             pdf_test_url: None,
         })
     }
@@ -216,6 +223,7 @@ impl ViesClient {
         })
     }
 
+    #[cfg(feature = "vies-pdf")]
     pub(crate) async fn result_pdf(
         &self,
         checked: &str,

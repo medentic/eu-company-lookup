@@ -6,6 +6,7 @@ Neither operation checks company registration in a national business register.
 
 ## Accountant PDF
 
+Enable the optional `vies-pdf` Cargo feature to compile browser PDF support.
 `Client::vies_result_pdf(checked_vat, requester_vat)` returns
 `Result<Vec<u8>, LookupError>`. Pass two country-prefixed VAT IDs, or set
 `ClientConfig::requester_vat` once and pass `None` as the second argument.

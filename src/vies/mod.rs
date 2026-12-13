@@ -4,6 +4,7 @@ mod checksum;
 mod client;
 mod failure;
 mod identifiers;
+#[cfg(feature = "vies-pdf")]
 mod pdf;
 #[cfg(test)]
 mod reporting;

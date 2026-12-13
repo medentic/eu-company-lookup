@@ -146,6 +146,7 @@ impl From<super::LookupFailure> for LookupError {
                 I::InvalidConfiguration
             }
             F::ClientInitialization => I::InitializationFailed,
+            #[cfg(feature = "vies-pdf")]
             F::ViesPdf(reason) => {
                 details.reason = Some(reason);
                 details.provider = Some(super::Provider::Vies);

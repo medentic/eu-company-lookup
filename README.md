@@ -104,11 +104,13 @@ already have the full result. [VIES input rules and field meanings](docs/referen
 
 ### Save a VIES result for an accountant
 
+Enable the optional `vies-pdf` Cargo feature (`eu-company-lookup = { version = "5.1", features = ["vies-pdf"] }`).
 Pass the checked VAT number first and your requester VAT number second. The method
 prints the official result page and returns a single A4 PDF as bytes. This operation requires Chrome or
 Chromium and Poppler’s `pdftotext` executable.
 
 ```rust,no_run
+# #[cfg(feature = "vies-pdf")]
 # async fn receipt(client: &eu_company_lookup::Client, checked_vat: &str, requester_vat: &str) -> Result<(), Box<dyn std::error::Error>> {
 let pdf = client.vies_result_pdf(checked_vat, requester_vat).await?;
 std::fs::write("vies-result.pdf", pdf)?;

@@ -2,8 +2,9 @@
 
 ## 5.1.0
 
-- Add requester-aware VIES result PDFs with the consultation number, single-page
-  A4 printing and edit restrictions.
+- Add requester-aware VIES result PDFs behind the optional `vies-pdf` Cargo
+  feature, with the consultation number, single-page A4 printing and edit
+  restrictions.
 
 ## 5.0.0
 

@@ -127,11 +127,15 @@ fn formats_and_capabilities_cover_the_same_jurisdictions() {
             .collect();
         assert_eq!(vat_providers.len(), 1);
         let provider = vat_providers[0];
-        assert_eq!(provider.operations.len(), 4);
-        assert!(provider.supports(
-            crate::Operation::ViesResultPdf,
-            crate::IdentifierScheme::Vat
-        ));
+        let expected_ops = if cfg!(feature = "vies-pdf") { 4 } else { 3 };
+        assert_eq!(provider.operations.len(), expected_ops);
+        assert_eq!(
+            provider.supports(
+                crate::Operation::ViesResultPdf,
+                crate::IdentifierScheme::Vat
+            ),
+            cfg!(feature = "vies-pdf")
+        );
         assert_eq!(
             provider.languages,
             LanguageSupport {

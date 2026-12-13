@@ -55,6 +55,7 @@ fn lookup_futures_can_be_used_on_a_multithreaded_runtime() {
     assert!(format!("{registry:?}").starts_with("BgRegistryClient { config:"));
 }
 
+#[cfg(feature = "vies-pdf")]
 #[tokio::test]
 async fn pdf_requires_enabled_vies_and_two_valid_vat_ids_before_starting_browser() {
     use eu_company_lookup::{ClientBuilder, ClientConfig, ErrorId, Operation, VatId};
