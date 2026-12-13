@@ -32,6 +32,9 @@ include = [
     "/CHANGELOG.md",
 ]
 
+[package.metadata.docs.rs]
+all-features = true
+
 [features]
 default = []
 vies-pdf = [
