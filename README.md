@@ -142,14 +142,16 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
 }
 ```
 
-The same method accepts an Irish CRO company number with `"IE"` or a Norwegian
-organisation number with `"NO"`. These are national business identifiers, not VAT
-numbers. Norway is outside VIES coverage.
+The same method accepts national identifiers for every country listed in
+`Client::SUPPORTED_COMPANY_COUNTRIES` (such as `"IE"` or `"NO"`). These are
+national business identifiers, not VAT numbers. Iceland and Norway are outside
+VIES coverage.
 
-Explore the [country output gallery](docs/examples/README.md), including
-[Bulgaria and BULSTAT fallback](docs/examples/bg.md), [Romania](docs/examples/ro.md),
-[Ireland](docs/examples/ie.md) and [Norway](docs/examples/no.md). Each page shows
-complete JSON, the negative/failure boundary and country-specific edge cases.
+Explore the [country output gallery](docs/examples/README.md) for all
+implemented adapters, including [Bulgaria and BULSTAT fallback](docs/examples/bg.md),
+[Romania](docs/examples/ro.md), [Ireland](docs/examples/ie.md) and
+[Norway](docs/examples/no.md). Each page shows complete JSON, the
+negative/failure boundary and country-specific edge cases.
 
 ## Understand the results
 
@@ -295,9 +297,11 @@ and processes need their own coordination. VIES capacity varies by country; see
 | Failure cooldown | 60 seconds, extended by Retry-After | 60 seconds, extended by Retry-After | 60 seconds, extended by Retry-After |
 | Response body limit | 64 KiB | 1 MiB | 1 MiB |
 
-These are client policies. Irish and Norwegian registry clients use a 30-second
-total deadline, a 3-second connect timeout, one concurrent lookup, 2-second start
-spacing, a 60-second cooldown and a 1 MiB body limit by default.
+These are client policies. All other national registry clients (`AT`, `BE`,
+`CZ`, `EE`, `FI`, `FR`, `GR`, `IE`, `IS`, `LT`, `LV`, `NO`, `PL`, `SK`) use the
+same defaults as Romanian ANAF: a 30-second total deadline, a 3-second connect
+timeout, one concurrent lookup, 2-second start spacing, a 60-second cooldown
+and a 1 MiB body limit.
 
 The ANAF adapter also enforces its documented minimum
 one-second spacing; see the Romanian reference for provider limits. There are no

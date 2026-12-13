@@ -63,160 +63,88 @@ impl BusinessId {
         &self.value
     }
 }
-impl From<BgBusinessId> for BusinessId {
-    fn from(id: BgBusinessId) -> Self {
-        Self {
-            country: "BG".into(),
-            scheme: IdentifierScheme::BgBusinessId,
-            value: id.into(),
-        }
-    }
-}
-impl From<RoBusinessId> for BusinessId {
-    fn from(id: RoBusinessId) -> Self {
-        Self {
-            country: "RO".into(),
-            scheme: IdentifierScheme::RoBusinessId,
-            value: id.into(),
-        }
-    }
-}
-impl From<crate::CzBusinessId> for BusinessId {
-    fn from(id: crate::CzBusinessId) -> Self {
-        Self {
-            country: "CZ".into(),
-            scheme: IdentifierScheme::CzBusinessId,
-            value: id.into(),
-        }
-    }
-}
-impl From<crate::AtBusinessId> for BusinessId {
-    fn from(id: crate::AtBusinessId) -> Self {
-        Self {
-            country: "AT".into(),
-            scheme: IdentifierScheme::AtBusinessId,
-            value: id.into(),
-        }
-    }
-}
-impl From<crate::BeBusinessId> for BusinessId {
-    fn from(id: crate::BeBusinessId) -> Self {
-        Self {
-            country: "BE".into(),
-            scheme: IdentifierScheme::BeBusinessId,
-            value: id.into(),
-        }
-    }
+macro_rules! impl_business_id_from {
+    ($($ty:path => ($country:literal, $scheme:ident)),* $(,)?) => {
+        $(
+            impl From<$ty> for BusinessId {
+                fn from(id: $ty) -> Self {
+                    Self {
+                        country: $country.into(),
+                        scheme: IdentifierScheme::$scheme,
+                        value: id.into(),
+                    }
+                }
+            }
+        )*
+    };
 }
 
-impl From<crate::FiBusinessId> for BusinessId {
-    fn from(id: crate::FiBusinessId) -> Self {
-        Self {
-            country: "FI".into(),
-            scheme: IdentifierScheme::FiBusinessId,
-            value: id.into(),
-        }
-    }
+impl_business_id_from! {
+    BgBusinessId => ("BG", BgBusinessId),
+    RoBusinessId => ("RO", RoBusinessId),
+    crate::CzBusinessId => ("CZ", CzBusinessId),
+    crate::AtBusinessId => ("AT", AtBusinessId),
+    crate::BeBusinessId => ("BE", BeBusinessId),
+    crate::FiBusinessId => ("FI", FiBusinessId),
+    crate::FrBusinessId => ("FR", FrBusinessId),
+    crate::IsBusinessId => ("IS", IsBusinessId),
+    crate::IeBusinessId => ("IE", IeBusinessId),
+    crate::LtBusinessId => ("LT", LtBusinessId),
+    crate::LvBusinessId => ("LV", LvBusinessId),
+    crate::SkBusinessId => ("SK", SkBusinessId),
+    crate::PlBusinessId => ("PL", PlBusinessId),
+    crate::NoBusinessId => ("NO", NoBusinessId),
+    crate::EeBusinessId => ("EE", EeBusinessId),
+    crate::GrBusinessId => ("GR", GrBusinessId),
 }
 
-impl From<crate::FrBusinessId> for BusinessId {
-    fn from(id: crate::FrBusinessId) -> Self {
-        Self {
-            country: "FR".into(),
-            scheme: IdentifierScheme::FrBusinessId,
-            value: id.into(),
+macro_rules! impl_national_id_traits {
+    ($ty:ident, $validate_fn:ident, $validate_doc:literal) => {
+        impl std::str::FromStr for $ty {
+            type Err = crate::LookupError;
+            fn from_str(value: &str) -> Result<Self, Self::Err> {
+                Self::parse(value)
+            }
         }
-    }
-}
-
-impl From<crate::IsBusinessId> for BusinessId {
-    fn from(id: crate::IsBusinessId) -> Self {
-        Self {
-            country: "IS".into(),
-            scheme: IdentifierScheme::IsBusinessId,
-            value: id.into(),
+        impl std::fmt::Display for $ty {
+            fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+                f.write_str(self.as_str())
+            }
         }
-    }
-}
-
-impl From<crate::IeBusinessId> for BusinessId {
-    fn from(id: crate::IeBusinessId) -> Self {
-        Self {
-            country: "IE".into(),
-            scheme: IdentifierScheme::IeBusinessId,
-            value: id.into(),
+        impl<'de> serde::Deserialize<'de> for $ty {
+            fn deserialize<D: serde::Deserializer<'de>>(d: D) -> Result<Self, D::Error> {
+                Self::parse(&String::deserialize(d)?).map_err(serde::de::Error::custom)
+            }
         }
-    }
-}
-
-impl From<crate::LtBusinessId> for BusinessId {
-    fn from(id: crate::LtBusinessId) -> Self {
-        Self {
-            country: "LT".into(),
-            scheme: IdentifierScheme::LtBusinessId,
-            value: id.into(),
+        #[doc = $validate_doc]
+        pub fn $validate_fn(value: &str) -> Result<$ty, crate::LookupError> {
+            $ty::parse(value)
         }
-    }
-}
-
-impl From<crate::LvBusinessId> for BusinessId {
-    fn from(id: crate::LvBusinessId) -> Self {
-        Self {
-            country: "LV".into(),
-            scheme: IdentifierScheme::LvBusinessId,
-            value: id.into(),
+        impl AsRef<str> for $ty {
+            fn as_ref(&self) -> &str {
+                self.as_str()
+            }
         }
-    }
-}
-
-impl From<crate::SkBusinessId> for BusinessId {
-    fn from(id: crate::SkBusinessId) -> Self {
-        Self {
-            country: "SK".into(),
-            scheme: IdentifierScheme::SkBusinessId,
-            value: id.into(),
+        impl TryFrom<&str> for $ty {
+            type Error = crate::LookupError;
+            fn try_from(value: &str) -> Result<Self, Self::Error> {
+                Self::parse(value)
+            }
         }
-    }
-}
-
-impl From<crate::PlBusinessId> for BusinessId {
-    fn from(id: crate::PlBusinessId) -> Self {
-        Self {
-            country: "PL".into(),
-            scheme: IdentifierScheme::PlBusinessId,
-            value: id.into(),
+        impl TryFrom<String> for $ty {
+            type Error = crate::LookupError;
+            fn try_from(value: String) -> Result<Self, Self::Error> {
+                Self::parse(&value)
+            }
         }
-    }
-}
-
-impl From<crate::NoBusinessId> for BusinessId {
-    fn from(id: crate::NoBusinessId) -> Self {
-        Self {
-            country: "NO".into(),
-            scheme: IdentifierScheme::NoBusinessId,
-            value: id.into(),
+        impl From<$ty> for String {
+            fn from(value: $ty) -> Self {
+                value.0
+            }
         }
-    }
+    };
 }
-
-impl From<crate::EeBusinessId> for BusinessId {
-    fn from(id: crate::EeBusinessId) -> Self {
-        Self {
-            country: "EE".into(),
-            scheme: IdentifierScheme::EeBusinessId,
-            value: id.into(),
-        }
-    }
-}
-impl From<crate::GrBusinessId> for BusinessId {
-    fn from(id: crate::GrBusinessId) -> Self {
-        Self {
-            country: "GR".into(),
-            scheme: IdentifierScheme::GrBusinessId,
-            value: id.into(),
-        }
-    }
-}
+pub(crate) use impl_national_id_traits;
 impl<'de> Deserialize<'de> for BusinessId {
     fn deserialize<D: Deserializer<'de>>(d: D) -> Result<Self, D::Error> {
         #[derive(Deserialize)]

@@ -1,51 +1,16 @@
 use super::{CzBusinessId, CzCompanyLookupResult, decode};
 use crate::http_capture::SendTraced;
-use crate::registry_transport::{self, Admission, Bounds, Spacing, network};
+use crate::registry_transport::{self, Admission, Spacing, define_registry_config, network};
 use crate::{LookupError, Provider, RegistryFailure};
-use std::{sync::Arc, time::Duration};
+use std::sync::Arc;
 use tokio::sync::Mutex;
 
 const ENDPOINT: &str = "https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty";
 
-/// ARES transport bounds, independent of VIES and Bulgarian registry limits.
-#[derive(Debug, Clone)]
-#[non_exhaustive]
-pub struct CzRegistryConfig {
-    /// Total deadline including admission waiting. Default: 30 seconds.
-    pub timeout: Duration,
-    /// Connection timeout. Default: 3 seconds.
-    pub connect_timeout: Duration,
-    /// Gap after completion and between aggregate/ROS requests. Default: 2 seconds; minimum: 1 second (library policy).
-    pub start_interval: Duration,
-    /// Cooldown on availability failures or throttling. Default: 60 seconds.
-    pub failure_cooldown: Duration,
-    /// Maximum response size. Default: 1 MiB; maximum: 4 MiB.
-    pub max_response_bytes: usize,
-    /// Capture raw HTTP requests/responses in errors. Default: false; may expose sensitive data.
-    pub raw_debug: bool,
-}
-impl Default for CzRegistryConfig {
-    fn default() -> Self {
-        Self {
-            timeout: Duration::from_secs(30),
-            connect_timeout: Duration::from_secs(3),
-            start_interval: Duration::from_secs(2),
-            failure_cooldown: Duration::from_secs(60),
-            max_response_bytes: 1_048_576,
-            raw_debug: false,
-        }
-    }
-}
-impl CzRegistryConfig {
-    fn bounds(&self) -> Bounds {
-        Bounds {
-            timeout: self.timeout,
-            connect_timeout: self.connect_timeout,
-            start_interval: self.start_interval,
-            failure_cooldown: self.failure_cooldown,
-            max_response_bytes: self.max_response_bytes,
-            raw_debug: self.raw_debug,
-        }
+define_registry_config! {
+    /// ARES transport bounds, independent of VIES and Bulgarian registry limits.
+    pub struct CzRegistryConfig {
+        interval_doc = "Gap after completion and between aggregate/ROS requests. Default: 2 seconds; minimum: 1 second (library policy)."
     }
 }
 
@@ -127,7 +92,7 @@ impl CzRegistryClient {
             .map_err(network)?;
         #[cfg(test)]
         {
-            *self.captured.lock().unwrap() = serde_json::json!({"httpStatus":response.status().as_u16(), "contentType":response.headers().get("content-type").and_then(|v|v.to_str().ok()), "retryAfter":response.headers().get("retry-after").and_then(|v|v.to_str().ok())});
+            *self.captured.lock().unwrap() = registry_transport::capture_meta(&response);
         }
         let status = response.status().as_u16();
         registry_transport::check_status(

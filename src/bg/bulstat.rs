@@ -37,12 +37,21 @@ fn cells(row: ElementRef<'_>) -> Vec<ElementRef<'_>> {
 }
 
 /// Select the exact code, never the first (possibly related) subject. Links are
+use std::sync::LazyLock;
+
+static SEL_TR: LazyLock<Selector> =
+    LazyLock::new(|| Selector::parse("tr").expect("static selector"));
+static SEL_LINK: LazyLock<Selector> =
+    LazyLock::new(|| Selector::parse("a[href]").expect("static selector"));
+static SEL_TAB1: LazyLock<Selector> =
+    LazyLock::new(|| Selector::parse("table#tab1").expect("static selector"));
+
 /// inspected only; the client constructs its own fixed, allowlisted detail URL.
 pub(super) fn search(body: &[u8], id: &BgBusinessId) -> Result<Option<String>, RegistryFailure> {
     let doc = document(body)?;
     let mut matches = Vec::new();
     let mut rows = 0;
-    for row in doc.select(&Selector::parse("tr").unwrap()) {
+    for row in doc.select(&SEL_TR) {
         let columns = cells(row);
         if columns.len() != 2 {
             continue;
@@ -51,7 +60,7 @@ pub(super) fn search(body: &[u8], id: &BgBusinessId) -> Result<Option<String>, R
         if !matches!(code.len(), 9 | 13) || !code.bytes().all(|b| b.is_ascii_digit()) {
             continue;
         }
-        let links: Vec<_> = row.select(&Selector::parse("a[href]").unwrap()).collect();
+        let links: Vec<_> = row.select(&SEL_LINK).collect();
         let mut valid_link = false;
         for link in links {
             let Ok(url) = reqwest::Url::parse(link.value().attr("href").unwrap()) else {
@@ -103,12 +112,12 @@ pub(super) fn detail(
 ) -> Result<BgCompanyLookupResult, RegistryFailure> {
     let doc = document(body)?;
     let table = doc
-        .select(&Selector::parse("table#tab1").unwrap())
+        .select(&SEL_TAB1)
         .next()
         .ok_or(RegistryFailure::UnexpectedResponse)?;
     let mut values = std::collections::HashMap::new();
     let mut addresses = Vec::new();
-    for row in table.select(&Selector::parse("tr").unwrap()) {
+    for row in table.select(&SEL_TR) {
         let columns = cells(row);
         if columns.len() != 4 {
             continue;

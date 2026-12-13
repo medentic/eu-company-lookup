@@ -40,16 +40,7 @@ pub(super) fn client(
     connect: Duration,
     total: Option<Duration>,
 ) -> Result<reqwest::Client, reqwest::Error> {
-    let mut builder = reqwest::Client::builder()
-        .no_proxy()
-        .redirect(reqwest::redirect::Policy::none())
-        .retry(reqwest::retry::never())
-        .connect_timeout(connect)
-        .user_agent(concat!("eu-company-lookup/", env!("CARGO_PKG_VERSION")));
-    if let Some(total) = total {
-        builder = builder.timeout(total);
-    }
-    builder.build()
+    crate::registry_transport::http_client(connect, total)
 }
 
 pub(super) async fn exchange(

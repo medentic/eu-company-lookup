@@ -21,6 +21,13 @@ pub(super) const FORM_URL: &str =
 
 type Result<T> = std::result::Result<T, LookupFailure>;
 
+struct AbortOnDrop(tokio::task::JoinHandle<()>);
+impl Drop for AbortOnDrop {
+    fn drop(&mut self) {
+        self.0.abort();
+    }
+}
+
 pub(super) async fn capture(
     url: &str,
     checked: &VatId,
@@ -38,7 +45,9 @@ pub(super) async fn capture(
     let (mut browser, mut handler) = Browser::launch(config)
         .await
         .map_err(|_| LookupFailure::ViesPdf("browser_launch_failed"))?;
-    let events = tokio::spawn(async move { while handler.next().await.is_some() {} });
+    let _events = AbortOnDrop(tokio::spawn(async move {
+        while handler.next().await.is_some() {}
+    }));
     let result = async {
         // The form has its own readiness check. A browser load event can be
         // missed during initial navigation, including with arbitrary-precision JSON.
@@ -67,7 +76,6 @@ pub(super) async fn capture(
         let _ = browser.kill().await;
     }
     let _ = browser.wait().await;
-    events.abort();
     result.map_err(Failure::from)
 }
 

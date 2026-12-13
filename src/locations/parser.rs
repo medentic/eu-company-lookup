@@ -9,10 +9,9 @@ pub(super) fn split_fields(prefix: &str, raw: &str) -> Address {
     if normalized.trim().is_empty() || matches!(normalized.trim(), "---" | "N/A") {
         return result;
     }
-    let Some(pattern) = rules::rule(prefix) else {
+    let Some(regex) = rules::compiled(prefix) else {
         return result;
     };
-    let regex = regex_lite::Regex::new(&pattern).expect("static country address rule");
     let Some(captures) = regex.captures(&normalized) else {
         return match prefix {
             "BG" => bulgarian_locality_only(&normalized).unwrap_or(result),

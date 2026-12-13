@@ -29,15 +29,51 @@ impl Bounds {
                 crate::model::LookupFailure::InvalidConfiguration(message),
             ));
         }
-        reqwest::Client::builder()
-            .no_proxy()
-            .redirect(reqwest::redirect::Policy::none())
-            .retry(reqwest::retry::never())
-            .connect_timeout(self.connect_timeout)
-            .timeout(self.timeout)
-            .user_agent(concat!("eu-company-lookup/", env!("CARGO_PKG_VERSION")))
-            .build()
+        http_client(self.connect_timeout, Some(self.timeout))
             .map_err(|_| LookupError::from(crate::model::LookupFailure::ClientInitialization))
+    }
+}
+
+pub(crate) fn http_client(
+    connect_timeout: Duration,
+    timeout: Option<Duration>,
+) -> Result<reqwest::Client, reqwest::Error> {
+    let mut builder = reqwest::Client::builder()
+        .no_proxy()
+        .redirect(reqwest::redirect::Policy::none())
+        .retry(reqwest::retry::never())
+        .connect_timeout(connect_timeout)
+        .user_agent(concat!("eu-company-lookup/", env!("CARGO_PKG_VERSION")));
+    if let Some(timeout) = timeout {
+        builder = builder.timeout(timeout);
+    }
+    builder.build()
+}
+
+pub(crate) fn cooldown_remaining_seconds(cooldown: Option<Instant>) -> Option<u64> {
+    let now = Instant::now();
+    let end = cooldown.filter(|end| *end > now)?;
+    let left = end.saturating_duration_since(now);
+    Some(left.as_secs() + u64::from(left.subsec_nanos() > 0))
+}
+
+pub(crate) fn parse_retry_after(value: &str) -> Option<RetryAfter> {
+    let value = value.trim();
+    if !value.is_empty() && value.bytes().all(|b| b.is_ascii_digit()) {
+        return value.parse().ok().map(RetryAfter::Seconds);
+    }
+    httpdate::parse_http_date(value)
+        .ok()
+        .and_then(|d| jiff::Timestamp::try_from(d).ok())
+        .map(RetryAfter::Date)
+}
+
+pub(crate) fn retry_delay(value: &RetryAfter) -> Duration {
+    match value {
+        RetryAfter::Seconds(seconds) => Duration::from_secs(*seconds),
+        RetryAfter::Date(date) => (date.duration_since(jiff::Timestamp::now()))
+            .try_into()
+            .unwrap_or_default(),
     }
 }
 pub(crate) struct Admission {
@@ -129,12 +165,11 @@ pub(crate) async fn execute_in_scope<T>(
     let mut state = admission
         .try_lock()
         .map_err(|_| LookupError::from(crate::model::LookupFailure::Busy))?;
-    if let Some(end) = state.cooldown.filter(|end| *end > Instant::now()) {
-        let left = end.saturating_duration_since(Instant::now());
+    if let Some(retry_after_seconds) = cooldown_remaining_seconds(state.cooldown) {
         return Err(wrap(
             provider,
             RegistryFailure::CoolingDown {
-                retry_after_seconds: left.as_secs() + u64::from(left.subsec_nanos() > 0),
+                retry_after_seconds,
             },
         ));
     }
@@ -161,12 +196,7 @@ pub(crate) async fn execute_in_scope<T>(
     {
         let delay = retry_after
             .as_ref()
-            .map(|retry| match retry {
-                RetryAfter::Seconds(s) => Duration::from_secs(*s),
-                RetryAfter::Date(d) => (d.duration_since(jiff::Timestamp::now()))
-                    .try_into()
-                    .unwrap_or_default(),
-            })
+            .map(retry_delay)
             .unwrap_or_default()
             .max(bounds.failure_cooldown)
             .min(Duration::from_secs(315_360_000));
@@ -188,7 +218,7 @@ pub(crate) fn check_status(
 ) -> Result<(), RegistryFailure> {
     match status {
         429 => Err(RegistryFailure::RateLimited { retry_after }),
-        408 => Err(unavailable(UnavailabilityReason::Timeout, retry_after)),
+        408 | 504 => Err(unavailable(UnavailabilityReason::Timeout, retry_after)),
         500..=599 => Err(unavailable(UnavailabilityReason::ServerError, retry_after)),
         401 | 403 => Err(RegistryFailure::AccessDenied),
         status if accepted.contains(&status) => Ok(()),
@@ -203,17 +233,7 @@ pub(crate) fn retry_after(response: &crate::http_capture::Response) -> Option<Re
         .headers()
         .get("retry-after")
         .and_then(|v| v.to_str().ok())
-        .and_then(|v| {
-            let v = v.trim();
-            if !v.is_empty() && v.bytes().all(|b| b.is_ascii_digit()) {
-                v.parse().ok().map(RetryAfter::Seconds)
-            } else {
-                httpdate::parse_http_date(v)
-                    .ok()
-                    .and_then(|d| jiff::Timestamp::try_from(d).ok())
-                    .map(RetryAfter::Date)
-            }
-        })
+        .and_then(parse_retry_after)
 }
 pub(crate) async fn json_body(
     response: crate::http_capture::Response,
@@ -269,6 +289,67 @@ pub(crate) fn network(error: reqwest::Error) -> RegistryFailure {
         None,
     )
 }
+
+#[cfg(test)]
+pub(crate) fn capture_meta(response: &crate::http_capture::Response) -> serde_json::Value {
+    serde_json::json!({
+        "httpStatus": response.status().as_u16(),
+        "contentType": response.headers().get("content-type").and_then(|v| v.to_str().ok()),
+        "retryAfter": response.headers().get("retry-after").and_then(|v| v.to_str().ok()),
+    })
+}
+
+macro_rules! define_registry_config {
+    (
+        $(#[$meta:meta])*
+        pub struct $name:ident {
+            interval_doc = $interval_doc:literal
+        }
+    ) => {
+        $(#[$meta])*
+        #[derive(Debug, Clone)]
+        #[non_exhaustive]
+        pub struct $name {
+            /// Total deadline including admission waiting. Default: 30 seconds.
+            pub timeout: std::time::Duration,
+            /// Connection timeout. Default: 3 seconds.
+            pub connect_timeout: std::time::Duration,
+            #[doc = $interval_doc]
+            pub start_interval: std::time::Duration,
+            /// Cooldown on availability failures or throttling. Default: 60 seconds.
+            pub failure_cooldown: std::time::Duration,
+            /// Maximum response size. Default: 1 MiB; maximum: 4 MiB.
+            pub max_response_bytes: usize,
+            /// Capture raw HTTP requests/responses in errors. Default: false; may expose sensitive data.
+            pub raw_debug: bool,
+        }
+        impl Default for $name {
+            fn default() -> Self {
+                Self {
+                    timeout: std::time::Duration::from_secs(30),
+                    connect_timeout: std::time::Duration::from_secs(3),
+                    start_interval: std::time::Duration::from_secs(2),
+                    failure_cooldown: std::time::Duration::from_secs(60),
+                    max_response_bytes: 1_048_576,
+                    raw_debug: false,
+                }
+            }
+        }
+        impl $name {
+            fn bounds(&self) -> crate::registry_transport::Bounds {
+                crate::registry_transport::Bounds {
+                    timeout: self.timeout,
+                    connect_timeout: self.connect_timeout,
+                    start_interval: self.start_interval,
+                    failure_cooldown: self.failure_cooldown,
+                    max_response_bytes: self.max_response_bytes,
+                    raw_debug: self.raw_debug,
+                }
+            }
+        }
+    };
+}
+pub(crate) use define_registry_config;
 
 #[cfg(test)]
 mod tests;

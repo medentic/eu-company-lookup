@@ -13,6 +13,7 @@ import shutil
 import subprocess
 import sys
 
+from _common import sha, write_json
 from registry_validation import classify, unresolved_detail, RESOLVED_STATUSES
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -20,18 +21,8 @@ POLICY = {'provider': 'BulgarianCommercialRegister', 'startIntervalSeconds': 30,
           'timeoutSeconds': 30, 'retries': 0, 'bulstatFallback': False}
 
 
-def sha(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
-
-
 def write(path, value):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    temporary = path.with_suffix('.tmp')
-    with temporary.open('w') as stream:
-        json.dump(value, stream, ensure_ascii=False, indent=2)
-        stream.flush()
-        os.fsync(stream.fileno())
-    temporary.replace(path)
+    write_json(path, value, fsync=True, trailing_newline=False)
 
 
 def import_queue(source, output):

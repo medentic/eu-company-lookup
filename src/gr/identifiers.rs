@@ -1,6 +1,5 @@
 use crate::LookupError;
-use serde::{Deserialize, Deserializer, Serialize, de::Error};
-use std::{fmt, str::FromStr};
+use serde::Serialize;
 
 /// Greek GEMI registration number, without a VAT prefix.
 /// Syntax only: exactly twelve ASCII digits; no checksum or registration claim.
@@ -28,48 +27,8 @@ impl GrBusinessId {
     }
 }
 
-impl FromStr for GrBusinessId {
-    type Err = LookupError;
-    fn from_str(value: &str) -> Result<Self, Self::Err> {
-        Self::parse(value)
-    }
-}
-impl fmt::Display for GrBusinessId {
-    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        f.write_str(&self.0)
-    }
-}
-impl<'de> Deserialize<'de> for GrBusinessId {
-    fn deserialize<D: Deserializer<'de>>(d: D) -> Result<Self, D::Error> {
-        Self::parse(&String::deserialize(d)?).map_err(D::Error::custom)
-    }
-}
-
-/// Offline GEMI format check; no checksum or registration claim.
-pub fn validate_gr_business_id_syntax(value: &str) -> Result<GrBusinessId, LookupError> {
-    GrBusinessId::parse(value)
-}
-
-impl AsRef<str> for GrBusinessId {
-    fn as_ref(&self) -> &str {
-        self.as_str()
-    }
-}
-impl TryFrom<&str> for GrBusinessId {
-    type Error = LookupError;
-    fn try_from(value: &str) -> Result<Self, Self::Error> {
-        Self::parse(value)
-    }
-}
-
-impl TryFrom<String> for GrBusinessId {
-    type Error = LookupError;
-    fn try_from(value: String) -> Result<Self, Self::Error> {
-        Self::parse(&value)
-    }
-}
-impl From<GrBusinessId> for String {
-    fn from(value: GrBusinessId) -> Self {
-        value.0
-    }
-}
+crate::model::impl_national_id_traits!(
+    GrBusinessId,
+    validate_gr_business_id_syntax,
+    "Offline GEMI format check; no checksum or registration claim."
+);

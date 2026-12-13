@@ -1,6 +1,5 @@
 use crate::LookupError;
-use serde::{Deserialize, Deserializer, Serialize, de::Error};
-use std::{fmt, str::FromStr};
+use serde::Serialize;
 
 /// Bulgarian business identifier (ЕИК/code under BULSTAT), without a VAT prefix.
 /// Syntax only: nine or thirteen ASCII digits; no checksum or registration claim.
@@ -28,48 +27,8 @@ impl BgBusinessId {
     }
 }
 
-impl FromStr for BgBusinessId {
-    type Err = LookupError;
-    fn from_str(value: &str) -> Result<Self, Self::Err> {
-        Self::parse(value)
-    }
-}
-impl fmt::Display for BgBusinessId {
-    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        f.write_str(&self.0)
-    }
-}
-impl<'de> Deserialize<'de> for BgBusinessId {
-    fn deserialize<D: Deserializer<'de>>(d: D) -> Result<Self, D::Error> {
-        Self::parse(&String::deserialize(d)?).map_err(D::Error::custom)
-    }
-}
-
-/// Offline format check shared by Commercial Register and BULSTAT lookups.
-pub fn validate_bg_business_id_syntax(value: &str) -> Result<BgBusinessId, LookupError> {
-    BgBusinessId::parse(value)
-}
-
-impl AsRef<str> for BgBusinessId {
-    fn as_ref(&self) -> &str {
-        self.as_str()
-    }
-}
-impl TryFrom<&str> for BgBusinessId {
-    type Error = LookupError;
-    fn try_from(value: &str) -> Result<Self, Self::Error> {
-        Self::parse(value)
-    }
-}
-
-impl TryFrom<String> for BgBusinessId {
-    type Error = LookupError;
-    fn try_from(value: String) -> Result<Self, Self::Error> {
-        Self::parse(&value)
-    }
-}
-impl From<BgBusinessId> for String {
-    fn from(value: BgBusinessId) -> Self {
-        value.0
-    }
-}
+crate::model::impl_national_id_traits!(
+    BgBusinessId,
+    validate_bg_business_id_syntax,
+    "Offline format check shared by Commercial Register and BULSTAT lookups."
+);

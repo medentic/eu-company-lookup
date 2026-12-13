@@ -14,17 +14,9 @@ import subprocess
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 
+from _common import sha, write_json
+
 ROOT = Path(__file__).resolve().parents[1]
-
-
-def sha(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
-
-
-def write_json(path, value):
-    tmp = path.with_suffix(path.suffix + '.tmp')
-    tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
-    tmp.replace(path)
 
 
 def select(queue, offset, count):

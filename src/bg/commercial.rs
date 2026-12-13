@@ -7,6 +7,15 @@ use crate::{CommercialRegisterDetails, CompanyStatus, RegistryDocumentType, Regi
 use jiff::civil::DateTime as CivilDateTime;
 use scraper::{Html, Selector};
 use serde::Deserialize;
+use std::sync::LazyLock;
+
+static FIELD_TEXT: LazyLock<Selector> =
+    LazyLock::new(|| Selector::parse("p.field-text").expect("static selector"));
+static LINKS: LazyLock<Selector> =
+    LazyLock::new(|| Selector::parse("a[href]").expect("static selector"));
+static CR_BASE: LazyLock<reqwest::Url> = LazyLock::new(|| {
+    reqwest::Url::parse("https://portal.registryagency.bg/CR/").expect("static url")
+});
 
 #[derive(Deserialize)]
 #[serde(rename_all = "camelCase")]
@@ -109,9 +118,8 @@ fn holder_name(value: &str) -> Option<&str> {
 fn people(f: Option<&Field>, role: RegistryRole) -> Option<Vec<RegistryPerson>> {
     let raw = f?.html_data.as_deref()?;
     let doc = Html::parse_fragment(raw);
-    let paragraphs = Selector::parse("p.field-text").unwrap();
     let rows: Vec<_> = doc
-        .select(&paragraphs)
+        .select(&FIELD_TEXT)
         .map(|p| html::text(&p.html()))
         .filter(|s| !s.is_empty())
         .collect();
@@ -182,8 +190,7 @@ fn money(f: Option<&Field>) -> Option<RegistryMoney> {
 }
 fn documents(f: Option<&Field>) -> Option<Vec<RegistryDocument>> {
     let doc = Html::parse_fragment(f?.html_data.as_deref()?);
-    let links = Selector::parse("a[href]").unwrap();
-    let base = reqwest::Url::parse("https://portal.registryagency.bg/CR/").unwrap();
+    let base = &*CR_BASE;
     let official_url = |a: scraper::ElementRef<'_>| {
         let url = base.join(a.value().attr("href")?).ok()?;
         (url.origin() == base.origin()
@@ -193,7 +200,7 @@ fn documents(f: Option<&Field>) -> Option<Vec<RegistryDocument>> {
         .then_some(url)
     };
     let documents: Vec<_> = doc
-        .select(&links)
+        .select(&LINKS)
         .filter_map(|a| {
             let url = official_url(a)?;
             let title = html::text(&a.html());
@@ -205,7 +212,7 @@ fn documents(f: Option<&Field>) -> Option<Vec<RegistryDocument>> {
             let mut announced_at_local = None;
             for parent in a.ancestors().filter_map(scraper::ElementRef::wrap) {
                 let count = parent
-                    .select(&links)
+                    .select(&LINKS)
                     .filter(|link| official_url(*link).is_some())
                     .count();
                 if count > 1 {

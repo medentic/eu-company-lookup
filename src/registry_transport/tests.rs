@@ -179,13 +179,15 @@ fn status_policy_preserves_provider_owned_misses_and_operational_failures() {
             retry_after: Some(RetryAfter::Seconds(23))
         })
     ));
-    assert!(matches!(
-        check_status(408, None, &[200]),
-        Err(RegistryFailure::ServiceUnavailable {
-            reason: UnavailabilityReason::Timeout,
-            ..
-        })
-    ));
+    for status in [408, 504] {
+        assert!(matches!(
+            check_status(status, None, &[200]),
+            Err(RegistryFailure::ServiceUnavailable {
+                reason: UnavailabilityReason::Timeout,
+                ..
+            })
+        ));
+    }
     for status in [401, 403] {
         assert!(matches!(
             check_status(status, None, &[200, status]),

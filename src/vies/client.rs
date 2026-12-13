@@ -1,6 +1,6 @@
 use super::failure::Failure;
 use super::{VatId, identifiers::FORMATS, soap, transport, validate_vat_syntax};
-use crate::{LimitScope, LookupError, Provider, RetryAfter, VatLookupResult};
+use crate::{LimitScope, LookupError, Provider, VatLookupResult};
 use jiff::Timestamp;
 use std::{collections::HashMap, sync::Arc, time::Duration};
 use tokio::{
@@ -75,11 +75,12 @@ impl Admission {
         }
     }
     fn check(&self, scope: LimitScope) -> Result<(), Failure> {
-        if let Some(end) = self.cooldown.filter(|end| *end > Instant::now()) {
-            let left = end.saturating_duration_since(Instant::now());
+        if let Some(retry_after_seconds) =
+            crate::registry_transport::cooldown_remaining_seconds(self.cooldown)
+        {
             return Err(Failure::from(crate::model::LookupFailure::CoolingDown {
                 scope,
-                retry_after_seconds: left.as_secs() + u64::from(left.subsec_nanos() > 0),
+                retry_after_seconds,
             }));
         }
         Ok(())
@@ -187,13 +188,15 @@ impl ViesClient {
     /// `valid: false` is returned only for a matching negative
     /// VIES response. Capacity, service failures and deadlines remain errors.
     pub async fn lookup_vat(&self, vat_id: &str) -> Result<VatLookupResult, LookupError> {
+        let parsed = validate_vat_syntax(vat_id);
+        let country = parsed.as_ref().ok().map(vat_country);
         crate::http_capture::scope(
             self.config.raw_debug,
             self.config.max_response_bytes,
             self.config.timeout,
             Provider::Vies,
             async {
-                let vat = validate_vat_syntax(vat_id)?;
+                let vat = parsed?;
                 super::checksum::validate(&vat)?;
                 self.with_admission(
                     &vat,
@@ -206,15 +209,8 @@ impl ViesClient {
         )
         .await
         .map_err(|mut error| {
-            if let Ok(vat) = validate_vat_syntax(vat_id) {
-                error.details.country = Some(
-                    match vat.prefix() {
-                        "EL" => "GR",
-                        "XI" => "GB",
-                        prefix => prefix,
-                    }
-                    .into(),
-                );
+            if let Some(country) = country {
+                error.details.country = Some(country);
             }
             error
         })
@@ -225,26 +221,37 @@ impl ViesClient {
         checked: &str,
         requester: Option<&str>,
     ) -> Result<Vec<u8>, LookupError> {
-        let checked = validate_vat_syntax(checked)?;
-        super::checksum::validate(&checked)?;
-        let requester = match requester {
-            Some(value) => validate_vat_syntax(value)?,
-            None => self.config.requester_vat.clone().ok_or(
-                crate::model::LookupFailure::InvalidConfiguration("requester_vat_required"),
-            )?,
-        };
-        super::checksum::validate(&requester)?;
-        let url = super::pdf::FORM_URL;
-        #[cfg(test)]
-        let url = self.pdf_test_url.as_deref().unwrap_or(url);
-        let result = self
-            .with_admission(
+        let parsed = validate_vat_syntax(checked);
+        let country = parsed.as_ref().ok().map(vat_country);
+        let outcome = async {
+            let checked = parsed?;
+            super::checksum::validate(&checked)?;
+            let requester = match requester {
+                Some(value) => validate_vat_syntax(value)?,
+                None => self.config.requester_vat.clone().ok_or(
+                    crate::model::LookupFailure::InvalidConfiguration("requester_vat_required"),
+                )?,
+            };
+            super::checksum::validate(&requester)?;
+            let url = super::pdf::FORM_URL;
+            #[cfg(test)]
+            let url = self.pdf_test_url.as_deref().unwrap_or(url);
+            self.with_admission(
                 &checked,
                 Instant::now() + self.config.pdf_timeout,
                 super::pdf::capture(url, &checked, &requester),
             )
-            .await;
-        result.map_err(LookupError::from)
+            .await
+            .map_err(LookupError::from)
+        }
+        .await;
+        outcome.map_err(|mut error| {
+            error.details.provider.get_or_insert(Provider::Vies);
+            if let Some(country) = country {
+                error.details.country.get_or_insert(country);
+            }
+            error
+        })
     }
 
     async fn with_admission<T>(
@@ -398,23 +405,16 @@ fn transport_error(error: transport::Failure) -> Failure {
         }
     }
 }
-pub(super) fn parse_retry_after(value: &str) -> Option<RetryAfter> {
-    let value = value.trim();
-    if !value.is_empty() && value.bytes().all(|b| b.is_ascii_digit()) {
-        return value.parse().ok().map(RetryAfter::Seconds);
+pub(super) use crate::registry_transport::parse_retry_after;
+use crate::registry_transport::retry_delay;
+
+fn vat_country(vat: &VatId) -> String {
+    match vat.prefix() {
+        "EL" => "GR",
+        "XI" => "GB",
+        prefix => prefix,
     }
-    httpdate::parse_http_date(value)
-        .ok()
-        .and_then(|d| jiff::Timestamp::try_from(d).ok())
-        .map(RetryAfter::Date)
-}
-fn retry_delay(value: &RetryAfter) -> Duration {
-    match value {
-        RetryAfter::Seconds(seconds) => Duration::from_secs(*seconds),
-        RetryAfter::Date(date) => (date.duration_since(jiff::Timestamp::now()))
-            .try_into()
-            .unwrap_or_default(),
-    }
+    .into()
 }
 
 #[cfg(test)]

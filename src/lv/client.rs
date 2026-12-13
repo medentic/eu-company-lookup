@@ -1,51 +1,16 @@
 use super::{LvBusinessId, LvCompanyLookupResult, decode};
 use crate::http_capture::SendTraced;
-use crate::registry_transport::{self, Admission, Bounds, Spacing, network};
+use crate::registry_transport::{self, Admission, Spacing, define_registry_config, network};
 use crate::{LookupError, Provider, RegistryFailure};
-use std::{sync::Arc, time::Duration};
+use std::sync::Arc;
 use tokio::sync::Mutex;
 
 const ENDPOINT: &str = "https://data.gov.lv/dati/api/3/action/datastore_search";
 
-/// Latvian public registry transport bounds, independent of VIES and Bulgarian registry limits.
-#[derive(Debug, Clone)]
-#[non_exhaustive]
-pub struct LvRegistryConfig {
-    /// Total deadline including admission waiting. Default: 30 seconds.
-    pub timeout: Duration,
-    /// Connection timeout. Default: 3 seconds.
-    pub connect_timeout: Duration,
-    /// Request start spacing. Default: 2 seconds; minimum: 1 second (library policy).
-    pub start_interval: Duration,
-    /// Cooldown on availability failures or throttling. Default: 60 seconds.
-    pub failure_cooldown: Duration,
-    /// Maximum response size. Default: 1 MiB; maximum: 4 MiB.
-    pub max_response_bytes: usize,
-    /// Capture raw HTTP requests/responses in errors. Default: false; may expose sensitive data.
-    pub raw_debug: bool,
-}
-impl Default for LvRegistryConfig {
-    fn default() -> Self {
-        Self {
-            timeout: Duration::from_secs(30),
-            connect_timeout: Duration::from_secs(3),
-            start_interval: Duration::from_secs(2),
-            failure_cooldown: Duration::from_secs(60),
-            max_response_bytes: 1_048_576,
-            raw_debug: false,
-        }
-    }
-}
-impl LvRegistryConfig {
-    fn bounds(&self) -> Bounds {
-        Bounds {
-            timeout: self.timeout,
-            connect_timeout: self.connect_timeout,
-            start_interval: self.start_interval,
-            failure_cooldown: self.failure_cooldown,
-            max_response_bytes: self.max_response_bytes,
-            raw_debug: self.raw_debug,
-        }
+define_registry_config! {
+    /// Latvian public registry transport bounds, independent of VIES and Bulgarian registry limits.
+    pub struct LvRegistryConfig {
+        interval_doc = "Request start spacing. Default: 2 seconds; minimum: 1 second (library policy)."
     }
 }
 
@@ -106,9 +71,7 @@ impl LvRegistryClient {
         let bytes = self.request(url, "base").await?;
         let mut record = decode::decode(&bytes, id)?;
         // A complete closure observation needs no additional proceeding lookups.
-        if crate::CompanyLookupResult::from(record.clone()).status
-            == Some(crate::CompanyStatus::Closed)
-        {
+        if super::mapping::resolved_status(&record) == Some(crate::CompanyStatus::Closed) {
             return Ok(record);
         }
         let mut bodies = Vec::new();
@@ -151,7 +114,7 @@ impl LvRegistryClient {
             } else {
                 &mut capture["lifecycle"][_stage]
             };
-            *slot = serde_json::json!({"httpStatus":response.status().as_u16(), "contentType":response.headers().get("content-type").and_then(|v|v.to_str().ok()), "retryAfter":response.headers().get("retry-after").and_then(|v|v.to_str().ok())});
+            *slot = registry_transport::capture_meta(&response);
         }
         let status = response.status().as_u16();
         registry_transport::check_status(

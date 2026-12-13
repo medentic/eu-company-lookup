@@ -9,6 +9,7 @@ from pathlib import Path
 import subprocess
 import sys
 from datetime import datetime, timezone
+from _common import write_json
 from vies_reporting import Facts, classify, build_report
 from vies_evidence import load_evidence, load_rows, sha, snapshot, vat_formats as read_formats
 from vies_binary import freeze_binary as store_binary
@@ -21,12 +22,6 @@ POLICY = {"deadlineSeconds": 6, "maxAttempts": 3, "retryStatus": 502,
 
 def freeze_binary(source):
     return store_binary(source, BINARY_CACHE)
-
-
-def write_json(path, value):
-    temp = path.with_suffix(path.suffix + '.tmp')
-    temp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
-    temp.replace(path)
 
 
 def vat_formats(root=ROOT):

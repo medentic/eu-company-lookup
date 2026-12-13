@@ -1,6 +1,5 @@
 use crate::LookupError;
-use serde::{Deserialize, Deserializer, Serialize, de::Error};
-use std::{fmt, str::FromStr};
+use serde::Serialize;
 
 /// Lithuanian national business identifier.
 /// Syntax only: nine ASCII digits; no checksum or registration claim.
@@ -28,48 +27,8 @@ impl LtBusinessId {
     }
 }
 
-impl FromStr for LtBusinessId {
-    type Err = LookupError;
-    fn from_str(value: &str) -> Result<Self, Self::Err> {
-        Self::parse(value)
-    }
-}
-impl fmt::Display for LtBusinessId {
-    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        f.write_str(&self.0)
-    }
-}
-impl<'de> Deserialize<'de> for LtBusinessId {
-    fn deserialize<D: Deserializer<'de>>(d: D) -> Result<Self, D::Error> {
-        Self::parse(&String::deserialize(d)?).map_err(D::Error::custom)
-    }
-}
-
-/// Offline Lithuanian business-ID format check; no checksum or registration claim.
-pub fn validate_lt_business_id_syntax(value: &str) -> Result<LtBusinessId, LookupError> {
-    LtBusinessId::parse(value)
-}
-
-impl AsRef<str> for LtBusinessId {
-    fn as_ref(&self) -> &str {
-        self.as_str()
-    }
-}
-impl TryFrom<&str> for LtBusinessId {
-    type Error = LookupError;
-    fn try_from(value: &str) -> Result<Self, Self::Error> {
-        Self::parse(value)
-    }
-}
-
-impl TryFrom<String> for LtBusinessId {
-    type Error = LookupError;
-    fn try_from(value: String) -> Result<Self, Self::Error> {
-        Self::parse(&value)
-    }
-}
-impl From<LtBusinessId> for String {
-    fn from(value: LtBusinessId) -> Self {
-        value.0
-    }
-}
+crate::model::impl_national_id_traits!(
+    LtBusinessId,
+    validate_lt_business_id_syntax,
+    "Offline Lithuanian business-ID format check; no checksum or registration claim."
+);

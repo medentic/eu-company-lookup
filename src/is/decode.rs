@@ -1,21 +1,34 @@
 use super::*;
 use crate::RegistryFailure;
 use scraper::{Html, Selector};
-fn selector(s: &str) -> Selector {
-    Selector::parse(s).expect("static selector")
+use std::sync::LazyLock;
+
+macro_rules! static_selector {
+    ($name:ident, $css:literal) => {
+        static $name: LazyLock<Selector> =
+            LazyLock::new(|| Selector::parse($css).expect("static selector"));
+    };
 }
+static_selector!(SEL_COMPANY, "div.company");
+static_selector!(SEL_H1, "h1");
+static_selector!(SEL_TABLE, "table");
+static_selector!(SEL_THEAD_TH, "thead th");
+static_selector!(SEL_TBODY_TR, "tbody tr");
+static_selector!(SEL_TD, "td");
+static_selector!(SEL_SUBTITLE, "h2.subtitle");
+
 pub(super) fn decode(
     bytes: &[u8],
     id: &IsBusinessId,
 ) -> Result<IsCompanyLookupResult, RegistryFailure> {
     let raw = std::str::from_utf8(bytes).map_err(|_| RegistryFailure::UnexpectedResponse)?;
     let html = Html::parse_document(raw);
-    let boxes: Vec<_> = html.select(&selector("div.company")).collect();
+    let boxes: Vec<_> = html.select(&SEL_COMPANY).collect();
     if boxes.len() != 1 {
         return Err(RegistryFailure::UnexpectedResponse);
     }
     let page = boxes[0];
-    let headings: Vec<_> = page.select(&selector("h1")).collect();
+    let headings: Vec<_> = page.select(&SEL_H1).collect();
     if headings.len() != 1 {
         return Err(RegistryFailure::UnexpectedResponse);
     }
@@ -30,9 +43,9 @@ pub(super) fn decode(
         return Err(RegistryFailure::UnexpectedResponse);
     }
     let mut matches = Vec::new();
-    for table in page.select(&selector("table")) {
+    for table in page.select(&SEL_TABLE) {
         let headers: Vec<_> = table
-            .select(&selector("thead th"))
+            .select(&SEL_THEAD_TH)
             .map(|e| e.text().collect::<String>().trim().to_owned())
             .collect();
         if headers == ["Póstfang", "Lögheimili", "Sveitarfélag", "Rekstrarform"] {
@@ -42,11 +55,11 @@ pub(super) fn decode(
     if matches.len() != 1 {
         return Err(RegistryFailure::UnexpectedResponse);
     }
-    let rows: Vec<_> = matches[0].select(&selector("tbody tr")).collect();
+    let rows: Vec<_> = matches[0].select(&SEL_TBODY_TR).collect();
     if rows.len() != 1 {
         return Err(RegistryFailure::UnexpectedResponse);
     }
-    let cells: Vec<_> = rows[0].select(&selector("td")).collect();
+    let cells: Vec<_> = rows[0].select(&SEL_TD).collect();
     if cells.len() != 4 {
         return Err(RegistryFailure::UnexpectedResponse);
     }
@@ -56,7 +69,7 @@ pub(super) fn decode(
         .filter(|s| !s.is_empty())
         .collect();
     let subtitles: Vec<_> = page
-        .select(&selector("h2.subtitle"))
+        .select(&SEL_SUBTITLE)
         .filter(|e| {
             e.text()
                 .collect::<String>()

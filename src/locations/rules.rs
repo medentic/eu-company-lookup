@@ -1,7 +1,32 @@
 // Initial rules adapted from justasojourner/VatCheck (BSD-3-Clause).
 // See THIRD-PARTY-LICENSE.txt. Tightened postal shapes and lossless captures.
 // Unsupported countries deliberately have no catch-all "street" rule.
-pub(crate) fn rule(country: &str) -> Option<String> {
+use regex_lite::Regex;
+use std::{collections::HashMap, sync::LazyLock};
+
+const SUPPORTED: &[&str] = &[
+    "AT", "BE", "BG", "CY", "CZ", "DK", "EE", "EL", "FI", "FR", "HR", "HU", "IT", "LT", "LU", "MT",
+    "NL", "PL", "PT", "SE", "SI", "SK",
+];
+
+static COMPILED: LazyLock<HashMap<&'static str, Regex>> = LazyLock::new(|| {
+    SUPPORTED
+        .iter()
+        .map(|&code| {
+            let pattern = rule_pattern(code).expect("static supported country");
+            (
+                code,
+                Regex::new(&pattern).expect("static country address rule"),
+            )
+        })
+        .collect()
+});
+
+pub(crate) fn compiled(country: &str) -> Option<&'static Regex> {
+    COMPILED.get(country)
+}
+
+fn rule_pattern(country: &str) -> Option<String> {
     let postal = match country {
         "AT" => r"(?:AT-)?[0-9]{4}",
         "BE" | "CY" | "DK" => r"[0-9]{4}",

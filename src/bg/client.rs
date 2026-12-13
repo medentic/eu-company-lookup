@@ -118,15 +118,11 @@ impl BgRegistryClient {
                 ),
             ));
         }
-        let http = reqwest::Client::builder()
-            .no_proxy()
-            .redirect(reqwest::redirect::Policy::none())
-            .retry(reqwest::retry::never())
-            .connect_timeout(config.connect_timeout)
-            .timeout(config.timeout)
-            .user_agent(concat!("eu-company-lookup/", env!("CARGO_PKG_VERSION")))
-            .build()
-            .map_err(|_| LookupError::from(crate::model::LookupFailure::ClientInitialization))?;
+        let http =
+            crate::registry_transport::http_client(config.connect_timeout, Some(config.timeout))
+                .map_err(|_| {
+                    LookupError::from(crate::model::LookupFailure::ClientInitialization)
+                })?;
         Ok(Self {
             http,
             config,
@@ -249,12 +245,13 @@ impl BgRegistryClient {
         admission: &mut Admission,
         deadline: Instant,
     ) -> Result<Response, LookupError> {
-        if let Some(end) = admission.cooldown.filter(|end| *end > Instant::now()) {
-            let left = end - Instant::now();
+        if let Some(retry_after_seconds) =
+            crate::registry_transport::cooldown_remaining_seconds(admission.cooldown)
+        {
             return Err(wrap(
                 provider,
                 RegistryFailure::CoolingDown {
-                    retry_after_seconds: left.as_secs() + u64::from(left.subsec_nanos() > 0),
+                    retry_after_seconds,
                 },
             ));
         }
@@ -300,7 +297,7 @@ impl BgRegistryClient {
         {
             let delay = retry_after
                 .as_ref()
-                .map(retry_delay)
+                .map(crate::registry_transport::retry_delay)
                 .unwrap_or_default()
                 .max(self.config.failure_cooldown)
                 .min(Duration::from_secs(315_360_000));
@@ -319,11 +316,7 @@ impl BgRegistryClient {
             .await
             .map_err(transport)?;
         let status = response.status().as_u16();
-        let retry_after = response
-            .headers()
-            .get("retry-after")
-            .and_then(|h| h.to_str().ok())
-            .and_then(parse_retry_after);
+        let retry_after = crate::registry_transport::retry_after(&response);
         #[cfg(test)]
         {
             let mut trace = self.trace.lock().unwrap();
@@ -383,24 +376,6 @@ fn transport(error: reqwest::Error) -> RegistryFailure {
         },
         None,
     )
-}
-fn parse_retry_after(value: &str) -> Option<RetryAfter> {
-    let value = value.trim();
-    if !value.is_empty() && value.bytes().all(|b| b.is_ascii_digit()) {
-        return value.parse().ok().map(RetryAfter::Seconds);
-    }
-    httpdate::parse_http_date(value)
-        .ok()
-        .and_then(|d| jiff::Timestamp::try_from(d).ok())
-        .map(RetryAfter::Date)
-}
-fn retry_delay(value: &RetryAfter) -> Duration {
-    match value {
-        RetryAfter::Seconds(seconds) => Duration::from_secs(*seconds),
-        RetryAfter::Date(date) => (date.duration_since(jiff::Timestamp::now()))
-            .try_into()
-            .unwrap_or_default(),
-    }
 }
 pub(super) fn end_of_day(now: Timestamp) -> String {
     // Select the bundled database explicitly: another dependency can enable

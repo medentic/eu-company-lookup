@@ -1,15 +1,45 @@
 //! Identity-bound free registry overview; no paid certificate or document gateway.
 use super::{IsBusinessId, IsRegistrationOverview};
 use crate::RegistryFailure;
+use regex_lite::Regex;
 use scraper::{Html, Selector};
-use std::collections::BTreeMap;
+use std::{collections::BTreeMap, sync::LazyLock};
+
+static SEL_HIDDEN: LazyLock<Selector> =
+    LazyLock::new(|| Selector::parse("input[type=hidden]").expect("static selector"));
+static SEL_GRID: LazyLock<Selector> = LazyLock::new(|| {
+    Selector::parse("table#MainContent_ucVoruGrid_GridView1").expect("static selector")
+});
+static SEL_TR: LazyLock<Selector> =
+    LazyLock::new(|| Selector::parse("tr").expect("static selector"));
+static SEL_TD: LazyLock<Selector> =
+    LazyLock::new(|| Selector::parse("td").expect("static selector"));
+static SEL_FORM_CTL01: LazyLock<Selector> =
+    LazyLock::new(|| Selector::parse("form#ctl01").expect("static selector"));
+static SEL_DOWNLOAD: LazyLock<Selector> = LazyLock::new(|| {
+    Selector::parse("input[name='ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja']")
+        .expect("static selector")
+});
+static SEL_BUY: LazyLock<Selector> = LazyLock::new(|| {
+    Selector::parse("input[name='ctl00$MainContent$btnKaupa']").expect("static selector")
+});
+static SEL_FORM: LazyLock<Selector> =
+    LazyLock::new(|| Selector::parse("form").expect("static selector"));
+static SEL_OVERVIEW_BTN: LazyLock<Selector> = LazyLock::new(|| {
+    Selector::parse("div.company button[data-typeid='9']").expect("static selector")
+});
+static RE_KT: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"Kt:\s*(\d{6}-\d{4})").expect("static expression"));
+static RE_DATE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"Yfirlit\s*lögaðila\s*(\d{2}\.\d{2}\.\d{4})").expect("static expression")
+});
+static RE_STATUS: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"(?s)Staða:\s*(.*?)\s*-\s*Stofnað/skráð:").expect("static expression")
+});
 
 pub(super) type Fields = BTreeMap<String, String>;
 fn unexpected<T>() -> Result<T, RegistryFailure> {
     Err(RegistryFailure::UnexpectedResponse)
-}
-fn selector(value: &str) -> Selector {
-    Selector::parse(value).expect("static selector")
 }
 fn html(bytes: &[u8]) -> Result<Html, RegistryFailure> {
     Ok(Html::parse_document(
@@ -56,7 +86,7 @@ pub(super) fn cart(bytes: &[u8]) -> Result<String, RegistryFailure> {
 
 fn hidden(form: scraper::ElementRef<'_>) -> Result<Fields, RegistryFailure> {
     let mut fields = Fields::new();
-    for input in form.select(&selector("input[type=hidden]")) {
+    for input in form.select(&SEL_HIDDEN) {
         let name = input
             .value()
             .attr("name")
@@ -73,16 +103,14 @@ fn hidden(form: scraper::ElementRef<'_>) -> Result<Fields, RegistryFailure> {
     Ok(fields)
 }
 fn single_free_item(doc: &Html, id: &IsBusinessId) -> Result<(), RegistryFailure> {
-    let tables: Vec<_> = doc
-        .select(&selector("table#MainContent_ucVoruGrid_GridView1"))
-        .collect();
+    let tables: Vec<_> = doc.select(&SEL_GRID).collect();
     if tables.len() != 1 {
         return unexpected();
     }
     let rows: Vec<_> = tables[0]
-        .select(&selector("tr"))
+        .select(&SEL_TR)
         .filter(|r| {
-            r.select(&selector("td"))
+            r.select(&SEL_TD)
                 .any(|cell| !cell.text().collect::<String>().trim().is_empty())
         })
         .collect();
@@ -90,7 +118,7 @@ fn single_free_item(doc: &Html, id: &IsBusinessId) -> Result<(), RegistryFailure
         return unexpected();
     }
     let cells: Vec<_> = rows[0]
-        .select(&selector("td"))
+        .select(&SEL_TD)
         .map(|e| e.text().collect::<String>().trim().to_owned())
         .collect();
     if cells.len() != 4 || cells[0] != id.as_str() {
@@ -109,7 +137,7 @@ pub(super) fn page_fields(
 ) -> Result<Fields, RegistryFailure> {
     let doc = html(bytes)?;
     single_free_item(&doc, id)?;
-    let forms: Vec<_> = doc.select(&selector("form#ctl01")).collect();
+    let forms: Vec<_> = doc.select(&SEL_FORM_CTL01).collect();
     if forms.len() != 1 {
         return unexpected();
     }
@@ -123,13 +151,7 @@ pub(super) fn page_fields(
     fields.insert("__EVENTTARGET".into(), String::new());
     fields.insert("__EVENTARGUMENT".into(), String::new());
     if download {
-        if forms[0]
-            .select(&selector(
-                "input[name='ctl00$MainContent$ucVoruGrid$GridView1$ctl02$Btn_Saekja']",
-            ))
-            .count()
-            != 1
-        {
+        if forms[0].select(&SEL_DOWNLOAD).count() != 1 {
             return unexpected();
         }
         fields.insert("hfMouseClicked".into(), "true".into());
@@ -138,11 +160,7 @@ pub(super) fn page_fields(
             String::new(),
         );
     } else {
-        if forms[0]
-            .select(&selector("input[name='ctl00$MainContent$btnKaupa']"))
-            .count()
-            != 1
-        {
+        if forms[0].select(&SEL_BUY).count() != 1 {
             return unexpected();
         }
         fields.insert("hfKaupaMouseClicked".into(), "true".into());
@@ -159,7 +177,7 @@ pub(super) fn page_fields(
 pub(super) fn confirmation(bytes: &[u8], kid: &str) -> Result<Fields, RegistryFailure> {
     let doc = html(bytes)?;
     let mut found = None;
-    for form in doc.select(&selector("form")) {
+    for form in doc.select(&SEL_FORM) {
         let fields = hidden(form)?;
         if fields.contains_key("amount") {
             if found.is_some()
@@ -209,25 +227,24 @@ pub(super) fn pdf(
     text_overview(&text, id)
 }
 fn text_overview(text: &str, id: &IsBusinessId) -> Result<IsRegistrationOverview, RegistryFailure> {
-    let capture = |pattern: &str| -> Result<String, RegistryFailure> {
-        let regex = regex_lite::Regex::new(pattern).expect("static expression");
+    let capture = |regex: &Regex| -> Result<String, RegistryFailure> {
         let matches: Vec<_> = regex.captures_iter(text).collect();
         if matches.len() != 1 {
             return unexpected();
         }
         Ok(matches[0][1].trim().to_owned())
     };
-    let identifier = capture(r"Kt:\s*(\d{6}-\d{4})")?;
+    let identifier = capture(&RE_KT)?;
     if identifier.replace('-', "") != id.as_str() {
         return Err(RegistryFailure::MismatchedResponse);
     }
-    let date = capture(r"Yfirlit\s*lögaðila\s*(\d{2}\.\d{2}\.\d{4})")?;
+    let date = capture(&RE_DATE)?;
     let issued_on = jiff::civil::Date::strptime("%d.%m.%Y", &date)
         .map_err(|_| RegistryFailure::UnexpectedResponse)?;
     if issued_on.strftime("%d.%m.%Y").to_string() != date {
         return unexpected();
     }
-    let native_status = capture(r"(?s)Staða:\s*(.*?)\s*-\s*Stofnað/skráð:")?;
+    let native_status = capture(&RE_STATUS)?;
     if native_status.is_empty() || native_status.len() > 200 {
         return unexpected();
     }
@@ -240,9 +257,7 @@ fn text_overview(text: &str, id: &IsBusinessId) -> Result<IsRegistrationOverview
 
 pub(super) fn available(bytes: &[u8], id: &IsBusinessId) -> Result<bool, RegistryFailure> {
     let doc = html(bytes)?;
-    let buttons: Vec<_> = doc
-        .select(&selector("div.company button[data-typeid='9']"))
-        .collect();
+    let buttons: Vec<_> = doc.select(&SEL_OVERVIEW_BTN).collect();
     match buttons.as_slice() {
         [] => Ok(false),
         [button] if button.value().attr("data-itemid") == Some(id.as_str()) => Ok(true),

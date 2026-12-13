@@ -1,6 +1,5 @@
 use crate::LookupError;
-use serde::{Deserialize, Deserializer, Serialize, de::Error};
-use std::{fmt, str::FromStr};
+use serde::Serialize;
 
 /// Czech economic subject identifier (IČO), without a VAT prefix.
 /// Syntax only: exactly eight ASCII digits; no checksum or registration claim.
@@ -28,51 +27,11 @@ impl CzBusinessId {
     }
 }
 
-impl FromStr for CzBusinessId {
-    type Err = LookupError;
-    fn from_str(value: &str) -> Result<Self, Self::Err> {
-        Self::parse(value)
-    }
-}
-impl fmt::Display for CzBusinessId {
-    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        f.write_str(&self.0)
-    }
-}
-impl<'de> Deserialize<'de> for CzBusinessId {
-    fn deserialize<D: Deserializer<'de>>(d: D) -> Result<Self, D::Error> {
-        Self::parse(&String::deserialize(d)?).map_err(D::Error::custom)
-    }
-}
-
-/// Offline IČO format check; no checksum or registration claim.
-pub fn validate_cz_business_id_syntax(value: &str) -> Result<CzBusinessId, LookupError> {
-    CzBusinessId::parse(value)
-}
-
-impl AsRef<str> for CzBusinessId {
-    fn as_ref(&self) -> &str {
-        self.as_str()
-    }
-}
-impl TryFrom<&str> for CzBusinessId {
-    type Error = LookupError;
-    fn try_from(value: &str) -> Result<Self, Self::Error> {
-        Self::parse(value)
-    }
-}
-
-impl TryFrom<String> for CzBusinessId {
-    type Error = LookupError;
-    fn try_from(value: String) -> Result<Self, Self::Error> {
-        Self::parse(&value)
-    }
-}
-impl From<CzBusinessId> for String {
-    fn from(value: CzBusinessId) -> Self {
-        value.0
-    }
-}
+crate::model::impl_national_id_traits!(
+    CzBusinessId,
+    validate_cz_business_id_syntax,
+    "Offline IČO format check; no checksum or registration claim."
+);
 
 #[cfg(test)]
 mod tests {

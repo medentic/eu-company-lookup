@@ -31,6 +31,7 @@ pub use registry_failure::UnavailabilityReason;
 pub use vat::{VatAddress, VatCheck, VatLookupResult};
 
 mod business;
+pub(crate) use business::impl_national_id_traits;
 pub use business::{AnafDetails, BusinessId, CompanyDetails, CompanyLookupResult};
 
 pub(crate) mod company_validation;

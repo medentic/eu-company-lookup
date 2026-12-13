@@ -1,5 +1,23 @@
 use super::IsCompanyLookupResult;
 use crate::{CompanyAddress, CompanyDetails, CompanyLookupResult};
+pub(super) fn resolved_status(v: &IsCompanyLookupResult) -> Option<crate::CompanyStatus> {
+    if let Some(overview) = &v.details.registration_overview {
+        Some(
+            match overview
+                .native_status
+                .split_whitespace()
+                .collect::<String>()
+                .as_str()
+            {
+                "Virkskráning" => crate::CompanyStatus::Active,
+                _ => crate::CompanyStatus::Unknown,
+            },
+        )
+    } else {
+        lifecycle(v.details.registration_text.as_deref())
+    }
+}
+
 impl From<IsCompanyLookupResult> for CompanyLookupResult {
     fn from(v: IsCompanyLookupResult) -> Self {
         let legal_form = v.details.legal_form_description.clone();
@@ -8,26 +26,12 @@ impl From<IsCompanyLookupResult> for CompanyLookupResult {
                 full_address_by_registry: Some(v.details.legal_address.clone()),
                 fields: Default::default(),
             });
-        let (status, native_registry_status) =
-            if let Some(overview) = &v.details.registration_overview {
-                (
-                    Some(
-                        match overview
-                            .native_status
-                            .split_whitespace()
-                            .collect::<String>()
-                            .as_str()
-                        {
-                            "Virkskráning" => crate::CompanyStatus::Active,
-                            _ => crate::CompanyStatus::Unknown,
-                        },
-                    ),
-                    Some(overview.native_status.clone()),
-                )
-            } else {
-                let status = lifecycle(v.details.registration_text.as_deref());
-                (status, status.and(v.details.registration_text.clone()))
-            };
+        let status = resolved_status(&v);
+        let native_registry_status = if let Some(overview) = &v.details.registration_overview {
+            Some(overview.native_status.clone())
+        } else {
+            status.and(v.details.registration_text.clone())
+        };
         let registry_details = CompanyDetails::IcelandicSkatturinn {
             native_registry_status,
             details: Box::new(v.details),
